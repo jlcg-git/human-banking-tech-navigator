@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-27T19:55:54.024235+00:00",
+  "updated_at": "2026-11-28T18:54:06.264750+00:00",
   "total": 480,
   "items": [
     {
@@ -20,6 +20,17 @@
       "description": "BBVA México frente a fintech: su apuesta en AI&nbsp;&nbsp;IT Masters Mag",
       "source": "IT Masters Mag",
       "source_url": "https://www.itmastersmag.com",
+      "query": "inteligencia artificial banca tradicional 2026",
+      "category": "banca_trad",
+      "lang": "es"
+    },
+    {
+      "title": "Inteligencia artificial y banca: los desafíos legales y tecnológicos de una transformación financiera - El Peruano",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORFRTN00ycTI2VFQ0UUVaU2dlc21rUGo1d1BlVzZINXh4U0dzNXBDMzJ6Q2xMLTlNeEpob0twWWhvUDEyR21VQ1BFdVE2YTI5aldLNGR5QUUzT1pjQm5hTHd3Ykx3aFJoRVdkdUxpS3NLUlRJM3JQM1JZbnI5NlpvSWlJWVJXejB1enFBNEZjbDd3Y2NKY21hNzhQYWpkSkdOTi1wWW5zVC1IUEJqd3FtaDdKdGlMMkVhNVF3T2NuZUtjXzF1SW5oU1UwOTQyYzRvbmc?oc=5",
+      "pub_date": "2026-11-25T18:35:00+00:00",
+      "description": "Inteligencia artificial y banca: los desafíos legales y tecnológicos de una transformación financiera&nbsp;&nbsp;El Peruano",
+      "source": "El Peruano",
+      "source_url": "https://elperuano.pe",
       "query": "inteligencia artificial banca tradicional 2026",
       "category": "banca_trad",
       "lang": "es"
@@ -641,26 +652,15 @@
       "lang": "en"
     },
     {
-      "title": "Las fintech apuntan al negocio del crédito y personalizan al máximo sus servicios gracias a la IA - Infobae",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPVnFmRzRUdmpFUUlpamZCU3VaUlhsdXpZcmxZTjl2MGNvaVRsb2RUaktGRmczNjVTZk1qaHpweTIza3VlenI1WlBVSzFHSnY1eGRxd0d4Zi1jTnhnbmg5VkNyaXdNYzBzSzBvWTFYcVBXUy11TTVpUE50S29wUmRrX2w0U2gyOXYwMW55akpWSGIzelRQWnVwNVRaWHI1S1hONjB2YlY4azkzSm9nbElnN3FLNlcxNDROMW5nWF9BZXFPbWN1alN6WDhibzViN2s2d1BuREpsUnl4d9IB9AFBVV95cUxQM2dtWk4wLWJEMVNLblVqcGc0d0QxVGJrQkY3c3RfQ0psVVphdXIydkhlano3MVlCU2VDTFBrbS04eWtOTEFINHU3aFFfN05lUm9KRkN3Q1dId3hKdVdZM2xGSUZjOVh4aVNuYnRXaHJZT3QxcVROeTh4RThJNkoyUjB0LTlKR0Y0WnlHZ0N4dXhyUWZ4czktUHA1WTluOW04QUFxRXpxWE5iVVkyUDFEbVRUZGZzYUxhYV9Zc2YwMDdvekxRdWQ1Z0QyazUtSVFBVk9xTTEyVE5rd3I4UmEzRUZfeDE3WWdRYnZaZ29LYzJ4Q0I1?oc=5",
+      "title": "Forrester 2027 Predictions: AI Banking M&A to Surge 50% as Agentic Tech Reshapes Finance - FF News",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVmRjc0JTZklGU3k1QjZ1Smo4Rm40cVdDMTFUQUZFMTlRWF9vNXVmckQyUUVzSDBfSU9leWt4cUJqZFgzbEEyNFljQXZsWWVseVY0YzVFOFhyUHVwdUhCc3lxQldralJjQWJ0UXppR0lZbk1QZlRjaHVHZk1lWWFJNnl6QmE0SW1vY3JGWVltMXN0eW9UQ1ZrUGQxRkQ3enRSb0ptZy1SYzhxS0NzVERuSUFoTQ?oc=5",
       "pub_date": "2026-10-29T07:00:00+00:00",
-      "description": "Las fintech apuntan al negocio del crédito y personalizan al máximo sus servicios gracias a la IA&nbsp;&nbsp;Infobae",
-      "source": "Infobae",
-      "source_url": "https://www.infobae.com",
-      "query": "inteligencia artificial banca tradicional 2026",
+      "description": "Forrester 2027 Predictions: AI Banking M&A to Surge 50% as Agentic Tech Reshapes Finance&nbsp;&nbsp;FF News",
+      "source": "FF News",
+      "source_url": "https://ffnews.com",
+      "query": "AI banking operations technology financial",
       "category": "banca_trad",
-      "lang": "es"
-    },
-    {
-      "title": "Las 'fintech' que descifran la nueva gramática del dinero - Expansión",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTDlHWmdVUWNIRTUtcWUwLTFKSS1UUjVJM3FGc3FhbkNqOC1SSVMwZzZIeVNDcnFVT1NpLVVsQXBPdlNPcGVGLWhOeXZQRWJ0anhZSmltbkhycTBERjdTOTNKOWpySnFEaVFfMFZZR3M0NkE5OXZxY1NvelA0MXppMml6R3RaVlpLV3JuNjJsdThwV3ZZdDlXaFdWS2p0SmJmQ1I4WlNMd3lxSUlOa3IzTGNnVdIBswFBVV95cUxPZVNIaGI4aUQxUll1VDRMQVh6Y09zQUVaTGVpbk9LUktWS3cyaHh4VGFCbTRweC03ZHk4Y2JxTDd5cHRxYmJOV2QzcktVaWhDRmhzMFhkUTVkYUkwdzlaajNqR2J1c1hleVlEU2ozdzBiTzktblFMVDlBZlFBcVpDUWZCNWxvZ0dqWlF4ZlpqbHJDbG13RGNKMTNfWUFmVndJT0FOT0lVZ1phQWlWTUE0TU9QOA?oc=5",
-      "pub_date": "2026-10-27T07:00:00+00:00",
-      "description": "Las 'fintech' que descifran la nueva gramática del dinero&nbsp;&nbsp;Expansión",
-      "source": "Expansión",
-      "source_url": "https://www.expansion.com",
-      "query": "inteligencia artificial credito riesgo operaciones bancarias",
-      "category": "banca_trad",
-      "lang": "es"
+      "lang": "en"
     },
     {
       "title": "BMO Earns Industry Recognition for AI-Powered Innovation Across Banking and Insurance With 17 Awards - BMO",
@@ -1323,6 +1323,17 @@
       "lang": "es"
     },
     {
+      "title": "Cripto en América Latina: lo que regulan las leyes de México, El Salvador, Brasil, Chile y Argentina - DiarioBitcoin",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOOTdUSkhxWWVLaGlVQ2hBTGZFeFFiUzVsSVM0MWh2b242T3p6VFhDZGM1Ykh6dWx3ZGZwemJRcDFud3Y2VkhQSUV3MU8zVFRGTnk3SERMYks2OXVXYzU1T3BtTkttYnRHMlplQzA1cHNyeUw4V3FrUDVaVThVMEZhR01GNUlZMWJvVmY3LTFkUWxseXJ2Wklaa3otTWN6N3BaSXlPeDJVOEllb3M0UXhvWEhOQ2ZMQ1pYbVdnSXBsOWtvTVdSUkd6Y1F6NHctOW54LXc?oc=5",
+      "pub_date": "2026-11-27T20:29:27+00:00",
+      "description": "Cripto en América Latina: lo que regulan las leyes de México, El Salvador, Brasil, Chile y Argentina&nbsp;&nbsp;DiarioBitcoin",
+      "source": "DiarioBitcoin",
+      "source_url": "https://www.diariobitcoin.com",
+      "query": "criptoactivos inteligencia artificial regulacion 2026",
+      "category": "cripto",
+      "lang": "es"
+    },
+    {
       "title": "Volumen cripto de América Latina creció 76% en 2025: Brasil lidera con USD $319.000 millones - DiarioBitcoin",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcXRWeXpObERGWjJ0eXBGWktmMlVXczhxak9LMDhKcTlCdXVjdHcxYTcyWWlBYUNLNTVLSjNORm15U09KbHQwak4wOVFLNjRVcDJKUElNQTBoZWlRUGx1ZkpYSUk1S09WcENIZ2tjckllNTcwWWFRMS1OQldDd1g1a0xqLWlmRGczclhHSnY0WG1rTllDWDlubC1DMng?oc=5",
       "pub_date": "2026-11-27T18:09:29+00:00",
@@ -1576,17 +1587,6 @@
       "lang": "es"
     },
     {
-      "title": "Bogotá ocupa el puesto 12 entre las ciudades con más comercios que aceptan criptomonedas, según BuyByCoins - DiarioBitcoin",
-      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPS0plTHp4a2ZoTENvTW5QdGxRdG1EV2tpSTZyZ1NBUEhBcTNkRkM5MFFjUWtnQThMei1pdGZpSWc2Q1FfT0RDVUhkMDljTkpJbG5RWXQ5a2JxVGdQZnp4RDlZOTVCV3RKTUZMTkVERUVfalEyUWtjOVNuVW1rbHB0aDVYay1iVU96aGpnTjdVX0ZaLVpOcV8zaWFSeWJXUThjanRCSEVwU25SU1F5aGpWbWJkdHBSWlhjU1hCenR3S1piMFNRc3FGNzlZM0tpMmkyU2xBSDJtSmliUXdIMTFkd1RLZVhYbUliNDhVamlTQndJSWND?oc=5",
-      "pub_date": "2026-11-20T17:39:53+00:00",
-      "description": "Bogotá ocupa el puesto 12 entre las ciudades con más comercios que aceptan criptomonedas, según BuyByCoins&nbsp;&nbsp;DiarioBitcoin",
-      "source": "DiarioBitcoin",
-      "source_url": "https://www.diariobitcoin.com",
-      "query": "criptomonedas inteligencia artificial America Latina",
-      "category": "cripto",
-      "lang": "es"
-    },
-    {
       "title": "Hong Kong publishes crypto licensing bill to regulate dealers, advisers, asset managers, custodians - Crypto News",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSnVZaEd2eDYySjIyNVp6V1pBYnRJMS1Yd05WYmt1RW1na2YxNGppYWNJSFNVOTV1SHNLT0N1WVl4Unhyc202ekFobFR3WVNGdG5aZm1SZjhseHhkUDlLSzlsT05WZWlDSzdfTWxPVnBUdC1sOXI3UlJ5c2JubmlOcw?oc=5",
       "pub_date": "2026-11-20T13:37:24+00:00",
@@ -1618,6 +1618,17 @@
       "query": "crypto AI blockchain banking 2026",
       "category": "cripto",
       "lang": "en"
+    },
+    {
+      "title": "Bogotá ocupa el puesto 12 entre las ciudades con más comercios que aceptan criptomonedas, según BuyByCoins - DiarioBitcoin",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPS0plTHp4a2ZoTENvTW5QdGxRdG1EV2tpSTZyZ1NBUEhBcTNkRkM5MFFjUWtnQThMei1pdGZpSWc2Q1FfT0RDVUhkMDljTkpJbG5RWXQ5a2JxVGdQZnp4RDlZOTVCV3RKTUZMTkVERUVfalEyUWtjOVNuVW1rbHB0aDVYay1iVU96aGpnTjdVX0ZaLVpOcV8zaWFSeWJXUThjanRCSEVwU25SU1F5aGpWbWJkdHBSWlhjU1hCenR3S1piMFNRc3FGNzlZM0tpMmkyU2xBSDJtSmliUXdIMTFkd1RLZVhYbUliNDhVamlTQndJSWND?oc=5",
+      "pub_date": "2026-11-20T08:00:00+00:00",
+      "description": "Bogotá ocupa el puesto 12 entre las ciudades con más comercios que aceptan criptomonedas, según BuyByCoins&nbsp;&nbsp;DiarioBitcoin",
+      "source": "DiarioBitcoin",
+      "source_url": "https://www.diariobitcoin.com",
+      "query": "criptomonedas inteligencia artificial America Latina",
+      "category": "cripto",
+      "lang": "es"
     },
     {
       "title": "Ethereum Foundation Forms AI Team To Bridge Blockchain and Silicon Valley - CoinMarketCap",
@@ -1972,15 +1983,26 @@
       "lang": "en"
     },
     {
-      "title": "Elizabeth Warren vows scrutiny of prediction markets, Trump family crypto ventures as Senate Banking chair - The Block",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNWkM4WmNnMUJCbnloQjNnejYybHRBdi04dGl2MldlU2twZXhCcUpNX01WbnhkVEVHU0Rsd3VtYmRuWk9CLVVOOExkQlBfaVIxMUlOUWpCWDNkTTg0R2tvWFVveEZ0MlJrLUw4V0pwTF90ZkV2Sng0VTNLeHFZbWxOeUhTMmR0UEN0TFFNMlpFOW5MTUVlNzhaR3h6Q3Q1V1o2YkpxY2FCWFZKQVU5VTMwcG5RdVZRS28tSkg3ek8wNXJEV3dNNkdIR2RIaDRqXzhNbGpOb0ZR?oc=5",
-      "pub_date": "2026-11-09T20:04:00+00:00",
-      "description": "Elizabeth Warren vows scrutiny of prediction markets, Trump family crypto ventures as Senate Banking chair&nbsp;&nbsp;The Block",
-      "source": "The Block",
-      "source_url": "https://www.theblock.co",
-      "query": "blockchain AI financial services regulation",
-      "category": "cripto",
+      "title": "FIS Warns of 22% Surge in APP Fraud Losses as AI Scams Target UK Consumers - FF News",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPM0hkNkoxSkhEaDZMRzI3bmdzSElYTkNGUENmZTlYMVJHR0JyTGpWNWR6YlVySjR4bU5HckREY3JMNTFSWko4QnRXTkV4aElqbzFLdzBPQTkxUjUzMklwMVhuZ05iUjZ5bDJlc0VvX0RTazlqVEdLclRRbXFFZ0Z1Mk9lT3pfZ1JtRnE5ZjNDTF9hemEtMWdqWDlYeGVDS1NKaWRydmFYN25ERkNyUVZJ?oc=5",
+      "pub_date": "2026-11-27T15:53:39+00:00",
+      "description": "FIS Warns of 22% Surge in APP Fraud Losses as AI Scams Target UK Consumers&nbsp;&nbsp;FF News",
+      "source": "FF News",
+      "source_url": "https://ffnews.com",
+      "query": "artificial intelligence fraud detection payments banking",
+      "category": "pagos",
       "lang": "en"
+    },
+    {
+      "title": "Colombia | Rapyd presenta la primera edición de su Índice de Confianza en Pagos Digitales - DPL News",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUXNuTFBhQ04tQ21mSU9vbmFldUFmc3RZQWpCdmd0SkdySHRIZnFVdU1fZVR4YTh4R3JQN2FxX2l3TWk2cm1qZzBhSFd3cm54NXJXQjJaYW9IU2g5VXZQQkFqQkJ1bEQ1M3ppRkR3ZVVwOE9zYUt6Z1pWMHJSUXVuOU94eVl0QXJ3aElOZHdtNUpEeERNTEY1X1Y2d0traGJ4bXcwVG5RSmpUSGJf?oc=5",
+      "pub_date": "2026-11-27T15:09:00+00:00",
+      "description": "Colombia | Rapyd presenta la primera edición de su Índice de Confianza en Pagos Digitales&nbsp;&nbsp;DPL News",
+      "source": "DPL News",
+      "source_url": "https://dplnews.com",
+      "query": "inteligencia artificial medios de pago digitales 2026",
+      "category": "pagos",
+      "lang": "es"
     },
     {
       "title": "BoU Turns to Visa’s AI Expertise to Combat Financial Cybercrime - ChimpReports",
@@ -2000,6 +2022,17 @@
       "description": "Rapyd presenta la primera edición de su Índice de Confianza en Pagos Digitales: Argentina obtiene 72,7 puntos sobre 100&nbsp;&nbsp;RoadShow",
       "source": "RoadShow",
       "source_url": "https://www.roadshow.com.ar",
+      "query": "inteligencia artificial medios de pago digitales 2026",
+      "category": "pagos",
+      "lang": "es"
+    },
+    {
+      "title": "Yuno apuesta por la inteligencia artificial para reducir pagos rechazados en el comercio electrónico - Supermercado Al Día",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQcndRdWxabHhqNWRHQi12aXlMNDJnNkk2cTR0MnVmN3pXYnAxM2xZLTFyYTNQLS15bGNRMVg5cllpMUdrNDFqNTlXMy00eHY3dnZONC1KbkNOcHZ3N1Y3TUtuWHdXa2l2MkRZenlubkRRVTFYaDZ3LXptRDdyNGNOWG50OXIySzIwQWNpZEZUeUw2Q0xyVDFqVDEtUHpQTUV6V3B6YkpreU5BQjZHZW44a2lkdW5faGt3aXdMRkpuZzc0eHhibC1NYU00ZFgzT2N5UFBGS1AxWQ?oc=5",
+      "pub_date": "2026-11-26T15:14:11+00:00",
+      "description": "Yuno apuesta por la inteligencia artificial para reducir pagos rechazados en el comercio electrónico&nbsp;&nbsp;Supermercado Al Día",
+      "source": "Supermercado Al Día",
+      "source_url": "https://supermercadoaldia.cl",
       "query": "inteligencia artificial medios de pago digitales 2026",
       "category": "pagos",
       "lang": "es"
@@ -2412,6 +2445,17 @@
       "lang": "en"
     },
     {
+      "title": "Payment fraud in the age of AI - kpmg.com",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTjZ3X1dscXNsdUpkVjV0VWZDa1haeWw2eWpnb2NQRlB4UzZFVFJPcU5zdy1BY1dPMkQ2OVJaUlBTUkdNTHZ3aXVuMjdxM0Y3WXZRREZSa18xVHVYNkNNNkdhOTVsZkRRSXBYSVVNLVFUdjkyT2FJWnpWeHNWb1gtczRn?oc=5",
+      "pub_date": "2026-11-19T08:00:00+00:00",
+      "description": "Payment fraud in the age of AI&nbsp;&nbsp;kpmg.com",
+      "source": "kpmg.com",
+      "source_url": "https://kpmg.com",
+      "query": "artificial intelligence fraud detection payments banking",
+      "category": "pagos",
+      "lang": "en"
+    },
+    {
       "title": "Incode lanza Know Your Agent: identidad para agentes IA - El Ecosistema Startup",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPamxrMEcyTXNLWHNaQUZRVVdkWklla1I4MDdGT2N0c3JCWFJheXNYVnR3MHdOMjRzVlp1VjdaclphcXAyRkFzazJqMjh3VnZseXpnd1FkaEVmZ0I1eEg0NUtHTjhseHRUSTFqN3A0SWR4Z0paTTNJZzFKcnYweHhtUnRKeW9aZU8yMUNZR2dR?oc=5",
       "pub_date": "2026-11-18T22:51:29+00:00",
@@ -2522,17 +2566,6 @@
       "lang": "en"
     },
     {
-      "title": "JPMorgan Builds One AI Model to Catch 85% More Fraud - PYMNTS.com",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWUVzZFc0ckFPWFNtVDdPSnE5dElhV3FEOFltd1k0ZkdjSWR2QWZZLUtIM2FZbWVWajBIdXJJVUZVTkdzbnJEMDZpY2FQSGc2blZNb3dwUnhERVlKNGVfbURLVmpqcHdnVHRmc1ZnaWtCN25NYUlJT3p4elVTZkxHUkhRZjYyMUtQMjhWYzFtQ3gwaEpMYndSWTJwenJrODR5ODBOalZ1Sm44Rm0zUjRITg?oc=5",
-      "pub_date": "2026-11-17T21:04:07+00:00",
-      "description": "JPMorgan Builds One AI Model to Catch 85% More Fraud&nbsp;&nbsp;PYMNTS.com",
-      "source": "PYMNTS.com",
-      "source_url": "https://www.pymnts.com",
-      "query": "artificial intelligence fraud detection payments banking",
-      "category": "pagos",
-      "lang": "en"
-    },
-    {
       "title": "Fraudes digitales en Black Friday y Cyber Monday: las señales que permiten identificar una promoción falsa potenciada por inteligencia artificial en Centroamérica - Infobae",
       "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxNOEtTOW9ucEF0dGo1aG5WU3JyRl9MblNQREp4X08wV0I0TUhhdVRVNTFMbkhvYmN4U3IwckhTMTJ2TFE2SmNjVHRiUFpNODZNQVhuUkNYVU5QLWZyLWtWWFNfRkUwR3RPLVVLUHlhWXk1VThSNEt0U0NwNVdhd3RRXzdLMjFvazhHNWtIdTUzdm5uWXV2UldzR0xoNjloUVpDSEwyYWpKOWh0Rjk5NmtGc2I4NXozejJKaW4xczk2RHZQOVJfMzB6RWJfV1Z1b0lselMtUk1NQXpBY0wxdk15c29CWnVKNnVualJBYlhOTWtnWHpLb0h4Wkx3NlBIa3ZXa1owREJtUXc2UFBlVkIxeWR0NlJBUnlzTEx1cEFhLU9oT1pEU290VV9iUdIBxgJBVV95cUxQSW41LWVYLUxtRnRMVG9hcTR6NXVJd2x6TUJrU3hBQmZkVU1jaUFwcXNVdUVFcWdpZ1pybjNjS01GYXd6RDFEYXRETVpMRXJveHBRdXJOS1FEVURNeWRVR2ppRTNFemMyNzB4bWdhU2ZlT0xtN0pVcU9BdE1sbzlwUmN0UmVnM25YckZuMURKbVN2SEZlcFFob2dMUVdraXRXVkdlSXFmdU9PbHZ0UTdBTlhUeEFmN2dVa0U1OU5kQkNMUmU3bGxyVW91SDFFRmNnOUs4TVRFT0pLQ3pwSUpibXltUUtlanl0X1ZSZVFNMnN4NjU0WlBzZmpNT3RqOFZyZE4zT3lIWGZLdUVfdzFRNWx6a3czODFZcm5aZkViN0NsOGYyNDNPOW5oU0xGOHlfTGwzTEEwaEc5Q2ZYWkN6RXNhQUxRQQ?oc=5",
       "pub_date": "2026-11-17T19:34:00+00:00",
@@ -2566,6 +2599,17 @@
       "lang": "en"
     },
     {
+      "title": "JPMorgan Builds One AI Model to Catch 85% More Fraud - PYMNTS.com",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWUVzZFc0ckFPWFNtVDdPSnE5dElhV3FEOFltd1k0ZkdjSWR2QWZZLUtIM2FZbWVWajBIdXJJVUZVTkdzbnJEMDZpY2FQSGc2blZNb3dwUnhERVlKNGVfbURLVmpqcHdnVHRmc1ZnaWtCN25NYUlJT3p4elVTZkxHUkhRZjYyMUtQMjhWYzFtQ3gwaEpMYndSWTJwenJrODR5ODBOalZ1Sm44Rm0zUjRITg?oc=5",
+      "pub_date": "2026-11-17T08:00:00+00:00",
+      "description": "JPMorgan Builds One AI Model to Catch 85% More Fraud&nbsp;&nbsp;PYMNTS.com",
+      "source": "PYMNTS.com",
+      "source_url": "https://www.pymnts.com",
+      "query": "artificial intelligence fraud detection payments banking",
+      "category": "pagos",
+      "lang": "en"
+    },
+    {
       "title": "Buen Fin 2026: Alerta por tiendas clonadas con IA y códigos QR maliciosos - Imagen Radio",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWXFNOFVWYU95bWJOT2otTDRobGV5Q3NvTjlUdl9mWVRHOFItbkZRX2dieU9yOXZiakVpYnltVHdjVW5KTUpENDhSS0JoRlRFanZKVlhvU2JpUHctLWc3Q2plU09pczM3SXVQYlZpajlfNzNHTnNZQmFmak0xcFZGbjlRanItV1BGU2NnX1JDZXQwTE9KTEoteUlTc1hBTXhGWEVJSdIBqgFBVV95cUxNRGJXdTVKaGctcGh6YUdhT2NsaW1IMUF1T2F1UnJ2ZXBTcnQ1ckJGUHlfWUlldm44WnhETEJVelBUV0d2TnJCLXgwOWpuRmlrOVdMYTZsWE1pQjlqb2wzMjNmM0ZncVFTYkNpRi1fck90bzJ4ZHp1N1pudjRITV95SGdDcE5HQnI1ckxxcUd1ZS1hUlpwVnhoRkNLYkItUFE0eGh4bzZPSmF4Zw?oc=5",
       "pub_date": "2026-11-17T08:00:00+00:00",
@@ -2594,50 +2638,6 @@
       "description": "Amid a cybersecurity crisis this summer, OpenAI CEO Sam Altman reportedly spoke numerous times with Goodfire. That company, per a report Monday (Nov. 16) by The Information, makes technology designed to determine why artificial intelligence (AI) models behave how they do, and how to keep them from going rogue. At one point, a senior OpenAI [&#8230;]\nThe post OpenAI Weighed $5 Billion Deal For AI Behavior Firm Goodfire appeared first on PYMNTS.com.",
       "source": "",
       "source_url": "https://www.pymnts.com/cybersecurity/2026/openai-weighed-5-billion-deal-for-ai-behavior-firm-goodfire/",
-      "query": "https://www.pymnts.com/feed/",
-      "category": "pagos",
-      "lang": "en"
-    },
-    {
-      "title": "Walmart’s Low-Price Retail Strategy Faces a Profit Test This Earnings",
-      "link": "https://www.pymnts.com/news/retail/2026/walmarts-low-price-retail-strategy-faces-a-profit-test-this-earnings/",
-      "pub_date": "2026-11-16T20:30:39+00:00",
-      "description": "Walmart has spent years making low prices its competitive advantage. Now, it faces the more complicated test of proving that the customers attracted by those prices are worth more to the business. When the retail giant reports fiscal third-quarter earnings this Thursday (Nov. 19), investors will be looking beyond comparable sales and holiday forecasts for [&#8230;]\nThe post Walmart’s Low-Price Retail Strategy Faces a Profit Test This Earnings appeared first on PYMNTS.com.",
-      "source": "",
-      "source_url": "https://www.pymnts.com/news/retail/2026/walmarts-low-price-retail-strategy-faces-a-profit-test-this-earnings/",
-      "query": "https://www.pymnts.com/feed/",
-      "category": "pagos",
-      "lang": "en"
-    },
-    {
-      "title": "AAA Says High Prices May End 5-Year Growth Streak in Thanksgiving Travel",
-      "link": "https://www.pymnts.com/transportation/2026/aaa-says-high-prices-may-end-5-year-growth-streak-in-thanksgiving-travel/",
-      "pub_date": "2026-11-16T20:28:51+00:00",
-      "description": "AAA expects the number of Americans traveling at least 50 miles from home for Thanksgiving to decline by 0.1% this year after rising in each of the last five years and reaching new record highs in each of the last three years, the provider of automotive, travel, insurance and financial services said in a Monday [&#8230;]\nThe post AAA Says High Prices May End 5-Year Growth Streak in Thanksgiving Travel appeared first on PYMNTS.com.",
-      "source": "",
-      "source_url": "https://www.pymnts.com/transportation/2026/aaa-says-high-prices-may-end-5-year-growth-streak-in-thanksgiving-travel/",
-      "query": "https://www.pymnts.com/feed/",
-      "category": "pagos",
-      "lang": "en"
-    },
-    {
-      "title": "Swift and Hong Kong Monetary Authority Test Tokenized Deposits for Cross-Border Transactions",
-      "link": "https://www.pymnts.com/news/cross-border-payments/2026/swift-and-hong-kong-monetary-authority-test-tokenized-deposits-for-cross-border-transactions/",
-      "pub_date": "2026-11-16T20:07:31+00:00",
-      "description": "The Hong Kong Monetary Authority (HKMA) has strengthened its collaboration with Swift to explore the use of tokenized deposits for cross-border transactions, HKMA said in a Monday (Nov. 16) press release. HKMA and Swift have partnered since 2023 to examine interoperability between central bank digital currency (CBDC) systems through Project Ensemble Sandbox. Now, to further [&#8230;]\nThe post Swift and Hong Kong Monetary Authority Test Tokenized Deposits for Cross-Border Transactions appeared first on PYMNTS.com.",
-      "source": "",
-      "source_url": "https://www.pymnts.com/news/cross-border-payments/2026/swift-and-hong-kong-monetary-authority-test-tokenized-deposits-for-cross-border-transactions/",
-      "query": "https://www.pymnts.com/feed/",
-      "category": "pagos",
-      "lang": "en"
-    },
-    {
-      "title": "Starling Founder Launches Agentic AI-Focused Bank Lockwood",
-      "link": "https://www.pymnts.com/news/banking/2026/starling-founder-launches-agentic-ai-focused-bank-lockwood/",
-      "pub_date": "2026-11-16T20:02:41+00:00",
-      "description": "The founder of British neobank Starling is reportedly embarking on an artificial intelligence (AI)-focused banking venture. Anne Boden is using some of the proceeds from selling her shares in her former company to help launch her new startup Lockwood, The Times reported Sunday (Nov. 15). “I’m building a bank that’s going to be built by [&#8230;]\nThe post Starling Founder Launches Agentic AI-Focused Bank Lockwood appeared first on PYMNTS.com.",
-      "source": "",
-      "source_url": "https://www.pymnts.com/news/banking/2026/starling-founder-launches-agentic-ai-focused-bank-lockwood/",
       "query": "https://www.pymnts.com/feed/",
       "category": "pagos",
       "lang": "en"
@@ -2874,6 +2874,17 @@
       "lang": "es"
     },
     {
+      "title": "OpenAI activa ChatGPT Ads en 14 países latinos: publicidad en español en la IA - Infobae",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdE96OFVYZFRJYnBjNnhxNm1JcDlycmhoQm5laWpwU2NDbUFIX3dvdkJDQWZWS0lFYnFjMUx3OUNYdFUtLXJaYTlBdjQ4dVVaaVRtNnd3UGVQaXNXbEhpeXU5X3JMNGRXM190ektzZlJrRjNia0xsbUNoNk0xWHNWejJlWmpINEZhek5nVDc1QjJBdHdCdC1TLWFFUWlqRlpvdFowVDFEX0tYeGliWlF6X1NZUHNTclFsaHRV0gHWAUFVX3lxTE1YNGJYUEdQM2k3SnJrSEhFNk1Dc19fQjQtZTNjRnUtSzBuX1NVU0hNWGVQYlduTGNHTXh3Sk5SOWNMUHo4NEF6cnlwbTZHWnpIc0ltY2dUU0Z4THRGT2tHTldIMFpoVG1BbEUyYkpHOFNBS3hJc19wOWNDRFdxamFnZW5WbmFrdEtnU2E5djJwcUNsTlpqWWdiTzVPTXhhcTVqQVdBN3hRZGdTd3ZZMzdJVUFvSXE4SHk1NHdxY3dSSnl2STJLZlBidWJKTnRKZzRiUXJVdlE?oc=5",
+      "pub_date": "2026-11-16T08:00:00+00:00",
+      "description": "OpenAI activa ChatGPT Ads en 14 países latinos: publicidad en español en la IA&nbsp;&nbsp;Infobae",
+      "source": "Infobae",
+      "source_url": "https://www.infobae.com",
+      "query": "inteligencia artificial banca Colombia Panama El Salvador Guatemala 2026",
+      "category": "latam",
+      "lang": "es"
+    },
+    {
       "title": "Cómo desarrollar una IA capaz de operar en toda la empresa",
       "link": "https://www.technologyreview.es/article/como-desarrollar-una-ia-capaz-de-operar-en-toda-la-empresa",
       "pub_date": "2026-11-16T08:00:00+00:00",
@@ -3061,10 +3072,10 @@
       "lang": "es"
     },
     {
-      "title": "What is ueno bank and how did it trigger Paraguay's political crisis? - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTXhGQVB4TkhRLUdwZWF3MlJxV0k3VmpHNlRGQ0NpZEpDU2NsZFdpTnF5LVFZZFlYUkFSQU1BWThoSmsxVVV6MFV1RGxpRGwzR3Z2US04MDd4b05zaC1FMG9fcVUzREl1TXVZY2NSNjRCdklramgyaXhhZnJXYXctWXpWb21MNzdQUTlpWVh3N3dzdTF4TWRhUVhwWV8xamxEMkM5aThVaW5XdDZyMG4xZ3JkRVlhMWs?oc=5",
+      "title": "Paraguay's Peña resigns as bank collapse triggers political crisis - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWGc3WWZCT3BZUUFMY3E0VW43Z244SWNKVUk4NS1RZ1RHVGVSdG1RSVNKVjFaZGdlQjktT2JvcElpNEVvMllaNTdIbWRMdmdQZ1F3RjZwMThjcVU5X1pYY20wajc0MzIyenBHX3MtaEVRRnpRTC16TWdITnA4QWZxcFhtNHh0UlR0YlZ2UkVqUmF4YXZWejdWY2xsZ0c2bm5oWUNiczZnWms4NHo2eHctcHJKSHJEMmNDQmtZ?oc=5",
       "pub_date": "2026-11-05T08:00:00+00:00",
-      "description": "What is ueno bank and how did it trigger Paraguay's political crisis?&nbsp;&nbsp;Reuters",
+      "description": "Paraguay's Peña resigns as bank collapse triggers political crisis&nbsp;&nbsp;Reuters",
       "source": "Reuters",
       "source_url": "https://www.reuters.com",
       "query": "AI banking Latin America Colombia Panama 2026",
@@ -3072,10 +3083,10 @@
       "lang": "en"
     },
     {
-      "title": "Paraguay's Peña resigns as bank collapse triggers political crisis - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWGc3WWZCT3BZUUFMY3E0VW43Z244SWNKVUk4NS1RZ1RHVGVSdG1RSVNKVjFaZGdlQjktT2JvcElpNEVvMllaNTdIbWRMdmdQZ1F3RjZwMThjcVU5X1pYY20wajc0MzIyenBHX3MtaEVRRnpRTC16TWdITnA4QWZxcFhtNHh0UlR0YlZ2UkVqUmF4YXZWejdWY2xsZ0c2bm5oWUNiczZnWms4NHo2eHctcHJKSHJEMmNDQmtZ?oc=5",
+      "title": "What is ueno bank and how did it trigger Paraguay's political crisis? - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTXhGQVB4TkhRLUdwZWF3MlJxV0k3VmpHNlRGQ0NpZEpDU2NsZFdpTnF5LVFZZFlYUkFSQU1BWThoSmsxVVV6MFV1RGxpRGwzR3Z2US04MDd4b05zaC1FMG9fcVUzREl1TXVZY2NSNjRCdklramgyaXhhZnJXYXctWXpWb21MNzdQUTlpWVh3N3dzdTF4TWRhUVhwWV8xamxEMkM5aThVaW5XdDZyMG4xZ3JkRVlhMWs?oc=5",
       "pub_date": "2026-11-05T08:00:00+00:00",
-      "description": "Paraguay's Peña resigns as bank collapse triggers political crisis&nbsp;&nbsp;Reuters",
+      "description": "What is ueno bank and how did it trigger Paraguay's political crisis?&nbsp;&nbsp;Reuters",
       "source": "Reuters",
       "source_url": "https://www.reuters.com",
       "query": "AI banking Latin America Colombia Panama 2026",
@@ -3292,17 +3303,6 @@
       "lang": "es"
     },
     {
-      "title": "Combinar la autonomía de la IA industrial y el control humano",
-      "link": "https://www.technologyreview.es/article/combinar-la-autonomia-de-la-ia-industrial-y-el-control-humano",
-      "pub_date": "2026-10-28T08:00:00+00:00",
-      "description": "Los gemelos digitales vivos están ayudando a que las plantas industriales funcionen más como sistemas vivos y sentando las bases para que las industrias operen en sincronía.",
-      "source": "",
-      "source_url": "https://www.technologyreview.es/article/combinar-la-autonomia-de-la-ia-industrial-y-el-control-humano",
-      "query": "https://www.technologyreview.es/feed/",
-      "category": "latam",
-      "lang": "es"
-    },
-    {
       "title": "Context Scaling: A New Frontier of AI Scaling",
       "link": "https://arxiv.org/abs/2611.33160",
       "pub_date": "2026-11-27T00:00:00-05:00",
@@ -3433,6 +3433,17 @@
       "query": "https://arxiv.org/rss/cs.AI",
       "category": "impacto",
       "lang": "en"
+    },
+    {
+      "title": "Nuevo nombramiento en Microsoft España - HayCanal",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9CUGNFdjR3OEowVW50elNKdmstM2d4RzRqM0s4Q2JDRTZpNU1vcUx1OWVTRm00U1ViOXU3R2M2Y2FrMkZock1XS015ZVY5dHkwMUY4THlnTmpfNzJGaW1kcUJaUWtpYkRrMExSaHNvQllJekdqWEZtbFhRN3VmZDg?oc=5",
+      "pub_date": "2026-11-26T12:32:34+00:00",
+      "description": "Nuevo nombramiento en Microsoft España&nbsp;&nbsp;HayCanal",
+      "source": "HayCanal",
+      "source_url": "https://haycanal.com",
+      "query": "transformacion inteligencia artificial alta direccion banca",
+      "category": "impacto",
+      "lang": "es"
     },
     {
       "title": "Irreducible Governance Structure for Autonomous Agent Systems: Fair Allocation, Strategy-Proofness, and Multi-Scale Composition",
@@ -3952,20 +3963,9 @@
       "lang": "en"
     },
     {
-      "title": "Language Models Can Rewrite Their Own Weights",
-      "link": "https://arxiv.org/abs/2611.21885",
-      "pub_date": "2026-11-19T00:00:00-05:00",
-      "description": "arXiv:2611.21885v2 Announce Type: new \nAbstract: A language model is trained once and frozen. Making it better takes another training run, or a prompt, a harness or extra computation at inference that is gone once the task ends. We show a third way: to our knowledge for the first time, a language model rewrites its own weights by its own reasoning and becomes better, with no gradients and no training. We call this self-rewriting: the model is its own optimizer. In earlier work, a frontier model edited a much smaller one; here an open 27B model, given its weights, its graded answers and the ability to run itself, diagnoses its own failure and rewrites the weights behind it. It surpasses itself: its own edit makes it 6.6 points more accurate on problems it never saw. It keeps getting better: it tests its edits on practice problems and submits only what works, each edit improving on the last, and over eight consecutive sessions its accuracy only rises. It repairs a damaged copy of itself, like a broken robot that fixes itself without being rebuilt: the copy solves almost nothing, yet with no retraining and without ever reading the original weights, the model brings it back to over 80% of the original accuracy on image tasks it never saw. And the ability emerges with scale: in one model family, the smaller models make no edit or break themselves, and only the largest improves and repairs itself. Unlike test-time scaling, self-rewriting writes its gain into the weights, at no cost per answer; unlike training, it runs only forward passes, as serving does. The wall between training and inference is a limit of our tools, not a property of intelligence. We believe self-rewriting is a necessary step toward recursive self-improvement: a model that, like a human, does not separate training from inference could keep upgrading itself for life, with no larger model, no harness or prompt engineering, and no pre- or post-training.",
-      "source": "",
-      "source_url": "https://arxiv.org/abs/2611.21885",
-      "query": "https://arxiv.org/rss/cs.AI",
-      "category": "impacto",
-      "lang": "en"
-    },
-    {
       "title": "Fintech Appointments – CEO, CFO & Board Moves - FF News",
       "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBVQkx5cTZoSHlTU0VXbnpVSnVVbWpjUUl5MnVBNUpKWm13c05aTXVNN0I4MHh4a2dYQXhLbFQ0R2NabWVTU2E2dnEwMktReUxx?oc=5",
-      "pub_date": "2026-11-26T23:48:30+00:00",
+      "pub_date": "2026-11-28T08:38:39+00:00",
       "description": "Fintech Appointments – CEO, CFO & Board Moves&nbsp;&nbsp;FF News",
       "source": "FF News",
       "source_url": "https://ffnews.com",
@@ -4112,7 +4112,7 @@
       "description": "Top HR Executives and Leaders in the World: Global 100 2026&nbsp;&nbsp;www.hcamag.com",
       "source": "www.hcamag.com",
       "source_url": "https://www.hcamag.com",
-      "query": "AI leadership banking executives strategy 2026",
+      "query": "AI C-suite human-centered leadership banking",
       "category": "liderazgo",
       "lang": "en"
     },
@@ -4124,6 +4124,17 @@
       "source": "www.hcamag.com",
       "source_url": "https://www.hcamag.com",
       "query": "AI C-suite human-centered leadership banking",
+      "category": "liderazgo",
+      "lang": "en"
+    },
+    {
+      "title": "The CFO at the center of Amazon’s AI spending blitz - Business Insider",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQOWRHWFZwWEQtZE5jMnF5bGtkMUtKZUJnOHlYY2YxWlNUV291Y1htS09HZjVwTFBxb01GdkFCdl9JRWs1eElPYkREWVNxd0lzQkxJZkdGY0RrR3F5UlFLLWJNd3JrM0FKb1BBTzN0ck9HblFsN0NtQ1RpRGJqYU9SMUM2ekU1a1ZEQXFxclQ4MkNNYXNzWkE?oc=5",
+      "pub_date": "2026-11-23T10:00:00+00:00",
+      "description": "The CFO at the center of Amazon’s AI spending blitz&nbsp;&nbsp;Business Insider",
+      "source": "Business Insider",
+      "source_url": "https://www.businessinsider.com",
+      "query": "CEO CFO artificial intelligence strategy financial sector",
       "category": "liderazgo",
       "lang": "en"
     },
@@ -4247,6 +4258,17 @@
       "query": "https://arxiv.org/rss/econ.GN",
       "category": "liderazgo",
       "lang": "en"
+    },
+    {
+      "title": "Libro de pases - Ambito",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE12M3QwMDVnbnd5S1ZzbEgtOHdseUZJU21XTjlRRERiVFF0dEctcU9GRm92Ui1wdENHY3FCSVgzNFhVYnB1azd3bGtjVmhUN3hBV0Z2TGFCQlFzUFFXamc1cGd30gFnQVVfeXFMTmoyTjB1aEppRUZXMWM0elRpT0hWUzQ2YWN6dEVOTFlUeVNVZkY0R2VrVmREVmQ0Z0k0dF82RXNia0tIem1mZDc2cE94MXhGYmNaV01WR2JtUThvM2QwRlItdEJPTDhzWQ?oc=5",
+      "pub_date": "2026-11-19T17:25:00+00:00",
+      "description": "Libro de pases&nbsp;&nbsp;Ambito",
+      "source": "Ambito",
+      "source_url": "https://www.ambito.com",
+      "query": "CEO CFO estrategia inteligencia artificial banco",
+      "category": "liderazgo",
+      "lang": "es"
     },
     {
       "title": "The Adecco Group global study: AI delivers more value when people are involved in work redesign - Yahoo Finance",
@@ -4493,7 +4515,7 @@
     {
       "title": "Clima de Negocios: planes y desafíos de la fintech que ya es banco, desembarcó en Brasil y vale USD 500 millones - Infobae",
       "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPX1JuaTR1STRwTWYteFdwWm9FeWhuNWJrdHFleEVlbVhrcGN5aUpyVzNpQUFob25ycUVPSGN3TFFqUTIyNE9DYUJyd2xiT3hWS1h5WlAyUFhZTnNyaUlLMmFvZjBsdDBJRWw5aWwxZ1J1MVRDU3A4WmZYUG1YR2ZDY0Y2bnJicExCVjhIVjRzUE9DbS0yVVNwTGdkdjV2dWFmbllCZmN0V0U5MmZUTnZZb1NDWVlaLXhWRU1NdndQb3Rhb0cxcVEtZkZyZUdQOURtUTU3SHdFOFhnTWFiejlzV0V5ZEcxRUljUC01UlVGSEhvWkxyajlnM2lLcW91YldqQkY4TUZB0gGgAkFVX3lxTE5uTUxhWGkwTnludi04MHR6SUI5R0paMGxTbVpJVHlOU1ZLNVBweW5EWWpJZnVCWUJKVFdjcUxjZGY1MG9jQVBHc3J2QXYtZlhwc0RJX3FQQnZFMGJiQ0k1X24xenNQZ2FfYXVVSnNjTm1zLVlJSkF5WkRqdzlYR0QwTUU3NElHdzVrT2pRbVR1VzlJM1NFY0ZXRFJoTnFWTlpjZ25TbDUxQTQ4ZjVZVC1TaHlSd1NnaEE1NHAyWi1jU2tQQXBPSXlJRm12Z2dXVTNvbXRzNEFfLWtXVGIybVI5V3ZRNEJYNjY2LWFRbzVsUEltckl1Yk14ZkpCeU9KWmY2N1dFS2JzdnFLUVEyNkpUb05xN3F4NGZ5YmcxOEJmSw?oc=5",
-      "pub_date": "2026-11-14T08:00:00+00:00",
+      "pub_date": "2026-11-15T08:00:00+00:00",
       "description": "Clima de Negocios: planes y desafíos de la fintech que ya es banco, desembarcó en Brasil y vale USD 500 millones&nbsp;&nbsp;Infobae",
       "source": "Infobae",
       "source_url": "https://www.infobae.com",
@@ -4601,26 +4623,15 @@
       "lang": "en"
     },
     {
-      "title": "Choosing Complexity: Cognitive Ability, Overconfidence, and Task Choice",
-      "link": "https://arxiv.org/abs/2611.13259",
-      "pub_date": "2026-11-11T00:00:00-05:00",
-      "description": "arXiv:2611.13259v1 Announce Type: cross \nAbstract: Workers and organizations routinely choose between complex tasks that differ in their success-payment tradeoff. We study how cognitive ability and overconfidence shape this choice of task complexity, both theoretically and experimentally. Consistent with our model, we find that more cognitively able individuals choose more complex tasks. Conditional on cognitive ability, we find that more overconfident individuals also choose more complex tasks. In about 75% of the decisions, subjects pick their payoff-maximizing task, and higher cognitive ability is weakly associated with more efficient choices of task complexity. But errors are strikingly one-sided: those who fail to choose optimally pick tasks that are too complex. Our findings suggest that organizations should pair task menus and incentives for choosing more complex tasks with information and feedback that help workers assess their ability and probability of success. This preserves the benefits of self-selection while reducing costly overreach.",
+      "title": "Cómo reunir todos tus juegos de Epic Games, GOG y Amazon en una sola aplicación para Windows, Mac y Linux",
+      "link": "https://hipertextual.com/guias/heroic-games-launcher-lanzador-juegos-epic-gog-amazon/",
+      "pub_date": "2026-11-28T08:00:00+00:00",
+      "description": "El juego en PC vive una época dorada en la que cuesta elegir a qué juego jugar ante tanta oferta disponible. Para bien o para mal, han proliferado tiendas de juegos digitales por doquier en las que resulta muy fácil comprar un título, descargarlo e instalarlo en tu ordenador. Además, tal es la competencia que [&#8230;]\nSeguir leyendo: Cómo reunir todos tus juegos de Epic Games, GOG y Amazon en una sola aplicación para Windows, Mac y Linux",
       "source": "",
-      "source_url": "https://arxiv.org/abs/2611.13259",
-      "query": "https://arxiv.org/rss/econ.GN",
-      "category": "liderazgo",
-      "lang": "en"
-    },
-    {
-      "title": "Optimal Trading Speed on Blockchain",
-      "link": "https://arxiv.org/abs/2611.13616",
-      "pub_date": "2026-11-11T00:00:00-05:00",
-      "description": "arXiv:2611.13616v1 Announce Type: cross \nAbstract: On blockchain-based exchanges, faster blocks weaken the priority-fee competition among arbitrageurs and shift rents from the block producer to them. Equilibrium liquidity peaks at an interior block speed; beyond a threshold, an active liquidity provider cream-skims and passive capital shrinks. Evidence from the Base Flashblocks upgrade, a tenfold block-speed increase, confirms the predictions. Priority-fee bids decrease sharply and arbitrageurs' net profit rises. The active liquidity provider rebalances faster, avoids toxic flow, and earns a higher profit. Pool depth falls and effective spreads widen despite closer tracking of external prices.",
-      "source": "",
-      "source_url": "https://arxiv.org/abs/2611.13616",
-      "query": "https://arxiv.org/rss/econ.GN",
-      "category": "liderazgo",
-      "lang": "en"
+      "source_url": "https://hipertextual.com/guias/heroic-games-launcher-lanzador-juegos-epic-gog-amazon/",
+      "query": "https://hipertextual.com/feed",
+      "category": "habilidades",
+      "lang": "es"
     },
     {
       "title": "La batalla por el talento - Forbes Colombia",
@@ -5267,17 +5278,6 @@
       "description": "Is AI Equaliser or Disruptor for Bangladesh’s Economy?&nbsp;&nbsp;Daily Sun",
       "source": "Daily Sun",
       "source_url": "http://www.daily-sun.com",
-      "query": "artificial intelligence technical skills finance workers",
-      "category": "habilidades",
-      "lang": "en"
-    },
-    {
-      "title": "Is AI Equaliser or Disruptor for Bangladesh’s Economy? - Daily Sun",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE40NWhGWDlIU2hnbU5Jd1FJOWJnQmdfMzlXTks1bEtwS0VFUW5RX2x2Yl9DdUhxSmI4YklBcTRHa3B0SFM1aVpsUkJIOUhBSGNhcXc?oc=5",
-      "pub_date": "2026-11-04T18:00:00+00:00",
-      "description": "Is AI Equaliser or Disruptor for Bangladesh’s Economy?&nbsp;&nbsp;Daily Sun",
-      "source": "Daily Sun",
-      "source_url": "https://www.daily-sun.com",
       "query": "artificial intelligence technical skills finance workers",
       "category": "habilidades",
       "lang": "en"
