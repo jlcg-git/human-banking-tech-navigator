@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T19:14:06.378704+00:00",
+  "updated_at": "2026-12-06T19:15:43.220005+00:00",
   "total": 480,
   "items": [
     {
@@ -190,17 +190,6 @@
       "lang": "es"
     },
     {
-      "title": "AI Agents Threaten Traditional Banking - varindia",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4zbzcxVFlLb1N0dE5WS3dKQk5OTkRFQmp2dmNCYzlRRFpGYWhEd0ZaaEdBd1hiaUo0Si1mWUJEVGY0d0h6XzFabVViTXlaT1A2cmh0MnBEcjNEZVJ4ekFlTTFTVmVXZ2hYRjMzZmVWTkgwV3Q4VWRv?oc=5",
-      "pub_date": "2026-11-19T08:00:00+00:00",
-      "description": "AI Agents Threaten Traditional Banking&nbsp;&nbsp;varindia",
-      "source": "varindia",
-      "source_url": "https://www.varindia.com",
-      "query": "AI traditional banking transformation 2026",
-      "category": "banca_trad",
-      "lang": "en"
-    },
-    {
       "title": "Will AI Replace Finance Jobs? What’s Changing, What’s at Risk, and What’s Next - Intuit",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQeEI4QjlkdmJaYk1JOVhIWUw0RGwyc0JFb3BMc0VSeldUVWtuQW5CLUJ1VUMxM3NYVFY2UEZFV3c5Z2FXQ1FGRTZzREs5a2hRN1QyX29TNGg4bENGejB5SlpLcjZjVy1tWlYxd29SVkJmOVFBak1STG5NYkw1d3VWbHhBUQ?oc=5",
       "pub_date": "2026-11-19T08:00:00+00:00",
@@ -208,6 +197,17 @@
       "source": "Intuit",
       "source_url": "https://www.intuit.com",
       "query": "artificial intelligence bank credit risk automation",
+      "category": "banca_trad",
+      "lang": "en"
+    },
+    {
+      "title": "AI Agents Threaten Traditional Banking - varindia",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4zbzcxVFlLb1N0dE5WS3dKQk5OTkRFQmp2dmNCYzlRRFpGYWhEd0ZaaEdBd1hiaUo0Si1mWUJEVGY0d0h6XzFabVViTXlaT1A2cmh0MnBEcjNEZVJ4ekFlTTFTVmVXZ2hYRjMzZmVWTkgwV3Q4VWRv?oc=5",
+      "pub_date": "2026-11-19T08:00:00+00:00",
+      "description": "AI Agents Threaten Traditional Banking&nbsp;&nbsp;varindia",
+      "source": "varindia",
+      "source_url": "https://www.varindia.com",
+      "query": "AI traditional banking transformation 2026",
       "category": "banca_trad",
       "lang": "en"
     },
@@ -1037,17 +1037,6 @@
       "lang": "es"
     },
     {
-      "title": "Clara levanta US$105M para su fintech con IA en LATAM - El Ecosistema Startup",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUklWSV94UXZfVzlZN3B6VzJ2eUpTM0poZmZqZXA1N3FXcmMyMnp1ZXpqSDRMRFgydzItQ3pmczU5UkY2dTFiN0NhNnBtSUU2bEpSN3pSbmRLZnJRYkpZSHJHdi1rOVhWRm4wUWFLQ3EyeUhmV2RSckM2TDQwZmlvN3JCN0l4TlFPbllF?oc=5",
-      "pub_date": "2026-11-12T10:33:23+00:00",
-      "description": "Clara levanta US$105M para su fintech con IA en LATAM&nbsp;&nbsp;El Ecosistema Startup",
-      "source": "El Ecosistema Startup",
-      "source_url": "https://ecosistemastartup.com",
-      "query": "fintech IA expansion America Latina",
-      "category": "neobancos",
-      "lang": "es"
-    },
-    {
       "title": "2027 Banking and Capital Markets Outlook - Deloitte",
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNMXJ6LXdSdVFkOGFjTWtGRHFRZFdMZUh0Qnd5ZWhkaGRtc2RSbnRoYXJPdmRDNFc4WkhmVGtmeFJDbmQ4andYNDRoTS1UNWV2YUg5a2pCY0N2V2c5Vkd3aEtSR1BGcTAtS0lncGZnNFd0STFJa18tZWVVZ0JRZmhIOXNocGVSa240bVlsdWhPTEJXMkxJZW9iSkc4SmJVOVlnTGFhRU16dENLaFRzc21IaWNnX0VrNER1TTA5Rko2Q2Foek5MMExBdDRwanpOQlE?oc=5",
       "pub_date": "2026-11-12T08:00:00+00:00",
@@ -1057,6 +1046,17 @@
       "query": "digital bank artificial intelligence product innovation",
       "category": "neobancos",
       "lang": "en"
+    },
+    {
+      "title": "Clara levanta US$105M para su fintech con IA en LATAM - El Ecosistema Startup",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUklWSV94UXZfVzlZN3B6VzJ2eUpTM0poZmZqZXA1N3FXcmMyMnp1ZXpqSDRMRFgydzItQ3pmczU5UkY2dTFiN0NhNnBtSUU2bEpSN3pSbmRLZnJRYkpZSHJHdi1rOVhWRm4wUWFLQ3EyeUhmV2RSckM2TDQwZmlvN3JCN0l4TlFPbllF?oc=5",
+      "pub_date": "2026-11-12T08:00:00+00:00",
+      "description": "Clara levanta US$105M para su fintech con IA en LATAM&nbsp;&nbsp;El Ecosistema Startup",
+      "source": "El Ecosistema Startup",
+      "source_url": "https://ecosistemastartup.com",
+      "query": "fintech IA expansion America Latina",
+      "category": "neobancos",
+      "lang": "es"
     },
     {
       "title": "Nigeria’s Rex Africa launches AI-native bank with conversational financial agent - - Disrupt Africa",
@@ -1398,6 +1398,17 @@
       "query": "criptoactivos inteligencia artificial regulacion 2026",
       "category": "cripto",
       "lang": "es"
+    },
+    {
+      "title": "Bitcoin tumbles as AI breakthroughs intensify fears about security of crypto - CNN",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1LeDYzZkxTOHdvRG8tVlc2NVFPTUtyWWNhaFhuR2tzazBTVFVhQlJHTzJqNTN6SEx5ZkRjSFdnZHhQcFpDTjB6MHo2RS16VmR2Rk5EREZqbUlOcmhwNUlUcUlGTDZFYW9pa3ROaXNJTDRaSF96bHZGRXRMNA?oc=5",
+      "pub_date": "2026-12-03T16:32:49+00:00",
+      "description": "Bitcoin tumbles as AI breakthroughs intensify fears about security of crypto&nbsp;&nbsp;CNN",
+      "source": "CNN",
+      "source_url": "https://www.cnn.com",
+      "query": "crypto AI blockchain banking 2026",
+      "category": "cripto",
+      "lang": "en"
     },
     {
       "title": "House Lawmakers Clash Over Financial Innovation and Consumer Rules - Legis1",
@@ -1917,17 +1928,6 @@
       "lang": "en"
     },
     {
-      "title": "Bogotá ocupa el puesto 12 entre las ciudades con más comercios que aceptan criptomonedas, según BuyByCoins - DiarioBitcoin",
-      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPS0plTHp4a2ZoTENvTW5QdGxRdG1EV2tpSTZyZ1NBUEhBcTNkRkM5MFFjUWtnQThMei1pdGZpSWc2Q1FfT0RDVUhkMDljTkpJbG5RWXQ5a2JxVGdQZnp4RDlZOTVCV3RKTUZMTkVERUVfalEyUWtjOVNuVW1rbHB0aDVYay1iVU96aGpnTjdVX0ZaLVpOcV8zaWFSeWJXUThjanRCSEVwU25SU1F5aGpWbWJkdHBSWlhjU1hCenR3S1piMFNRc3FGNzlZM0tpMmkyU2xBSDJtSmliUXdIMTFkd1RLZVhYbUliNDhVamlTQndJSWND?oc=5",
-      "pub_date": "2026-11-20T08:00:00+00:00",
-      "description": "Bogotá ocupa el puesto 12 entre las ciudades con más comercios que aceptan criptomonedas, según BuyByCoins&nbsp;&nbsp;DiarioBitcoin",
-      "source": "DiarioBitcoin",
-      "source_url": "https://www.diariobitcoin.com",
-      "query": "criptomonedas inteligencia artificial America Latina",
-      "category": "cripto",
-      "lang": "es"
-    },
-    {
       "title": "A quién afectarían las cuatro nuevas licencias cripto que propone Hong Kong - DiarioBitcoin",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSFhEaTB4ZkN3LVNnMXBPSmppYjNGMHFoZG9pQ2lrRXp0ZmdOUFJpSEpXQWptNUcybnQ4SEM5TV9taVRNMXkxY3VZUC1mSmJFYUp5RmQ1VXRaRmtOdXlHY1lRUWRNZFE3MlZvTHBBclRmQWJwZ0x0UkYwVG1wM2ZUR0pSamlCZUdfZlZMbURvdVNlaEE3eklTTWk4eUV1T2VHNG9iRXUzN3lvSGFmTHVCYTFuOGp2czVp?oc=5",
       "pub_date": "2026-11-20T08:00:00+00:00",
@@ -1935,6 +1935,17 @@
       "source": "DiarioBitcoin",
       "source_url": "https://www.diariobitcoin.com",
       "query": "criptoactivos inteligencia artificial regulacion 2026",
+      "category": "cripto",
+      "lang": "es"
+    },
+    {
+      "title": "Bogotá ocupa el puesto 12 entre las ciudades con más comercios que aceptan criptomonedas, según BuyByCoins - DiarioBitcoin",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPS0plTHp4a2ZoTENvTW5QdGxRdG1EV2tpSTZyZ1NBUEhBcTNkRkM5MFFjUWtnQThMei1pdGZpSWc2Q1FfT0RDVUhkMDljTkpJbG5RWXQ5a2JxVGdQZnp4RDlZOTVCV3RKTUZMTkVERUVfalEyUWtjOVNuVW1rbHB0aDVYay1iVU96aGpnTjdVX0ZaLVpOcV8zaWFSeWJXUThjanRCSEVwU25SU1F5aGpWbWJkdHBSWlhjU1hCenR3S1piMFNRc3FGNzlZM0tpMmkyU2xBSDJtSmliUXdIMTFkd1RLZVhYbUliNDhVamlTQndJSWND?oc=5",
+      "pub_date": "2026-11-20T08:00:00+00:00",
+      "description": "Bogotá ocupa el puesto 12 entre las ciudades con más comercios que aceptan criptomonedas, según BuyByCoins&nbsp;&nbsp;DiarioBitcoin",
+      "source": "DiarioBitcoin",
+      "source_url": "https://www.diariobitcoin.com",
+      "query": "criptomonedas inteligencia artificial America Latina",
       "category": "cripto",
       "lang": "es"
     },
@@ -1967,17 +1978,6 @@
       "description": "WhiteBIT Turns Eight: From a Crypto Exchange to a Global Ecosystem Serving 40 Million Users&nbsp;&nbsp;Fortune",
       "source": "Fortune",
       "source_url": "https://fortune.com",
-      "query": "blockchain AI financial services regulation",
-      "category": "cripto",
-      "lang": "en"
-    },
-    {
-      "title": "WhiteBIT Marks 8th Anniversary as W Group Hits One Year, Expanding to 11 Companies Serving 40 Million Users - The Manila Times",
-      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPOWF4RG1qcXZwaXhVanltWFJvZnBUMHl3NlEtYWdreTBiTE5ZbUJlU05TWDRHb1J5YXExOXVfeWlvWDJjZHVEajVaZExpZi1aNFdNWGZzTWRXbGFpeE0wUHFoX3ZPM1R1SW4zR2Z2OGhpd1BGd09VTzllUkRiOFZaNFVYaU5KazE3dndnR1BENlZ6RGlxaV81aUVXTXNUMTc5c1l3SHRFUXZGYnF1OXVmMFlUbzNDSkRITW5sLXJTUEphcURZODJnSEFRWnJsQ1EtWG9hcmhBYVJCaldHdURBLV9BdVZ2alFjUWZEaXFfMUhCcEVvd2p0SlA0M2o2QXVraTg0dlcydzdqbjZn0gGSAkFVX3lxTE9VZmstLVo2YUx5S0VtMFl0NWZUWWRBLUowUnhiaXM5cC1RVTlTZkh4bXFhM0hlQ3ZuSlFmSmxKSkM3dUlDSm5zclJXSkNwZDF5eWlKSUlHWlY2R19FSXRjVXVGWjFiMTJVVjZtbDdjTzhCWFBBcHdTdndHLUNudDBwbWFtMnNHMTRNX3J4STJCS2FfUVY3UmhnM1RBNlVfZnd6UW8zWTdQd0pMVXE5TTl5b2dMcUFGM1hQUU02U1Vwd1lYSzJqZFdFUkRxNEowdzNaSGtfekVNNnhGdnFiXzBkVWJkLVBEV1RuOXQ4cWVOZWZJTExBZVNpVlh4a1ZTNnpBTmQxUTAya3dxcFd5b3VDR3c?oc=5",
-      "pub_date": "2026-11-19T19:07:27+00:00",
-      "description": "WhiteBIT Marks 8th Anniversary as W Group Hits One Year, Expanding to 11 Companies Serving 40 Million Users&nbsp;&nbsp;The Manila Times",
-      "source": "The Manila Times",
-      "source_url": "https://www.manilatimes.net",
       "query": "blockchain AI financial services regulation",
       "category": "cripto",
       "lang": "en"
@@ -2643,6 +2643,17 @@
       "lang": "en"
     },
     {
+      "title": "Panamá figura entre las economías con mejores perspectivas de crecimiento en la región - Tvn Panamá",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNHNVZE4tX29wSms5NlU0Q0xkRm5PNmcwaWdzMkpxWEZlRm5qSlBBZDF5U1VUYks2cWxCZjh2OXo1Tk50LU5PY2JTMkktM0ZScFNnOGhTM3dnYnF3X2ZvYjFmdEdZeFVvN3BZSms4SVZsWFppWUJnckxWcjB2MElpWUFKQlQ5MUhDOWlWX0p1YV9Qc25FZEw3MWVGY9IBoAFBVV95cUxPcEw1YmRZQ0gwREI5T0VTdDM3QkJxT3ltT3psM0FlTmctRlJiRV96ZTJTdmtobWhwY3BDeGRuNmxPQzFQbDZ3ZndDWDJZWlpnVlExTlRSQmw5OVBadmhES0xHa21pUm95eVlkQzFEc2JmLVB1ZWxtbm9GZkw2akkzR2Qyb2I3MlA5SzYzczE0bTdkX0JDdVlBNDRSOTVvY21W?oc=5",
+      "pub_date": "2026-12-06T08:09:17+00:00",
+      "description": "Panamá figura entre las economías con mejores perspectivas de crecimiento en la región&nbsp;&nbsp;Tvn Panamá",
+      "source": "Tvn Panamá",
+      "source_url": "https://www.tvn-2.com",
+      "query": "inteligencia artificial banca Colombia Panama El Salvador Guatemala 2026",
+      "category": "latam",
+      "lang": "es"
+    },
+    {
       "title": "The Download: satélites que respiran aire y la conquista de la industria farmacéutica por la IA",
       "link": "https://www.technologyreview.es/article/the-download-satelites-que-respiran-aire-y-la-conquista-de-la-industria-farmaceutica-por-la-ia",
       "pub_date": "2026-12-04T08:10:00+00:00",
@@ -2995,17 +3006,6 @@
       "lang": "es"
     },
     {
-      "title": "Will Latin America Capitalize on the U.S. Data Center Backlash? - Americas Quarterly",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRmtXTDNPYkhjVWNPaUFTRklaZjdPOTJGSUlpVllGWTg2d19tTTRrbXptTHVkNy1EU2Z5U0VHVXlxRlNINE5Sd3IzelIzWnZvT0thSEV6cTBQYVRpQXpINnpJX3UxMVNFZlNwQmxBdWtUeHJpM3ZIeFktYTluRE1uYkI1djN6bE9zRklqWTluWE93WWFyMUtPQW9wVTBlMk5vRWc?oc=5",
-      "pub_date": "2026-11-16T08:00:00+00:00",
-      "description": "Will Latin America Capitalize on the U.S. Data Center Backlash?&nbsp;&nbsp;Americas Quarterly",
-      "source": "Americas Quarterly",
-      "source_url": "https://americasquarterly.org",
-      "query": "AI banking Latin America Colombia Panama 2026",
-      "category": "latam",
-      "lang": "en"
-    },
-    {
       "title": "OpenAI activa ChatGPT Ads en 14 países latinos: publicidad en español en la IA - Infobae",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdE96OFVYZFRJYnBjNnhxNm1JcDlycmhoQm5laWpwU2NDbUFIX3dvdkJDQWZWS0lFYnFjMUx3OUNYdFUtLXJaYTlBdjQ4dVVaaVRtNnd3UGVQaXNXbEhpeXU5X3JMNGRXM190ektzZlJrRjNia0xsbUNoNk0xWHNWejJlWmpINEZhek5nVDc1QjJBdHdCdC1TLWFFUWlqRlpvdFowVDFEX0tYeGliWlF6X1NZUHNTclFsaHRV0gHWAUFVX3lxTE1YNGJYUEdQM2k3SnJrSEhFNk1Dc19fQjQtZTNjRnUtSzBuX1NVU0hNWGVQYlduTGNHTXh3Sk5SOWNMUHo4NEF6cnlwbTZHWnpIc0ltY2dUU0Z4THRGT2tHTldIMFpoVG1BbEUyYkpHOFNBS3hJc19wOWNDRFdxamFnZW5WbmFrdEtnU2E5djJwcUNsTlpqWWdiTzVPTXhhcTVqQVdBN3hRZGdTd3ZZMzdJVUFvSXE4SHk1NHdxY3dSSnl2STJLZlBidWJKTnRKZzRiUXJVdlE?oc=5",
       "pub_date": "2026-11-16T08:00:00+00:00",
@@ -3015,6 +3015,17 @@
       "query": "inteligencia artificial banca Colombia Panama El Salvador Guatemala 2026",
       "category": "latam",
       "lang": "es"
+    },
+    {
+      "title": "Will Latin America Capitalize on the U.S. Data Center Backlash? - Americas Quarterly",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRmtXTDNPYkhjVWNPaUFTRklaZjdPOTJGSUlpVllGWTg2d19tTTRrbXptTHVkNy1EU2Z5U0VHVXlxRlNINE5Sd3IzelIzWnZvT0thSEV6cTBQYVRpQXpINnpJX3UxMVNFZlNwQmxBdWtUeHJpM3ZIeFktYTluRE1uYkI1djN6bE9zRklqWTluWE93WWFyMUtPQW9wVTBlMk5vRWc?oc=5",
+      "pub_date": "2026-11-16T08:00:00+00:00",
+      "description": "Will Latin America Capitalize on the U.S. Data Center Backlash?&nbsp;&nbsp;Americas Quarterly",
+      "source": "Americas Quarterly",
+      "source_url": "https://americasquarterly.org",
+      "query": "AI banking Latin America Colombia Panama 2026",
+      "category": "latam",
+      "lang": "en"
     },
     {
       "title": "Cómo desarrollar una IA capaz de operar en toda la empresa",
@@ -3290,17 +3301,6 @@
       "query": "AI banking Latin America Colombia Panama 2026",
       "category": "latam",
       "lang": "en"
-    },
-    {
-      "title": "The Download: el control de los agentes de IA y las pruebas de lealtad a la «superinteligencia»",
-      "link": "https://www.technologyreview.es/article/the-download-el-control-de-los-agentes-de-ia-y-las-pruebas-de-lealtad-a-la-superinteligencia",
-      "pub_date": "2026-11-03T08:10:00+00:00",
-      "description": "Además: las elecciones de medio mandato de hoy pondrán a prueba la influencia de la IA en la política estadounidense.",
-      "source": "",
-      "source_url": "https://www.technologyreview.es/article/the-download-el-control-de-los-agentes-de-ia-y-las-pruebas-de-lealtad-a-la-superinteligencia",
-      "query": "https://www.technologyreview.es/feed/",
-      "category": "latam",
-      "lang": "es"
     },
     {
       "title": "Cambios en la alta dirección bancaria: Anticipando un nuevo ciclo de crecimiento. - Vietnam.vn",
@@ -3963,6 +3963,28 @@
       "lang": "en"
     },
     {
+      "title": "CFO, una retrospectiva hacia una gestión prospectiva - NEWS IMEF - Liderazgo en finanzas y negocios - Revista IMEF",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNV1RfQmZWSGVtbzJnejBYTDdJTzY5eXpqcFBjOEx4X2VOdFFjNTRHYmNnS1UxZXdicU5tQTU0WUF1SldoYk9HOUEtOE9WX2R6LTNwbjFrMFlOMWtBZmZlZk53OUdfU2xNbFFkTTJSSnNiVUFnbzJhRk95dm5aRzFQNW5EUEloSFZNV0J6LWhBY1gtQ1VLTTRhaQ?oc=5",
+      "pub_date": "2026-12-06T17:32:02+00:00",
+      "description": "CFO, una retrospectiva hacia una gestión prospectiva - NEWS IMEF - Liderazgo en finanzas y negocios&nbsp;&nbsp;Revista IMEF",
+      "source": "Revista IMEF",
+      "source_url": "https://www.revista.imef.org.mx",
+      "query": "CEO CFO estrategia inteligencia artificial banco",
+      "category": "liderazgo",
+      "lang": "es"
+    },
+    {
+      "title": "Shield appoints Boaz BenDavid as chief financial officer - CFOtech Asia",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQzF6dG05cG5MeklnZk5lLVlvam9nTzZ1SHhIVmo3S0Z1dnN1N1FFbmpCSGRLeTR0VzlGbDR3R1FkNXJxZGxGd2tySTZPNmVRSHVBNHZMS0FRMmpWWHF3Vk82R24tSFB5NHNQcGJOMlBxQzFtMDhVM05BVXJlckFrN0tlR2NIT0psbTFJ?oc=5",
+      "pub_date": "2026-12-03T16:30:00+00:00",
+      "description": "Shield appoints Boaz BenDavid as chief financial officer&nbsp;&nbsp;CFOtech Asia",
+      "source": "CFOtech Asia",
+      "source_url": "https://cfotech.asia",
+      "query": "CEO CFO artificial intelligence strategy financial sector",
+      "category": "liderazgo",
+      "lang": "en"
+    },
+    {
       "title": "The Human Premium: Why the age of AI is the age of HR - Deloitte",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWm1mWmtsSjFQZXZkdUNVOWZzX2l5YnVhblg0U2ktOHFSR3lscndhNXFKc0V3Wnc1emdzMWNRbmxsZDZVaTVrZUd1aklLcFdTQ2pWRmR4Z01DQkxXc1EyVWNMZTJIT211Ri1rcnJsUFZqdWxJSU1wczZsSzZETHpzdVY2OTI1MGtIS2FiUElzdnRtbDFZa0NwdV9pUXQycVE?oc=5",
       "pub_date": "2026-12-03T08:00:00+00:00",
@@ -3998,7 +4020,7 @@
     {
       "title": "Desarrollo directivo en la industria farmacéutica: integrar conocimiento, estrategia y liderazgo - PMFarma",
       "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNcEVvU3NGY3E4N200UGFpTzc4aWhLbVNEeFNnVHUySnMxOXNmOGlXeUk2blFxZ0gteXVUblI5S1ktUXlSMEtOc0tETFRyc3A1UFJIelo3ajJrX1Q0ZElNbUlDUzBGVjg2M1JCMVlVMFU5eTNqc3VPWF9ha243bUZBV2VVaHpKeFYtTmNkcnpJSXJuSHNpZGo3UVp6aklnUUNUOWtEeEN5NU9oWHB2Y0FaZVM3bkp6aXBRbE1QakZ3cENFSVdfTXNpWHFGUDJXU21sWVZHaGhGU0ZONXc?oc=5",
-      "pub_date": "2026-12-01T02:33:19+00:00",
+      "pub_date": "2026-12-01T08:00:00+00:00",
       "description": "Desarrollo directivo en la industria farmacéutica: integrar conocimiento, estrategia y liderazgo&nbsp;&nbsp;PMFarma",
       "source": "PMFarma",
       "source_url": "https://www.pmfarma.com",
@@ -4601,26 +4623,15 @@
       "lang": "en"
     },
     {
-      "title": "Clima de Negocios: planes y desafíos de la fintech que ya es banco, desembarcó en Brasil y vale USD 500 millones - Infobae",
-      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPX1JuaTR1STRwTWYteFdwWm9FeWhuNWJrdHFleEVlbVhrcGN5aUpyVzNpQUFob25ycUVPSGN3TFFqUTIyNE9DYUJyd2xiT3hWS1h5WlAyUFhZTnNyaUlLMmFvZjBsdDBJRWw5aWwxZ1J1MVRDU3A4WmZYUG1YR2ZDY0Y2bnJicExCVjhIVjRzUE9DbS0yVVNwTGdkdjV2dWFmbllCZmN0V0U5MmZUTnZZb1NDWVlaLXhWRU1NdndQb3Rhb0cxcVEtZkZyZUdQOURtUTU3SHdFOFhnTWFiejlzV0V5ZEcxRUljUC01UlVGSEhvWkxyajlnM2lLcW91YldqQkY4TUZB0gGgAkFVX3lxTE5uTUxhWGkwTnludi04MHR6SUI5R0paMGxTbVpJVHlOU1ZLNVBweW5EWWpJZnVCWUJKVFdjcUxjZGY1MG9jQVBHc3J2QXYtZlhwc0RJX3FQQnZFMGJiQ0k1X24xenNQZ2FfYXVVSnNjTm1zLVlJSkF5WkRqdzlYR0QwTUU3NElHdzVrT2pRbVR1VzlJM1NFY0ZXRFJoTnFWTlpjZ25TbDUxQTQ4ZjVZVC1TaHlSd1NnaEE1NHAyWi1jU2tQQXBPSXlJRm12Z2dXVTNvbXRzNEFfLWtXVGIybVI5V3ZRNEJYNjY2LWFRbzVsUEltckl1Yk14ZkpCeU9KWmY2N1dFS2JzdnFLUVEyNkpUb05xN3F4NGZ5YmcxOEJmSw?oc=5",
-      "pub_date": "2026-11-15T08:00:00+00:00",
-      "description": "Clima de Negocios: planes y desafíos de la fintech que ya es banco, desembarcó en Brasil y vale USD 500 millones&nbsp;&nbsp;Infobae",
-      "source": "Infobae",
-      "source_url": "https://www.infobae.com",
-      "query": "CEO CFO estrategia inteligencia artificial banco",
-      "category": "liderazgo",
+      "title": "Crea tu propio ChatGPT casero y gratuito para tu ordenador y elige entre varios modelos de IA",
+      "link": "https://hipertextual.com/guias/jan-alternativa-chatgpt-gratis-codigo-abierto-modelos-ia/",
+      "pub_date": "2026-12-06T09:00:00+00:00",
+      "description": "Tu inteligencia personal. Así se presenta Jan, una aplicación de escritorio gratuita y de código abierto que te permite chatear con varios modelos de inteligencia artificial. Y a diferencia de ChatGPT, Claude o Gemini, tú pones la máquina a cambio de controlar tus datos y la información que compartes con la IA. De esta manera, [&#8230;]\nSeguir leyendo: Crea tu propio ChatGPT casero y gratuito para tu ordenador y elige entre varios modelos de IA",
+      "source": "",
+      "source_url": "https://hipertextual.com/guias/jan-alternativa-chatgpt-gratis-codigo-abierto-modelos-ia/",
+      "query": "https://hipertextual.com/feed",
+      "category": "habilidades",
       "lang": "es"
-    },
-    {
-      "title": "2027 Banking and Capital Markets Outlook - Deloitte",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNMXJ6LXdSdVFkOGFjTWtGRHFRZFdMZUh0Qnd5ZWhkaGRtc2RSbnRoYXJPdmRDNFc4WkhmVGtmeFJDbmQ4andYNDRoTS1UNWV2YUg5a2pCY0N2V2c5Vkd3aEtSR1BGcTAtS0lncGZnNFd0STFJa18tZWVVZ0JRZmhIOXNocGVSa240bVlsdWhPTEJXMkxJZW9iSkc4SmJVOVlnTGFhRU16dENLaFRzc21IaWNnX0VrNER1TTA5Rko2Q2Foek5MMExBdDRwanpOQlE?oc=5",
-      "pub_date": "2026-11-12T08:00:00+00:00",
-      "description": "2027 Banking and Capital Markets Outlook&nbsp;&nbsp;Deloitte",
-      "source": "Deloitte",
-      "source_url": "https://www.deloitte.com",
-      "query": "AI leadership banking executives strategy 2026",
-      "category": "liderazgo",
-      "lang": "en"
     },
     {
       "title": "Cursos gratis de IA, datos y liderazgo: Banco Santander y Coursera abren 100.000 plazas - ENTER.CO",
@@ -4701,7 +4712,7 @@
     },
     {
       "title": "How Much Do AI Engineers Make? 2027 Salary Guide - Coursera",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBTY0R0VWs2TlpIeEgwMEdfS2pZaHhEVmJtS2NfdGNKQk5mS1duZF9nVERJR2FDU2lUbGljamxhS01sNjdMbU9QeWZjSkhEV0hoeW9aUFlhd09VcVY3UkpyNVpB?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0yb0dNOVhUWENrMWZNT0RHTF85Z0kxZjJBRy0xM0tlUVJmWXMwUlBzX0o2MVdnNkpMNnFxMzRTZktlLS1rUE5HNXlORmFFQTlHQnpSbURMMThVVjNxVm5hTjE0dFZKQQ?oc=5",
       "pub_date": "2026-11-30T08:00:00+00:00",
       "description": "How Much Do AI Engineers Make? 2027 Salary Guide&nbsp;&nbsp;Coursera",
       "source": "Coursera",
@@ -4712,7 +4723,7 @@
     },
     {
       "title": "How Much Do AI Engineers Make? 2027 Salary Guide - Coursera",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0yb0dNOVhUWENrMWZNT0RHTF85Z0kxZjJBRy0xM0tlUVJmWXMwUlBzX0o2MVdnNkpMNnFxMzRTZktlLS1rUE5HNXlORmFFQTlHQnpSbURMMThVVjNxVm5hTjE0dFZKQQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBTY0R0VWs2TlpIeEgwMEdfS2pZaHhEVmJtS2NfdGNKQk5mS1duZF9nVERJR2FDU2lUbGljamxhS01sNjdMbU9QeWZjSkhEV0hoeW9aUFlhd09VcVY3UkpyNVpB?oc=5",
       "pub_date": "2026-11-30T08:00:00+00:00",
       "description": "How Much Do AI Engineers Make? 2027 Salary Guide&nbsp;&nbsp;Coursera",
       "source": "Coursera",
@@ -4746,7 +4757,7 @@
     {
       "title": "AI wealth fund could finance workers' skills training - experts - NST Online",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbktPU0pFRHdBOHFvVG1oN3c0djFVdVo3MFA5bGRoZExkdVRSbFBiTjE3YmlLUHF0NTdSVTVxZktsWUQwd3lZanh5WXBFUFR4Q0o4V1ozRWxOODRyRmk1NTF2UVM4S0NLNHBWdlk0WjlRNHlURTNWaXpYTlZRZGFJVlo2UlVxYXgxOGlVOWZETTFGZXlrNHByS0IyMC14c2FmSXFheEN6V2NZOS13dFFLSGxublAwMWkzYUHSAb8BQVVfeXFMTlpiTnBHZEFrRkFaamVubjA0dlZ5Q2w5VTNueUdtVnZGaFpVRFBPMkNQcGNVSTZkeml3eTM1NUNlYjNwOUoxQ0JaUDJsS25ublFDLWEwYWRJemJmSnpRMmpvRzVoTjBIX1dIX1h3MkFvTFJIamFTTXFGV3BPNXJpaE1kVmMtMkRzQU5jbzhOM1Vzb0huNm9lRDdhQ0JsNDByUEVENlhvbnNBWXFlTGZtNkRmVkFWc2xoQ1FabWx5WUE?oc=5",
-      "pub_date": "2026-11-29T04:12:59+00:00",
+      "pub_date": "2026-11-28T08:00:00+00:00",
       "description": "AI wealth fund could finance workers' skills training - experts&nbsp;&nbsp;NST Online",
       "source": "NST Online",
       "source_url": "https://www.nst.com.my",
@@ -5268,17 +5279,6 @@
       "source": "Funds Society",
       "source_url": "https://www.fundssociety.com",
       "query": "habilidades inteligencia artificial profesionales banca 2026",
-      "category": "habilidades",
-      "lang": "es"
-    },
-    {
-      "title": "Meta lanza Muse Ember: una IA ultrabarata para programar y automatizar tareas con agentes",
-      "link": "https://hipertextual.com/inteligencia-artificial/muse-ember-ia-programar-meta/",
-      "pub_date": "2026-11-09T20:18:33+00:00",
-      "description": "Meta ha presentado Muse Ember, su modelo de IA más pequeño y eficiente hasta ahora. El nuevo modelo está pensado para ejecutar procesos complejos como los que realizan los agentes en segundo plano. Ember se une a Spark, Glimmer, Wonder y otros integrantes de la familia Muse, desarrollada por el equipo de superinteligencia de Meta. [&#8230;]\nSeguir leyendo: Meta lanza Muse Ember: una IA ultrabarata para programar y automatizar tareas con agentes",
-      "source": "",
-      "source_url": "https://hipertextual.com/inteligencia-artificial/muse-ember-ia-programar-meta/",
-      "query": "https://hipertextual.com/feed",
       "category": "habilidades",
       "lang": "es"
     }
