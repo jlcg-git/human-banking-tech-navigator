@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T02:55:38.252616+00:00",
+  "updated_at": "2026-12-14T02:27:11.200449+00:00",
   "total": 480,
   "items": [
     {
@@ -9,6 +9,17 @@
       "description": "BCE estudia ampliar su revisión de la IA y alerta sobre riesgos que los bancos no ven&nbsp;&nbsp;DiarioBitcoin",
       "source": "DiarioBitcoin",
       "source_url": "https://www.diariobitcoin.com",
+      "query": "inteligencia artificial credito riesgo operaciones bancarias",
+      "category": "banca_trad",
+      "lang": "es"
+    },
+    {
+      "title": "IA en las finanzas - ActuIA",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1wMUd1RVRmdHdhaC1hYW9FSm9SVTVLa0tfUTVhTFFvdkVzQ3RjeFVOWDlVM1hTb180NjliN2hwNE5FRlFUc0ZleU9JdHhpeEM1N2l2MGx3?oc=5",
+      "pub_date": "2026-12-10T08:00:00+00:00",
+      "description": "IA en las finanzas&nbsp;&nbsp;ActuIA",
+      "source": "ActuIA",
+      "source_url": "https://www.actuia.com",
       "query": "inteligencia artificial credito riesgo operaciones bancarias",
       "category": "banca_trad",
       "lang": "es"
@@ -34,6 +45,17 @@
       "query": "inteligencia artificial credito riesgo operaciones bancarias",
       "category": "banca_trad",
       "lang": "es"
+    },
+    {
+      "title": "RBI's model risk framework: How India is preparing its banking system for the age of AI - ET Government",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQUGx5WmlnVzlSNVU0bWZ5bExBNHZ1ZjVXS2FXNGJZTjJIMUVQSzhxQjRLTDFZODFYY0NPWE9pODA2aHp3bmJuWm1ISUk1RF9OaEotNWpuclpjOXFlZnROUEtkQkZaNnlHM2dtWk5COS1qUGEtZkpwQ1lvZDVic1RxaDNocjYxX2VwLWIyazdka1dFNURDcWQxZ1ladHNGV0REMzVqWmJ5bnZnODFmWjV0MHBaa0lvVUhQdEU5QkEyTHZXR1h0cnJYVVBNcDB0VWJqRTVDQTNEZDJKanJzdTVuenlSZU0yUzBaWDJYcHR5ZEduOEE20gH6AUFVX3lxTE56ZFZIMW5jVlh0QkFSVHVSeExBVzI4aTFhT2gxcXlGYVZrQ3Z6cVUtVWVTY2hWdHdNUHAyWWd5RUVhRVhqd2YtbUJDYkZNMkRQZmNQVUpMaFUxMnM1SDJHTEM4d3ZwQWJyUE92X1dkV0JiUS1fNlY4Y1JDbjY5STNZbUJaaVhQYzBPQWgtRWZ5N2g5VENoenpKZTFwUzk5RGFyZzFOU2ZlS0xoTk5sUTJiWGExX3VIcmxBeXhGeEU0SlVhZnlIcmNXbktORGxrRktjeE1zdDJBMjJfMm1YSUtSRFBQOV9DREVTWXFESHozcWo4Znl6a1ppYkE?oc=5",
+      "pub_date": "2026-12-07T16:33:57+00:00",
+      "description": "RBI's model risk framework: How India is preparing its banking system for the age of AI&nbsp;&nbsp;ET Government",
+      "source": "ET Government",
+      "source_url": "https://government.economictimes.indiatimes.com",
+      "query": "AI banking operations technology financial",
+      "category": "banca_trad",
+      "lang": "en"
     },
     {
       "title": "La inteligencia artificial elimina el margen de reacción de la banca tradicional frente al avance fintech, advierte McKinsey – Noticias de panamá Periódico diario de Panamá Novedades - Panama 24 Horas",
@@ -67,6 +89,17 @@
       "query": "inteligencia artificial banca tradicional 2026",
       "category": "banca_trad",
       "lang": "es"
+    },
+    {
+      "title": "Building Trustworthy Climate Disclosures by Preventing \"AI-Washing\" in Indian Banking - Nasscom",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTkJsMTl1Wm11MkZQNm1RdmxRQ1NjNDItSzJiQ1F5WE9CXy1YR29pSGVLZ2dSSVVlMTNRbHlVb3F6ZGRWdW13dmRTSmdfM2xub1dPVnJnYnJHQWNzWUw0X24xS0c2enk4d05VeEhvZ3pIOXB0NFdSUHBHbV9VRzliQWhSeURzYlRkeDRxLVFIRC1TTWctSExIR01VeklLVDlGUlFtaGxvTk9FUWQzMzdLckNkMi0wQXMwalVKbUxn?oc=5",
+      "pub_date": "2026-12-04T07:19:25+00:00",
+      "description": "Building Trustworthy Climate Disclosures by Preventing \"AI-Washing\" in Indian Banking&nbsp;&nbsp;Nasscom",
+      "source": "Nasscom",
+      "source_url": "https://community.nasscom.in",
+      "query": "artificial intelligence bank credit risk automation",
+      "category": "banca_trad",
+      "lang": "en"
     },
     {
       "title": "\"No ignoren esto\": Titanes tecnológicos lanzan alarma sobre riesgos de la seguridad bancaria por la IA - La FM",
@@ -124,17 +157,6 @@
       "lang": "es"
     },
     {
-      "title": "BBVA México frente a fintech: su apuesta en AI - IT Masters Mag",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVGxBX2p0dTlCVFpOaG13ZGtqUU9aUmQ0LXY3TURKZ2Ric2FXcWVoOWRKM3dEWFlHeFhfOXhKbWR6YUowSXVPTklndkF2RHp4Rl9DUUxqMUZqaDc5SzZmVjRUa0xzX19MVlRzUWNYRm1wSk40bXZVZkZRTUFvSElXT1JNX1M0TkY1Yk1URGxWa091YklhSVdhOG5JZ0xvUQ?oc=5",
-      "pub_date": "2026-11-26T03:39:58+00:00",
-      "description": "BBVA México frente a fintech: su apuesta en AI&nbsp;&nbsp;IT Masters Mag",
-      "source": "IT Masters Mag",
-      "source_url": "https://www.itmastersmag.com",
-      "query": "inteligencia artificial banca tradicional 2026",
-      "category": "banca_trad",
-      "lang": "es"
-    },
-    {
       "title": "Inteligencia artificial y banca: los desafíos legales y tecnológicos de una transformación financiera - El Peruano",
       "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORFRTN00ycTI2VFQ0UUVaU2dlc21rUGo1d1BlVzZINXh4U0dzNXBDMzJ6Q2xMLTlNeEpob0twWWhvUDEyR21VQ1BFdVE2YTI5aldLNGR5QUUzT1pjQm5hTHd3Ykx3aFJoRVdkdUxpS3NLUlRJM3JQM1JZbnI5NlpvSWlJWVJXejB1enFBNEZjbDd3Y2NKY21hNzhQYWpkSkdOTi1wWW5zVC1IUEJqd3FtaDdKdGlMMkVhNVF3T2NuZUtjXzF1SW5oU1UwOTQyYzRvbmc?oc=5",
       "pub_date": "2026-11-25T18:35:00+00:00",
@@ -166,6 +188,17 @@
       "query": "AI traditional banking transformation 2026",
       "category": "banca_trad",
       "lang": "en"
+    },
+    {
+      "title": "BBVA México frente a fintech: su apuesta en AI - IT Masters Mag",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVGxBX2p0dTlCVFpOaG13ZGtqUU9aUmQ0LXY3TURKZ2Ric2FXcWVoOWRKM3dEWFlHeFhfOXhKbWR6YUowSXVPTklndkF2RHp4Rl9DUUxqMUZqaDc5SzZmVjRUa0xzX19MVlRzUWNYRm1wSk40bXZVZkZRTUFvSElXT1JNX1M0TkY1Yk1URGxWa091YklhSVdhOG5JZ0xvUQ?oc=5",
+      "pub_date": "2026-11-25T08:00:00+00:00",
+      "description": "BBVA México frente a fintech: su apuesta en AI&nbsp;&nbsp;IT Masters Mag",
+      "source": "IT Masters Mag",
+      "source_url": "https://www.itmastersmag.com",
+      "query": "inteligencia artificial banca tradicional 2026",
+      "category": "banca_trad",
+      "lang": "es"
     },
     {
       "title": "Advierten a Bancos Sobre Inversión en Inteligencia Artificial sin tener objetivos - Tecnoempresa",
@@ -630,39 +663,6 @@
       "lang": "es"
     },
     {
-      "title": "Felaban: aparición de neobancos digitales obliga a banca tradicional a adaptarse - Agencia Andina",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOb3ZLWUtXODB1bFNDWHhHR1FCVmxDQzdUTjBKX3M0Rnd6Y0h0ZEdZUVQtSlpGU1JTM0RENzZXR3cxQmI2SENDeDR1czJNQUVDRDBEck1wLWpJcU1PVE5pLUt6UExWbTJSOVpWTlRQazd0U0liMFVWTXhSSTBRbG9sV211QXE0LVJBRXRvX0lUbnpTdGFYTHRkS2Nyalpqc0hqbzctbGZjQkNjMExIeVFLejB1czVxVjNrMk5UaXJhQ1k?oc=5",
-      "pub_date": "2026-11-06T19:52:00+00:00",
-      "description": "Felaban: aparición de neobancos digitales obliga a banca tradicional a adaptarse&nbsp;&nbsp;Agencia Andina",
-      "source": "Agencia Andina",
-      "source_url": "https://andina.pe",
-      "query": "inteligencia artificial banca tradicional 2026",
-      "category": "banca_trad",
-      "lang": "es"
-    },
-    {
-      "title": "FMSI Launches Pulse AI Analytics and Surveys to Transform Bank Branch Performance - FF News",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOFNZajBUR3V6ZUVzZFlXZncxNU5xWTgxRThUZm40RnU4VUxwQzctaXZER1QwUDFMMUxvd1dfcS1yaGxncFdWUW1jUlYyTnd6ZWszd1QyZjd4NV9XRXJkVGprbWlGSHF0TUloeTI3S1hFTHozU25zdGthWXlwbWJ0ZG5CRzdQOU1jUGIybjdvbVZuOVJDZjV3Mm02WkdYZFhEb3EwNkUtQjRySnNDV01Da2l0Yw?oc=5",
-      "pub_date": "2026-11-06T14:03:39+00:00",
-      "description": "FMSI Launches Pulse AI Analytics and Surveys to Transform Bank Branch Performance&nbsp;&nbsp;FF News",
-      "source": "FF News",
-      "source_url": "https://ffnews.com",
-      "query": "AI traditional banking transformation 2026",
-      "category": "banca_trad",
-      "lang": "en"
-    },
-    {
-      "title": "Delincuentes usan inteligencia artificial para crear identidades falsas, riesgos para Colombia - Ecos del Combeima",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWHprT3M4Y2tPeGpJWVVCcE5WdWpleTFTZi00Z3ZuQkZJeVNIOGVyLTFTdEZ0T2F4azBNY0ZjM25UWVlzQUFxVkh3UG9IQnJ1UlNkenplNWczVjNIT081T3dOaDBVUGJueURYSU4zWF9XRzNlOFpTak9PZEhHZ2w3QjVZUHFWWW9XeWU0Um9OOFZnNjVseEtRQTdHV3d6WUxhcS1vcU9ocWxlei1rVnZBa21FY3BjMkpuOE9pUm9vWUMtdw?oc=5",
-      "pub_date": "2026-11-06T13:34:06+00:00",
-      "description": "Delincuentes usan inteligencia artificial para crear identidades falsas, riesgos para Colombia&nbsp;&nbsp;Ecos del Combeima",
-      "source": "Ecos del Combeima",
-      "source_url": "https://www.ecosdelcombeima.com",
-      "query": "inteligencia artificial banca tradicional 2026",
-      "category": "banca_trad",
-      "lang": "es"
-    },
-    {
       "title": "Barcelona y el Banco de España se alían para lanzar un polo de innovación en fintech e inteligencia artificial - Empresa Exterior",
       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZl85anoza1JLTkVNS1hPSWYzYXQ1TjlFSmlNdW05UHZjWG1odTl6M2ozczl6azZJa3g4N2tDY1d6c0lzNHZVTlozMk56WUk1YTVkQUowMFEyNmFSWVRoQ3UwaVBNdXc5SXRTNnZESUV0NHV3V0lUV0Mtczl2bEFWMGlMU1FNQjNFQVVxNjFHMEV0ZTRuMTl6U3ZNMWtlRjd1MFotNWszdWtzUFdrV1pRa2ozV3FIdkF6eDg1VnNPcS1MQzAyYWViMXBFd3hXcy0zTXJIMHh3?oc=5",
       "pub_date": "2026-12-11T17:46:03+00:00",
@@ -738,6 +738,17 @@
       "query": "https://fintechnews.org/feed/",
       "category": "neobancos",
       "lang": "en"
+    },
+    {
+      "title": "Nubank: Vélez dice que ya no es solo un banco brasileño - El Ecosistema Startup",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQzNzcjNzdUc3emxhZmYySDZheXFyMG11RURHOXZPY1NKcC1WOWV1ZFV1OG5xUDJocTkwUXRkOUM4UWUyWWN0NEZOSmp2N1V2ZGVYSVliMUhUVGdaYV9jbnZPcjJ4V21HSUtleUZEeTlwcTVvdW11V3hicklObnpTeWNLQ3hFZVp1dlI1V3NB?oc=5",
+      "pub_date": "2026-12-09T17:24:37+00:00",
+      "description": "Nubank: Vélez dice que ya no es solo un banco brasileño&nbsp;&nbsp;El Ecosistema Startup",
+      "source": "El Ecosistema Startup",
+      "source_url": "https://ecosistemastartup.com",
+      "query": "fintech IA expansion America Latina",
+      "category": "neobancos",
+      "lang": "es"
     },
     {
       "title": "Nubank ve demanda en Argentina pero aún no define su entrada - El Ecosistema Startup",
@@ -1312,15 +1323,26 @@
       "lang": "es"
     },
     {
-      "title": "BID | Gobernarte - IDB | Inter American Development Bank",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMFhJX1FxVk8ybjlBS01hcFpFWFo5MngzZkRCRTJsandwWVVPb1BiMDNjektua2pTRTJDYXhlZFpwd2FUeVBvY2xCcjlnX29ieFlMY1JYeFgwOEZXR0g1M0Q1ZTRfdGNZTklCbDNnRHJYSU1mMXNmMExKN196UG5hT2E3aw?oc=5",
-      "pub_date": "2026-11-05T18:27:41+00:00",
-      "description": "BID | Gobernarte&nbsp;&nbsp;IDB | Inter American Development Bank",
-      "source": "IDB | Inter American Development Bank",
-      "source_url": "https://www.iadb.org",
-      "query": "banco digital IA Colombia Panama innovacion",
-      "category": "neobancos",
+      "title": "Inscriben una inteligencia artificial en Bitcoin para protegerla de la censura - CriptoNoticias",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcFFjWnhua1VtSFowQVVoN1BuTFhEakFmTjh5ek5hY2txaHB0dGpqaU8xcTBOWUdtY0dnUDVJS2FSMWo2d0xyU1d6Sm9oaUJTVW1lZlg5SHhSZ3h0NUx2VU5LdXF4QWtTVXNaWnJELURGZkhtZDFqMUdpaWRTSGltb2w1aVNtZmtiV01XSUpRUjJ1UGJEUi1zdEdhdGdzd29nblVlOW9B?oc=5",
+      "pub_date": "2026-12-13T18:20:34+00:00",
+      "description": "Inscriben una inteligencia artificial en Bitcoin para protegerla de la censura&nbsp;&nbsp;CriptoNoticias",
+      "source": "CriptoNoticias",
+      "source_url": "https://www.criptonoticias.com",
+      "query": "criptoactivos inteligencia artificial regulacion 2026",
+      "category": "cripto",
       "lang": "es"
+    },
+    {
+      "title": "Blockchain-based bank N3XT's founders say fractional-reserve banking is built for a slower world - CoinDesk",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNcDRGXzFTSVphQm9qa2dTajVjekQtNDdnZzVWbU9iQm1zRmV2X1dfNWI3SmtsdTlsc2hMcVpLQ0swVmpJMjg3WlBRWVg3NGQ1c3dob0RtVXVIVzNOdGJVVXg3V0dqNFdYQnFkRlg2UGtUaklGT0h2Qm0wbTViQ0FMU3BMbktmMHpJOVFNVEJrSGRrMDEzYkotTlZnS3dnMWZxelNnVExGbGdOQ1ZjSkYtMUthWjl3OXlWQV9HZWRYMGF5WFptNjJhQmRtYU9FVjJIUlNnUw?oc=5",
+      "pub_date": "2026-12-13T17:56:09+00:00",
+      "description": "Blockchain-based bank N3XT's founders say fractional-reserve banking is built for a slower world&nbsp;&nbsp;CoinDesk",
+      "source": "CoinDesk",
+      "source_url": "https://www.coindesk.com",
+      "query": "crypto AI blockchain banking 2026",
+      "category": "cripto",
+      "lang": "en"
     },
     {
       "title": "10 noticias para hoy: Bitcoin en sobreventa, la carrera cuántica se acelera y el FDIC regula stablecoins - DiarioBitcoin",
@@ -1354,6 +1376,28 @@
       "query": "blockchain AI financial services regulation",
       "category": "cripto",
       "lang": "en"
+    },
+    {
+      "title": "Guatemala avanza en la vigilancia de los usuarios de exchanges de bitcoin y criptomonedas - CriptoNoticias",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaS1yYW0yQ3JnOGFVbmdGbEFrdlVUeEJUZ2dsT1V0NzlXdXZwZ1VsQm0tbnFuMlJtRmk2TEpaSWZ5S3p4SE1DMTREUFg1WFUtem1hcHY5M2ZWcHZHNXRueTlIcTdPN0d5RmJHVTFCYVE4S1hHb05McUs5X2ZlZ2tHQW9nckJiRnZHS1B6czl0WFhFUnRmYjRVUFM5Z01heGRlaC1rZXM1NA?oc=5",
+      "pub_date": "2026-12-10T09:52:05+00:00",
+      "description": "Guatemala avanza en la vigilancia de los usuarios de exchanges de bitcoin y criptomonedas&nbsp;&nbsp;CriptoNoticias",
+      "source": "CriptoNoticias",
+      "source_url": "https://www.criptonoticias.com",
+      "query": "criptoactivos inteligencia artificial regulacion 2026",
+      "category": "cripto",
+      "lang": "es"
+    },
+    {
+      "title": "Proponen que los ETF de bitcoin retengan activos 180 días ante una bifurcación - CriptoNoticias",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVmtBbnl1c1J4R2I4d0tHdDN0NFRPOUR3QUpCekhfM2wtRzZjdktwSy1YZy1TNmlkM1hYRkctdlQtM3BJeDNCQzRFOUV6QTNLVW01YU9HcFVYODI2OWhxY1RSTzA1Z3JQSEIzaFQ3Mk9aSklEYmg3dU93NFlRNTBpanpJWUlscmp2TGFXLW42bFV5RFVxYlhuS0c1SllPUGF1b1Zn?oc=5",
+      "pub_date": "2026-12-10T00:16:53+00:00",
+      "description": "Proponen que los ETF de bitcoin retengan activos 180 días ante una bifurcación&nbsp;&nbsp;CriptoNoticias",
+      "source": "CriptoNoticias",
+      "source_url": "https://www.criptonoticias.com",
+      "query": "criptoactivos inteligencia artificial regulacion 2026",
+      "category": "cripto",
+      "lang": "es"
     },
     {
       "title": "EY’s Swertvaeger: Institutional crypto adoption fails to tame swings - Paperjam",
@@ -1594,6 +1638,17 @@
       "source": "MasContainer",
       "source_url": "https://mascontainer.com",
       "query": "criptomonedas inteligencia artificial America Latina",
+      "category": "cripto",
+      "lang": "es"
+    },
+    {
+      "title": "Los Mejores Eventos Cripto en LATAM 2027: Principales Conferencias de Web3, Bitcoin y Ethereum en América Latina - Bleap",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1kRGJQNGpfOHpzWFpFbmVoOFViVTJvU2pSMTdhN243dG9nWVNhR2l1VFdkMnhIM2d0NHowZnB0WmlIZEM2MF82UE9vT0lnWENfU0xpNHRiaDBFRHhPbFg2TnN5RTB6OTJzLWVDWDdUaXR4OEpj?oc=5",
+      "pub_date": "2026-12-01T08:00:00+00:00",
+      "description": "Los Mejores Eventos Cripto en LATAM 2027: Principales Conferencias de Web3, Bitcoin y Ethereum en América Latina&nbsp;&nbsp;Bleap",
+      "source": "Bleap",
+      "source_url": "https://www.bleap.finance",
+      "query": "blockchain IA banco Colombia Panama Salvador",
       "category": "cripto",
       "lang": "es"
     },
@@ -1928,58 +1983,80 @@
       "lang": "en"
     },
     {
-      "title": "Comprar bitcoin en Panamá con dólares: Guía 2026 - CriptoNoticias",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPY01xaERXM3VsOWswVGF5bXRiVmZ0aUMzY0RKem91amJxZUtMemlad2tKb3Brcm5ZNWd3aVcxSDFxSC1iZ2d1TE1NY0syLW14bWRwYXFQOFJwdVdqTHNjdVNKOFdwbzFrdUo3ZDRfVFFobWVpNElRSldNVXN2a1Z3TXB4dUdPby1pbmtGaA?oc=5",
-      "pub_date": "2026-11-22T08:00:00+00:00",
-      "description": "Comprar bitcoin en Panamá con dólares: Guía 2026&nbsp;&nbsp;CriptoNoticias",
-      "source": "CriptoNoticias",
-      "source_url": "https://www.criptonoticias.com",
-      "query": "blockchain IA banco Colombia Panama Salvador",
-      "category": "cripto",
-      "lang": "es"
-    },
-    {
-      "title": "How AI Stablecoin Payments Could Reshape Crypto Banking - OneSafe",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE12NEF4U1F5azFhQ1hLeVR2WE1mazJIdzVTQlphdU9rbG9Vc0FqLU5Pc255Y0FuMXZVQzMydjdGUElJajE1a29rRktxUGRGdC1STmJVQXg0cnBPMTNPQ0wxWFlveWU4TTljN1Zvb3pMVUI2WjBCWFd6cHNn?oc=5",
-      "pub_date": "2026-11-22T01:40:40+00:00",
-      "description": "How AI Stablecoin Payments Could Reshape Crypto Banking&nbsp;&nbsp;OneSafe",
-      "source": "OneSafe",
-      "source_url": "https://www.onesafe.io",
-      "query": "blockchain AI financial services regulation",
-      "category": "cripto",
+      "title": "Banks Lobby to Prevent 10% Cap on Credit Card Interest",
+      "link": "https://www.pymnts.com/credit-cards/2026/banks-lobby-to-prevent-10-percent-cap-on-credit-card-interest/",
+      "pub_date": "2026-12-14T01:36:00+00:00",
+      "description": "American banks are reportedly banding to block a government cap on credit card interest rates. That’s because of the possibility of a bipartisan agreement between congressional Democrats and the Republican White House next year to impose at least a temporary cap, The Associated Press (AP) reported Sunday (Dec. 13). Against this backdrop, the banking sector [&#8230;]\nThe post Banks Lobby to Prevent 10% Cap on Credit Card Interest appeared first on PYMNTS.com.",
+      "source": "",
+      "source_url": "https://www.pymnts.com/credit-cards/2026/banks-lobby-to-prevent-10-percent-cap-on-credit-card-interest/",
+      "query": "https://www.pymnts.com/feed/",
+      "category": "pagos",
       "lang": "en"
     },
     {
-      "title": "Millonarios del bitcoin se interesan por estas islas del Caribe y países de América Latina para migrar - Bloomberg Línea",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPeGUtSjUwQWNsMzdPaXB2TlYzb3VMX0VIckVlOWNZTWRuOC02VXVTVnNzWl9TVW9RUUlUQjRKLVdXcl9kZ0kwekViV2dNT192cmJ3VXZXaERVTDRYcmR4SFc5cThEOEgzb2M2WncyVWEta0lDNFJ2dllfZDU5cHBZb3MzSkNBal92VTFqcml2VmxqWDNDYm8zdlRXUnJvWkE1TGNxcUF1bzRLRFROSTdsR0hFQnV3eFFFbHRIbE8yMndfLVphYmFHNWZtQUJEOFNkX2lpMnl1NErSAewBQVVfeXFMTklnWXZ5TElMNXVPd3hIUEtkMUpZbTNZaFYwMS1GZHprTVVWTlRhWkNhNGVmZ2NWa1hGOXVORVBucjlSRUNVOV9zOXNOTUhocWh2RWJ6ZlE1VWRNZXpUOWN4MmNpampJalB5M0t4eHQ2V3Y5SlpRVG9uX05DS2ltb3NJdGNBNkxMYVVfU1NjSkhKaEtVQ2pMSFFFTGlhbERfdDJPN3hTTTBISlpjb05oeThaYTAtcjREM3pIdjVEcjFuSHFlRnlya3J2WFNyN1dSOVExLVpQQjlCWkViNWxPYVBMQ2w1ajZrQXl6QkE?oc=5",
-      "pub_date": "2026-11-21T09:00:00+00:00",
-      "description": "Millonarios del bitcoin se interesan por estas islas del Caribe y países de América Latina para migrar&nbsp;&nbsp;Bloomberg Línea",
-      "source": "Bloomberg Línea",
-      "source_url": "https://www.bloomberglinea.com",
-      "query": "criptomonedas inteligencia artificial America Latina",
-      "category": "cripto",
-      "lang": "es"
+      "title": "OpenAI Revenue Goals Lag After Cool Reaction to Older Model",
+      "link": "https://www.pymnts.com/news/artificial-intelligence/2026/openai-revenue-goals-lag-after-cool-reaction-to-older-model/",
+      "pub_date": "2026-12-14T00:58:43+00:00",
+      "description": "OpenAI’s revenue goals lagged across almost every segment of the company’s business in November. That’s according to a report Friday (Dec. 11) from The Wall Street Journal (WSJ), which said this indicates how much the artificial intelligence startup was hurt by the tepid reaction to one of its most recent models. The company fell short [&#8230;]\nThe post OpenAI Revenue Goals Lag After Cool Reaction to Older Model appeared first on PYMNTS.com.",
+      "source": "",
+      "source_url": "https://www.pymnts.com/news/artificial-intelligence/2026/openai-revenue-goals-lag-after-cool-reaction-to-older-model/",
+      "query": "https://www.pymnts.com/feed/",
+      "category": "pagos",
+      "lang": "en"
     },
     {
-      "title": "Hong Kong licencia dealers, asesores y custodios de criptoactivos - Observatorio Blockchain",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPLWx2YVJPR2RPSmtlQXZYYUhqS0FmLW5DZFVmVmlwdm5fYUt2NC1semtEQVhvQmEzMmZkbDlDS1Z2R3ZNWVVQdUJDUnZuSXJqeWEyT1diQzZoV0wzOEh5bzR3WHhpanNSUWZ3SnBwb2RfX0FaYzFZRXJXeU10dl91bzhBV3Q4T3k3LWZZU0RRcUtJel9EUndiVUlFWmk?oc=5",
-      "pub_date": "2026-11-21T08:00:00+00:00",
-      "description": "Hong Kong licencia dealers, asesores y custodios de criptoactivos&nbsp;&nbsp;Observatorio Blockchain",
-      "source": "Observatorio Blockchain",
-      "source_url": "https://observatorioblockchain.com",
-      "query": "criptoactivos inteligencia artificial regulacion 2026",
-      "category": "cripto",
-      "lang": "es"
+      "title": "OpenAI Won’t Reveal Consumer Hardware Device Before 2027",
+      "link": "https://www.pymnts.com/news/artificial-intelligence/2026/openai-wont-reveal-consumer-hardware-device-before-2027/",
+      "pub_date": "2026-12-14T00:42:15+00:00",
+      "description": "OpenAI is postponing the unveiling of its consumer hardware device until 2027. Although sales of the device were not expected until next year, the company now says it no longer intends to offer any sort of preview of the product in 2026, the company confirmed for Fortune in a Friday (Dec. 11) report. The report [&#8230;]\nThe post OpenAI Won&#8217;t Reveal Consumer Hardware Device Before 2027 appeared first on PYMNTS.com.",
+      "source": "",
+      "source_url": "https://www.pymnts.com/news/artificial-intelligence/2026/openai-wont-reveal-consumer-hardware-device-before-2027/",
+      "query": "https://www.pymnts.com/feed/",
+      "category": "pagos",
+      "lang": "en"
     },
     {
-      "title": "Hong Kong Publishes Licensing Bill Covering Four Crypto Service Categories - Cryptonews.net",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9hMENyazQ0UU9ONlc4WHFwZVlMMUhaUEIyc1dwNzBnQnVveTcxLTllMWNWTUdRVmNyc3l4LWZibWFPa192N0FWR1E0MUkwTWp4SzJ6T2tB?oc=5",
-      "pub_date": "2026-11-21T00:11:34+00:00",
-      "description": "Hong Kong Publishes Licensing Bill Covering Four Crypto Service Categories&nbsp;&nbsp;Cryptonews.net",
-      "source": "Cryptonews.net",
-      "source_url": "https://cryptonews.net",
-      "query": "blockchain AI financial services regulation",
-      "category": "cripto",
+      "title": "Visa Reports 15% Jump in Black Friday Fraud Attempts",
+      "link": "https://www.pymnts.com/cybersecurity/fraud-prevention/2026/visa-reports-15-percent-jump-in-black-friday-fraud-attempts/",
+      "pub_date": "2026-12-14T00:29:12+00:00",
+      "description": "Artificial intelligence has allowed scammers to step up their efforts during this year’s holiday shopping season. As The New York Times (NYT) reported Sunday (Dec. 13), AI tools have allowed scammers to target much larger paydays than before, planning automated campaigns around high-profile sales days like Black Friday. The report cited figures from Visa showing [&#8230;]\nThe post Visa Reports 15% Jump in Black Friday Fraud Attempts appeared first on PYMNTS.com.",
+      "source": "",
+      "source_url": "https://www.pymnts.com/cybersecurity/fraud-prevention/2026/visa-reports-15-percent-jump-in-black-friday-fraud-attempts/",
+      "query": "https://www.pymnts.com/feed/",
+      "category": "pagos",
+      "lang": "en"
+    },
+    {
+      "title": "Computer Prices Jump 10.5% Amid Rising AI Demand",
+      "link": "https://www.pymnts.com/news/artificial-intelligence/2026/computer-prices-jump-10-5-percent-amid-rising-ai-demand/",
+      "pub_date": "2026-12-14T00:10:59+00:00",
+      "description": "The artificial intelligence industry’s demand for memory chips has reportedly driven up personal computer prices at the fastest rate ever. An analysis published Sunday (Dec. 13) by the Financial Times (FT) showed computer prices in the U.S. jumping 10.5% in the year to November. The increase was even sharpened in Europe, up 13% in the [&#8230;]\nThe post Computer Prices Jump 10.5% Amid Rising AI Demand appeared first on PYMNTS.com.",
+      "source": "",
+      "source_url": "https://www.pymnts.com/news/artificial-intelligence/2026/computer-prices-jump-10-5-percent-amid-rising-ai-demand/",
+      "query": "https://www.pymnts.com/feed/",
+      "category": "pagos",
+      "lang": "en"
+    },
+    {
+      "title": "Indian FinTech Navi Aims to Rise $323 Million With IPO",
+      "link": "https://www.pymnts.com/news/investment-tracker/ipo/2026/indian-fintech-navi-aims-to-rise-323-million-with-ipo/",
+      "pub_date": "2026-12-13T22:31:06+00:00",
+      "description": "Indian FinTech Navi has filed for an initial public offering to raise up to $323.7 million. That’s according to a report Friday (Dec. 11) by Reuters, citing draft papers issued the previous day. Those papers say Navi intends to invest 12 billion rupees ($129.8 million) from proceeds in its unit Navi Finserv to shore up [&#8230;]\nThe post Indian FinTech Navi Aims to Rise $323 Million With IPO appeared first on PYMNTS.com.",
+      "source": "",
+      "source_url": "https://www.pymnts.com/news/investment-tracker/ipo/2026/indian-fintech-navi-aims-to-rise-323-million-with-ipo/",
+      "query": "https://www.pymnts.com/feed/",
+      "category": "pagos",
+      "lang": "en"
+    },
+    {
+      "title": "Equifax Finalizes $825 Million Mexican Credit Bureau Purchase",
+      "link": "https://www.pymnts.com/news/acquiring/2026/equifax-finalizes-825-million-mexican-credit-bureau-purchase/",
+      "pub_date": "2026-12-13T22:12:56+00:00",
+      "description": "Equifax is expanding its Latin American footprint by acquiring Mexico’s Círculo de Crédito. The $825 million deal, which became final Dec. 7, gives Equifax ownership of Mexico’s fastest growing credit bureau, while offering Círculo de Crédito customers access to things like Equifax’s decision and analytics capabilities, and identity protection/fraud prevention offerings. “Círculo de Crédito is [&#8230;]\nThe post Equifax Finalizes $825 Million Mexican Credit Bureau Purchase appeared first on PYMNTS.com.",
+      "source": "",
+      "source_url": "https://www.pymnts.com/news/acquiring/2026/equifax-finalizes-825-million-mexican-credit-bureau-purchase/",
+      "query": "https://www.pymnts.com/feed/",
+      "category": "pagos",
       "lang": "en"
     },
     {
@@ -2561,83 +2638,6 @@
       "description": "Recent hacks of computer systems of the Central Intelligence Agency (CIA) and the Federal Bureau of Investigation (FBI) were most likely done by China-affiliated hackers, according to a Seeking Alpha report citing a paywalled article by the New York Times. The hackers achieved the breaches by using an advanced artificial intelligence (AI) hacking tool called Artex, signaling the growing threat posed by [&#8230;]\nThe post US Officials Link Recent CIA and FBI Hacks to Chinese Operatives Using AI appeared first on PYMNTS.com.",
       "source": "",
       "source_url": "https://www.pymnts.com/cybersecurity/2026/us-officials-link-recent-cia-and-fbi-hacks-to-chinese-operatives-using-ai/",
-      "query": "https://www.pymnts.com/feed/",
-      "category": "pagos",
-      "lang": "en"
-    },
-    {
-      "title": "FedNow’s Instant Cross-Border Payment Capabilities to Launch Jan. 4",
-      "link": "https://www.pymnts.com/news/cross-border-payments/2026/fednows-instant-cross-border-payment-capabilities-to-launch-jan-4/",
-      "pub_date": "2026-12-05T00:55:56+00:00",
-      "description": "The FedNow® Service’s new cross-border transaction capabilities will become available to participating financial institutions on Jan. 4, Federal Reserve Financial Services (FRFS) said in a Friday (Dec. 4) press release. As PYMNTS reported Tuesday (Dec. 1), the Federal Reserve Board finalized a rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow Service, which is [&#8230;]\nThe post FedNow’s Instant Cross-Border Payment Capabilities to Launch Jan. 4 appeared first on PYMNTS.com.",
-      "source": "",
-      "source_url": "https://www.pymnts.com/news/cross-border-payments/2026/fednows-instant-cross-border-payment-capabilities-to-launch-jan-4/",
-      "query": "https://www.pymnts.com/feed/",
-      "category": "pagos",
-      "lang": "en"
-    },
-    {
-      "title": "Amazon Cuts Nearly 1,000 White-Collar Jobs in Books, Kindle and Amazon Business",
-      "link": "https://www.pymnts.com/personnel/2026/amazon-cuts-nearly-1000-white-collar-jobs-in-books-kindle-and-amazon-business/",
-      "pub_date": "2026-12-05T00:31:19+00:00",
-      "description": "Amazon cut fewer than 1,000 white-collar jobs across its books, Kindle, Amazon Business and human resources units, Reuters reported Tuesday (Dec. 1). “We’ve adjusted parts of our teams, in particular businesses, because we believe this structure will better enable us to deliver on our priorities,” an Amazon spokesperson said in the report. “We’ve made the difficult decision to [&#8230;]\nThe post Amazon Cuts Nearly 1,000 White-Collar Jobs in Books, Kindle and Amazon Business appeared first on PYMNTS.com.",
-      "source": "",
-      "source_url": "https://www.pymnts.com/personnel/2026/amazon-cuts-nearly-1000-white-collar-jobs-in-books-kindle-and-amazon-business/",
-      "query": "https://www.pymnts.com/feed/",
-      "category": "pagos",
-      "lang": "en"
-    },
-    {
-      "title": "Docusign’s AI Reads Signed Contracts to Find Missed Savings",
-      "link": "https://www.pymnts.com/news/artificial-intelligence/2026/docusigns-ai-reads-signed-contracts-to-find-missed-savings/",
-      "pub_date": "2026-12-05T00:14:14+00:00",
-      "description": "Supplier agreements often contain negotiated discounts and service credits. When no one tracks those terms after signing, a company can keep paying the original price or renew a subscription it no longer uses. In both cases, the opportunity for a buyer to save money was already written into the contract. Docusign is using artificial intelligence [&#8230;]\nThe post Docusign’s AI Reads Signed Contracts to Find Missed Savings appeared first on PYMNTS.com.",
-      "source": "",
-      "source_url": "https://www.pymnts.com/news/artificial-intelligence/2026/docusigns-ai-reads-signed-contracts-to-find-missed-savings/",
-      "query": "https://www.pymnts.com/feed/",
-      "category": "pagos",
-      "lang": "en"
-    },
-    {
-      "title": "Analysts Dismiss Crypto Meltdown Threat to US Treasury Bills",
-      "link": "https://www.pymnts.com/cryptocurrency/2026/analysts-dismiss-crypto-meltdown-threat-to-us-treasury-bills/",
-      "pub_date": "2026-12-04T23:23:31+00:00",
-      "description": "This week’s sell-off of cryptocurrencies is unlikely to affect the Treasury market, Reuters reported Friday (Dec. 4). There have been concerns that the selloff could slow the growth of stablecoins, which would in turn reduce the demand for the U.S. Treasury bills that stablecoin issuers often use for the reserves backing their tokens, according to [&#8230;]\nThe post Analysts Dismiss Crypto Meltdown Threat to US Treasury Bills appeared first on PYMNTS.com.",
-      "source": "",
-      "source_url": "https://www.pymnts.com/cryptocurrency/2026/analysts-dismiss-crypto-meltdown-threat-to-us-treasury-bills/",
-      "query": "https://www.pymnts.com/feed/",
-      "category": "pagos",
-      "lang": "en"
-    },
-    {
-      "title": "Crypto’s AI Security Threat Could Hit Prices Before It Hits Wallets",
-      "link": "https://www.pymnts.com/cryptocurrency/2026/crypto-ai-security-threat-could-hit-prices-before-wallets/",
-      "pub_date": "2026-12-04T22:52:51+00:00",
-      "description": "The cryptocurrency industry has a growing cryptography problem. The National Security Agency and other United States government bodies warned Wednesday (Dec. 2) that artificial intelligence discoveries have implications for existing cryptographic systems. Tech giants, including Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle, subsequently issued a coordinated call to accelerate the adoption of post-quantum [&#8230;]\nThe post Crypto’s AI Security Threat Could Hit Prices Before It Hits Wallets appeared first on PYMNTS.com.",
-      "source": "",
-      "source_url": "https://www.pymnts.com/cryptocurrency/2026/crypto-ai-security-threat-could-hit-prices-before-wallets/",
-      "query": "https://www.pymnts.com/feed/",
-      "category": "pagos",
-      "lang": "en"
-    },
-    {
-      "title": "Bank of England Presses Lenders to Adopt Post-Quantum Cryptography Fast",
-      "link": "https://www.pymnts.com/cybersecurity/2026/bank-of-england-presses-lenders-adopt-post-quantum-cryptography-fast/",
-      "pub_date": "2026-12-04T22:18:16+00:00",
-      "description": "The Bank of England told lenders Wednesday (Dec. 2) that they need to move to post-quantum cryptography as soon as possible, Reuters reported Friday (Dec. 4), citing unnamed sources. The central bank delivered this message to chief executives of banks and financial market infrastructure firms during the inaugural meeting of its Systemic Resilience Council, which [&#8230;]\nThe post Bank of England Presses Lenders to Adopt Post-Quantum Cryptography Fast appeared first on PYMNTS.com.",
-      "source": "",
-      "source_url": "https://www.pymnts.com/cybersecurity/2026/bank-of-england-presses-lenders-adopt-post-quantum-cryptography-fast/",
-      "query": "https://www.pymnts.com/feed/",
-      "category": "pagos",
-      "lang": "en"
-    },
-    {
-      "title": "Card Switchers Want Bigger Limits Almost as Much as Bonuses",
-      "link": "https://www.pymnts.com/consumer-insights/2026/card-switchers-want-bigger-limits-almost-as-much-as-bonuses/",
-      "pub_date": "2026-12-04T21:56:51+00:00",
-      "description": "For credit card issuers, offering a higher credit limit to keep a customer’s spending means deciding how much more to lend. In a PYMNTS Intelligence survey, cardholders who switched primary cards cited a higher limit almost as often as a bonus when asked what would have kept their previous card as their primary one. In [&#8230;]\nThe post Card Switchers Want Bigger Limits Almost as Much as Bonuses appeared first on PYMNTS.com.",
-      "source": "",
-      "source_url": "https://www.pymnts.com/consumer-insights/2026/card-switchers-want-bigger-limits-almost-as-much-as-bonuses/",
       "query": "https://www.pymnts.com/feed/",
       "category": "pagos",
       "lang": "en"
@@ -3589,6 +3589,17 @@
       "lang": "en"
     },
     {
+      "title": "Companies laying off staff this year include Meta, Amazon, Visa, and Walmart — see the list - Business Insider",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQUtSVkJCN0tBeHVpR3owbi1YTzFyVHNOZlBWOWt4empJQ29tTnpBQ1ZjbEIySlZ3YnhWN3pLRTRocTdLTURIaXo3RmJqY3RKeHlOc1kxbHBSQ0NSM0NHamVZWjNPOWpKRlpkVEprdW1EQ0RVSW52TEtGem95bDlHVVcyUHg?oc=5",
+      "pub_date": "2026-12-09T10:28:00+00:00",
+      "description": "Companies laying off staff this year include Meta, Amazon, Visa, and Walmart — see the list&nbsp;&nbsp;Business Insider",
+      "source": "Business Insider",
+      "source_url": "https://www.businessinsider.com",
+      "query": "AI impact banking jobs workforce future 2026",
+      "category": "impacto",
+      "lang": "en"
+    },
+    {
       "title": "Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy",
       "link": "https://arxiv.org/abs/2612.11759",
       "pub_date": "2026-12-09T00:00:00-05:00",
@@ -3952,14 +3963,25 @@
       "lang": "en"
     },
     {
-      "title": "Which Read Supplied That Reply? Auditing Shared and Cached MCP Work",
-      "link": "https://arxiv.org/abs/2612.04590",
-      "pub_date": "2026-12-04T00:00:00-05:00",
-      "description": "arXiv:2612.04590v1 Announce Type: new \nAbstract: An assistant asks a tool for a report. The reply is correct, but it does not say whether the tool read the file, joined another request already reading it, or reused an older result. Those are different answers to an audit question. We separate the request that started the work, the call that performed it, and the requests that received the result. We measure what published MCP applications and tracing tools record about these roles, checking their answers against independent records of tool calls, file opens, cache writes, and deliveries. Native tracing recovered delegation when the required spans were retained. A stock cache flag distinguished later hits but grouped a caller that shared pending work with the caller that started it. In ten FastMCP runs, application-provided producer references survived the native cache path; complete write history also identified the tested fills. Existing provenance and workflow systems provided additional positive controls. These results identify which records can answer which audit questions, without treating missing information as a failed or unauthorized operation.",
-      "source": "",
-      "source_url": "https://arxiv.org/abs/2612.04590",
-      "query": "https://arxiv.org/rss/cs.AI",
-      "category": "impacto",
+      "title": "Ingeniera dominicana Luz Félix gana el Premio NovaGob 2026 en España - Acento",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPU0tNT00wU0dubE54QlpiNE1QMlJaQWsybDN4enpZaV91MUhzQkNkNi1FVFNkcDNFSWRQREk2akwwVkFHZGtvOUhoc0NHeVhHM2o2R1Fid0FIR05WQTZkaFg2alZnOFVxUTlSQ2VJbVE4M3B1UVBvVHRFMmt4ZWwwUXgtbXVGbmdZVXZ5dFBQWVI4X1JnYXBVR0tfNUVYbk5LTEdTUXpLNmgzT0N3eC1QWXJ30gGyAUFVX3lxTE9TS01PTTBTR25sTnhCWmI0TVAyUlpBazJsM3h6ellpX3UxSHNCQ2Q2LUVUU2RwM0VJZFBESTZqTDBWQUdka285SGhzQ0d5WEczajZHUWJ3QUhHTlZBNmRoWDZqVmc4VXFROVJDZUltUTgzcHVRUG9UdEUya3hlbDBReC1tdUZuZ1lVdnl0UFBZUjhfUmdhcFVHS181RVhuTktMR1NReks2aDNPQ3d4LVBZcnc?oc=5",
+      "pub_date": "2026-12-14T01:00:22+00:00",
+      "description": "Ingeniera dominicana Luz Félix gana el Premio NovaGob 2026 en España&nbsp;&nbsp;Acento",
+      "source": "Acento",
+      "source_url": "https://acento.com.do",
+      "query": "liderazgo inteligencia artificial banca directivos alta gerencia 2026",
+      "category": "liderazgo",
+      "lang": "es"
+    },
+    {
+      "title": "Fintech Appointments – CEO, CFO & Board Moves - FF News",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBVQkx5cTZoSHlTU0VXbnpVSnVVbWpjUUl5MnVBNUpKWm13c05aTXVNN0I4MHh4a2dYQXhLbFQ0R2NabWVTU2E2dnEwMktReUxx?oc=5",
+      "pub_date": "2026-12-13T06:56:53+00:00",
+      "description": "Fintech Appointments – CEO, CFO & Board Moves&nbsp;&nbsp;FF News",
+      "source": "FF News",
+      "source_url": "https://ffnews.com",
+      "query": "CEO CFO artificial intelligence strategy financial sector",
+      "category": "liderazgo",
       "lang": "en"
     },
     {
@@ -4115,17 +4137,6 @@
       "query": "liderazgo humano IA sector financiero habilidades directivos",
       "category": "liderazgo",
       "lang": "es"
-    },
-    {
-      "title": "Fintech Appointments – CEO, CFO & Board Moves - FF News",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBVQkx5cTZoSHlTU0VXbnpVSnVVbWpjUUl5MnVBNUpKWm13c05aTXVNN0I4MHh4a2dYQXhLbFQ0R2NabWVTU2E2dnEwMktReUxx?oc=5",
-      "pub_date": "2026-11-26T23:48:35+00:00",
-      "description": "Fintech Appointments – CEO, CFO & Board Moves&nbsp;&nbsp;FF News",
-      "source": "FF News",
-      "source_url": "https://ffnews.com",
-      "query": "CEO CFO artificial intelligence strategy financial sector",
-      "category": "liderazgo",
-      "lang": "en"
     },
     {
       "title": "Estos son los numerosos relevos en la alta gerencia de Grupo Aval en lo corrido del año - LaRepublica.co",
@@ -4504,7 +4515,7 @@
     {
       "title": "CFO Conferences in 2026 and 2027: Where Finance Leadership Meets AI and Strategy - Global Banking & Finance Review",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdGNHVFQyTG40c0Z5eUZYWHZac3I0RGFyeEVobVBMOG9Ea3c2WkZaN2hjN1dRTnowNlp4allPNEcwdU1vdUxjbGVhVlJ5dlFnQWR1bVVqS19lNU81NzRTRElqMl9zVVM2SHB0cERnS1ZHY2dKNUw1YUhsdjlFeDl5WG1jeTRWaG9ZSEE2TGtRX1B6R0l0Qk1uanlnN3hmYzBQeU00b0llT1VWVDBsdTNDVEFYTGF6UHJOa0d6dA?oc=5",
-      "pub_date": "2026-11-18T15:54:50+00:00",
+      "pub_date": "2026-11-18T08:00:00+00:00",
       "description": "CFO Conferences in 2026 and 2027: Where Finance Leadership Meets AI and Strategy&nbsp;&nbsp;Global Banking & Finance Review",
       "source": "Global Banking & Finance Review",
       "source_url": "https://www.globalbankingandfinance.com",
@@ -4612,17 +4623,6 @@
       "lang": "es"
     },
     {
-      "title": "Su presupuesto para IA es un problema de definición de datos: una estrategia de modernización de datos para CFO - IBM",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8xejBxbV84NGdYbTBwUTFmalVqTWtYLTlLTE4wR3V4VDBDWGNPQnBVQ2F5MmJERHpHYlBVTnN3NHFDLWVhd2h3bnJFQWkzYlktT1lGUm92QS1KcmlUMDN6MGdSR0RpMTVTT200bU1sT1licERGbk9qb1VTSzQ?oc=5",
-      "pub_date": "2026-11-16T17:10:12+00:00",
-      "description": "Su presupuesto para IA es un problema de definición de datos: una estrategia de modernización de datos para CFO&nbsp;&nbsp;IBM",
-      "source": "IBM",
-      "source_url": "https://www.ibm.com",
-      "query": "CEO CFO estrategia inteligencia artificial banco",
-      "category": "liderazgo",
-      "lang": "es"
-    },
-    {
       "title": "La escasez de chips amenaza con subir el precio de los coches en 2027",
       "link": "https://hipertextual.com/movilidad/crisis-memoria-encarece-coches-2027/",
       "pub_date": "2026-12-12T17:00:00+00:00",
@@ -4652,6 +4652,17 @@
       "source": "",
       "source_url": "https://hipertextual.com/inteligencia-artificial/gemini-home-memoria-objetos-casa/",
       "query": "https://hipertextual.com/feed",
+      "category": "habilidades",
+      "lang": "es"
+    },
+    {
+      "title": "Educación superior en 2027: inteligencia artificial, microcredenciales y empleabilidad - Minuto60",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSGhwWVpWSTJVMUdzN2NBbkJTcm55Yi1BY0lTdG9NdFJBM1RvVEdfYWNfcVdvRmEzbm1QSHdEUkM3TDRVbUNicFRlT1VCOXpKNGtENTRlWk45U1dQTmlYMG1KMHBZWlgway1zdGE4b1hjdm9kZHNuSC0wQlZDSTdkUEZxU1duMVpZSm95QmJVblktNTRwNlM0Q2RtSTNITkh1b2lN?oc=5",
+      "pub_date": "2026-12-10T16:01:24+00:00",
+      "description": "Educación superior en 2027: inteligencia artificial, microcredenciales y empleabilidad&nbsp;&nbsp;Minuto60",
+      "source": "Minuto60",
+      "source_url": "https://www.minuto60.com",
+      "query": "competencias digitales inteligencia artificial banco Colombia",
       "category": "habilidades",
       "lang": "es"
     },
@@ -5267,17 +5278,6 @@
       "description": "Google ya tiene listas sus nuevas gafas inteligentes con Gemini, un dispositivo con el que busca llevar la IA más allá del móvil. A unos meses de su presentación, los primeros modelos desarrollados en colaboración con Gentle Monster, Warby Parker y Samsung ya están listas para reservarse. Las gafas se venderán en versiones de audio [&#8230;]\nSeguir leyendo: Google quiere que olvides las Meta Ray-Ban: sus nuevas gafas con Gemini ya tienen precio y fecha de lanzamiento",
       "source": "",
       "source_url": "https://hipertextual.com/tecnologia/google-gafas-inteligentes-meta-ray-ban-precio-funciones/",
-      "query": "https://hipertextual.com/feed",
-      "category": "habilidades",
-      "lang": "es"
-    },
-    {
-      "title": "Sam Altman (OpenAI) quiere que Samsung le ayude a crear el sucesor del smartphone",
-      "link": "https://hipertextual.com/inteligencia-artificial/sam-altman-openai-quiere-que-samsung-le-ayude-a-crear-el-sucesor-del-smartphone/",
-      "pub_date": "2026-11-11T21:49:00+00:00",
-      "description": "El jefe de OpenAI quiere crear el sucesor del smartphone y ha pedido ayuda a Samsung para conseguirlo. Sam Altman expresó su intención de trabajar con el fabricante surcoreano para desarrollar un dispositivo de nueva generación impulsado por IA. El directivo, que ya fichó a Jony Ive y otros ejecutivos de Apple, intentará materializar su [&#8230;]\nSeguir leyendo: Sam Altman (OpenAI) quiere que Samsung le ayude a crear el sucesor del smartphone",
-      "source": "",
-      "source_url": "https://hipertextual.com/inteligencia-artificial/sam-altman-openai-quiere-que-samsung-le-ayude-a-crear-el-sucesor-del-smartphone/",
       "query": "https://hipertextual.com/feed",
       "category": "habilidades",
       "lang": "es"
