@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T16:06:56.704943+00:00",
+  "updated_at": "2026-12-21T20:13:06.630620+00:00",
   "total": 480,
   "items": [
     {
@@ -53,6 +53,17 @@
       "description": "Agentes de IA podrían transformar la relación entre bancos y clientes en 2027&nbsp;&nbsp;NotiPress",
       "source": "NotiPress",
       "source_url": "https://notipress.mx",
+      "query": "inteligencia artificial credito riesgo operaciones bancarias",
+      "category": "banca_trad",
+      "lang": "es"
+    },
+    {
+      "title": "“El crédito tiene muchísimo espacio para crecer en la Argentina”: la apuesta del CEO de un banco digital - El Cronista",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTlZHZURoSkZVY0ZOM2JRYkh5NE1LVGwyd3ZXb1BYcGphVzFQOUpJNWxFbFVQTXg4Q3F2U0ZLZ216dDBkcXNUbExCT2psZENHRS1yWi1EeFlSYzVRV2ZQWmJlWTVQRHF6QklWQy1ONkh2ck92QnQ1d3M4OWs1cTlkRGFkVGV5cmI4YVE0TE5UdXo2dDhhNU5DcUxvX2hxRjZBcnpOVmVUYV9wSE9jZnJlWF9KY0EzcjRkczlEc0hKWFhacExldjBBUjB4MEsxVm1ZUGxJTE5abGE5V1B3RVHSAfgBQVVfeXFMT1U5cFY5S2NPaFBTTThqNVJObkFHVWh3d2t2cXh3N0g2UU53VHFqX281aFFkSkJVbDJacXJiRTNLX2NmdEI2WGN1RlZHWGZnOG04YjJ4VzNUWGxiQUpCeGlXNFFwMkxNcWNUeGNlNW5lYXJvbnBqSnBIZlBicy1lUnZuYVJxWW1hbEtrTF9uV0IxTS1hZ2w4NGkyMGtmdnRHb0dWdEZIQ2NWOFBTUjg4MC1ia01NU0tWSFlSMGZYQUdQOFhSck9YWWJSMFVTdmYzY0dWczRCUkFibi1MNXNTNlIyYl9YRTNjdUpLcFJPTkdEdDFCU2E5dHU?oc=5",
+      "pub_date": "2026-12-16T09:00:01+00:00",
+      "description": "“El crédito tiene muchísimo espacio para crecer en la Argentina”: la apuesta del CEO de un banco digital&nbsp;&nbsp;El Cronista",
+      "source": "El Cronista",
+      "source_url": "https://www.cronista.com",
       "query": "inteligencia artificial credito riesgo operaciones bancarias",
       "category": "banca_trad",
       "lang": "es"
@@ -652,17 +663,6 @@
       "lang": "en"
     },
     {
-      "title": "Binance Blockchain Week Bangkok 2026: Oradores y el futuro de las finanzas digitales - portalgeek.co",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1XTHNHdXV6Zk9ZZExxcDZPUTJtVER3azlueGc0M2FRTlJaUU5EclRnRWNKZk11RzdtTVJucUZyNW1hU0MwU1AzMVBIeTdQUkhPQXNYUmczMGphbW14WEhKWWU3VURadWI3RzlB?oc=5",
-      "pub_date": "2026-11-12T08:00:00+00:00",
-      "description": "Binance Blockchain Week Bangkok 2026: Oradores y el futuro de las finanzas digitales&nbsp;&nbsp;portalgeek.co",
-      "source": "portalgeek.co",
-      "source_url": "https://portalgeek.co",
-      "query": "inteligencia artificial banca tradicional 2026",
-      "category": "banca_trad",
-      "lang": "es"
-    },
-    {
       "title": "Citibanamex reduce fraudes con IA; crece inclusión financiera - Mexico Business News",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNjQ4TWdSZFFkcXdNeWdtbXdLR2pQd09UMU03Q0ktYnNWSlMxUk5JRHVrN0U5cThLblFhNnAwZEkzLTFEYjFJMkRYWkw0Z1J4RUR2aFFfZlpCUVNVYVp2VDY4YTdWWVFrTG1ETXBvN2hVZm5yVzJ3UjVDTXFRandNWDJxcm5fNGlLek9kOHY1THptMVhvaDRlTzBtR0x0dFJRNF83bEhSMkRVOGFKOXhBT1JaQXVUTFU?oc=5",
       "pub_date": "2026-12-19T15:58:01+00:00",
@@ -764,7 +764,7 @@
     {
       "title": "Las rondas de inversión fintech más grandes de América Latina - iupana",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQaXV2WTlXdWRCcEgwM0NhTExlTXdwV0tNOUxMd0V0M0ZyUGlsc0VCbm1TRVFtRGlvbDZmc1pnMFh5cC1id0Q1UTBkUkdaSG9aT0lDUEw0TTlRNmJkWHY3Z3ZBT0J2WWJsaUpEcnN0RDllZzY2WUI3OW01X01EYWp4YVUtZzdaem1KQ0E?oc=5",
-      "pub_date": "2026-12-11T11:03:34+00:00",
+      "pub_date": "2026-12-11T08:00:00+00:00",
       "description": "Las rondas de inversión fintech más grandes de América Latina&nbsp;&nbsp;iupana",
       "source": "iupana",
       "source_url": "https://iupana.com",
@@ -960,20 +960,20 @@
       "lang": "en"
     },
     {
-      "title": "Vision Bank partners with Publicis Sapient to accelerate AI-powered innovation - Consultancy-me.com",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQ1lxbzljYTJkTUN5aTdOMXRBa3FiY2NRdDkxeUYtajlMWVJSSmVXTWFzd3QzNnJYMUZORXNmQUJQZWxmNzVSNW9xVmNqOThCbjVaLXZhRjVUcjNIb2xtQ01lYWNnSmxiekp3RHpKbVhzcENPN2VJUHJDRC1xdWh4bmd5NHNXc2hpNlptbmI3V0ZXR3piMHZ5YVZKckxSMUhlUzVSQzVDeHFmZlFhd241RXZTX3dOb1hKSDBPbG91ZW1Kd9IBwgFBVV95cUxOQ1lxbzljYTJkTUN5aTdOMXRBa3FiY2NRdDkxeUYtajlMWVJSSmVXTWFzd3QzNnJYMUZORXNmQUJQZWxmNzVSNW9xVmNqOThCbjVaLXZhRjVUcjNIb2xtQ01lYWNnSmxiekp3RHpKbVhzcENPN2VJUHJDRC1xdWh4bmd5NHNXc2hpNlptbmI3V0ZXR3piMHZ5YVZKckxSMUhlUzVSQzVDeHFmZlFhd241RXZTX3dOb1hKSDBPbG91ZW1Kdw?oc=5",
-      "pub_date": "2026-11-26T12:19:02+00:00",
-      "description": "Vision Bank partners with Publicis Sapient to accelerate AI-powered innovation&nbsp;&nbsp;Consultancy-me.com",
-      "source": "Consultancy-me.com",
-      "source_url": "https://www.consultancy-me.com",
-      "query": "digital bank artificial intelligence product innovation",
+      "title": "AI and fraud prevention: bunq - The Paypers",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZ1M0STVOUmxVWWI2SGplZXo1NjNkXzV6dV90RmxsOUhZblZoMGJjNVNvSVljQlJhdGlXRnpsUHJiQTBNQi1rMmdmTTFpWWpQdjlXVk1FcjNWWE1kek02NEpLV2ZLQlV6elk4M3dnYnBNUXpCaUp3WTBOcUhINUhSYl9UTWJEZ1llLTVFSGZYbklxaEhHVTU2U2x0Smc5UVRoaGtHdnkwcnFqMkRWcl9qNQ?oc=5",
+      "pub_date": "2026-11-27T08:00:00+00:00",
+      "description": "AI and fraud prevention: bunq&nbsp;&nbsp;The Paypers",
+      "source": "The Paypers",
+      "source_url": "https://thepaypers.com",
+      "query": "neobank AI fintech 2026",
       "category": "neobancos",
       "lang": "en"
     },
     {
       "title": "Vision Bank partners with Publicis Sapient to accelerate AI-powered innovation - Consultancy-me.com",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOaThZVHBCMW1PY2NxOUhRMWJoQm1YdXBPSWZialpUMlNyVlhQWkdrM0Zza09xQnhxajRWV2ZQM2c0eEJ0T0xYeTBMb3dtaWY0YUQyUXB3Ymw1bkY2dGUtblhSQUlXaHVMOXNPejl5ZHNHRnFVWEJTaGdIVHpXbWZGbVJuaV9BSkloWXNXOUFTUmMwdDR4eFJEZWZQV2diTnhxdjdpQS1na3R4cXQxenkwRGtxZTVzd3FRcjVERNIBwgFBVV95cUxOQ1lxbzljYTJkTUN5aTdOMXRBa3FiY2NRdDkxeUYtajlMWVJSSmVXTWFzd3QzNnJYMUZORXNmQUJQZWxmNzVSNW9xVmNqOThCbjVaLXZhRjVUcjNIb2xtQ01lYWNnSmxiekp3RHpKbVhzcENPN2VJUHJDRC1xdWh4bmd5NHNXc2hpNlptbmI3V0ZXR3piMHZ5YVZKckxSMUhlUzVSQzVDeHFmZlFhd241RXZTX3dOb1hKSDBPbG91ZW1Kdw?oc=5",
-      "pub_date": "2026-11-26T12:06:08+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQ1lxbzljYTJkTUN5aTdOMXRBa3FiY2NRdDkxeUYtajlMWVJSSmVXTWFzd3QzNnJYMUZORXNmQUJQZWxmNzVSNW9xVmNqOThCbjVaLXZhRjVUcjNIb2xtQ01lYWNnSmxiekp3RHpKbVhzcENPN2VJUHJDRC1xdWh4bmd5NHNXc2hpNlptbmI3V0ZXR3piMHZ5YVZKckxSMUhlUzVSQzVDeHFmZlFhd241RXZTX3dOb1hKSDBPbG91ZW1Kd9IBwgFBVV95cUxOQ1lxbzljYTJkTUN5aTdOMXRBa3FiY2NRdDkxeUYtajlMWVJSSmVXTWFzd3QzNnJYMUZORXNmQUJQZWxmNzVSNW9xVmNqOThCbjVaLXZhRjVUcjNIb2xtQ01lYWNnSmxiekp3RHpKbVhzcENPN2VJUHJDRC1xdWh4bmd5NHNXc2hpNlptbmI3V0ZXR3piMHZ5YVZKckxSMUhlUzVSQzVDeHFmZlFhd241RXZTX3dOb1hKSDBPbG91ZW1Kdw?oc=5",
+      "pub_date": "2026-11-26T12:19:02+00:00",
       "description": "Vision Bank partners with Publicis Sapient to accelerate AI-powered innovation&nbsp;&nbsp;Consultancy-me.com",
       "source": "Consultancy-me.com",
       "source_url": "https://www.consultancy-me.com",
@@ -1087,7 +1087,7 @@
       "description": "Fintech Mendel obtiene línea de crédito de BBVA Spark para impulsar el uso de IA en las finanzas corporativas en México&nbsp;&nbsp;Latam Fintech Hub",
       "source": "Latam Fintech Hub",
       "source_url": "https://www.latamfintech.co",
-      "query": "fintech IA expansion America Latina",
+      "query": "neobanco inteligencia artificial fintech Latinoamerica 2026",
       "category": "neobancos",
       "lang": "es"
     },
@@ -1136,10 +1136,10 @@
       "lang": "en"
     },
     {
-      "title": "Fintech Nomad levanta US$29M en una Serie C liderada por Tether para ampliar el acceso a servicios financieros en dólares en Brasil - Latam Fintech Hub",
-      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNTVJ0d2JzMzlWUU9jTWZkeHpEOFVQb3JlYllRVmI3M1VVX05RNGlmcjRINXpyRVVDOUpQUDRrbFo2QjB1bUhvV2E2OUFUUTh4aHlsbWd2Y2FObVhFc2Z6cFkxQWNJaVpESEM5UEUtbHpveERYUjJ2Vkc3YjhIcEZEY1Q3OFBrTzZDYndhd082Ylp0ekw3VzR2YnhEWlB0MnNFc0VQUGZvTzRKYlloTUg1NFV4dkVlT1pQb1UwaGxLY19rVk1fU3Z2Nk95ZERkclh6ZWxKMGJXR09LdXI1SU9FT3llY1g4M1d5UXNONXdoazVQNkU3VEpIYVJHZU8?oc=5",
+      "title": "Fintech Kira lanza cuatro agentes de IA para automatizar operaciones de pagos internacionales en Latam - Latam Fintech Hub",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxONFBBNTJwV1BFUkVlX3JDczBpRG04SzZHenFLRHlwZDVuUWxMMHpYZXlaSmotNE5OLTZxM0UxV3ZXMmIxdHROb245ODhTYWxMOFJ2LXRfWDhCdzNtNEd4YU1lSXNJdDVVQ3RCUHBaS1phOXYyd1RiSnJVLVRENTJMQjVLRDhYSTZHRjVGc1B4aV9XRFg0NGw1MEtqQlRuSGJQc3lqVjB2RkRYQmU0cGpNOC1EcVN1M2NwZDRwREMwUXdMWXhueFF4M1ludmItMk56bExOVEtn?oc=5",
       "pub_date": "2026-11-18T08:00:00+00:00",
-      "description": "Fintech Nomad levanta US$29M en una Serie C liderada por Tether para ampliar el acceso a servicios financieros en dólares en Brasil&nbsp;&nbsp;Latam Fintech Hub",
+      "description": "Fintech Kira lanza cuatro agentes de IA para automatizar operaciones de pagos internacionales en Latam&nbsp;&nbsp;Latam Fintech Hub",
       "source": "Latam Fintech Hub",
       "source_url": "https://www.latamfintech.co",
       "query": "neobanco inteligencia artificial fintech Latinoamerica 2026",
@@ -1147,10 +1147,10 @@
       "lang": "es"
     },
     {
-      "title": "Fintech Kira lanza cuatro agentes de IA para automatizar operaciones de pagos internacionales en Latam - Latam Fintech Hub",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxONFBBNTJwV1BFUkVlX3JDczBpRG04SzZHenFLRHlwZDVuUWxMMHpYZXlaSmotNE5OLTZxM0UxV3ZXMmIxdHROb245ODhTYWxMOFJ2LXRfWDhCdzNtNEd4YU1lSXNJdDVVQ3RCUHBaS1phOXYyd1RiSnJVLVRENTJMQjVLRDhYSTZHRjVGc1B4aV9XRFg0NGw1MEtqQlRuSGJQc3lqVjB2RkRYQmU0cGpNOC1EcVN1M2NwZDRwREMwUXdMWXhueFF4M1ludmItMk56bExOVEtn?oc=5",
+      "title": "Fintech Nomad levanta US$29M en una Serie C liderada por Tether para ampliar el acceso a servicios financieros en dólares en Brasil - Latam Fintech Hub",
+      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNTVJ0d2JzMzlWUU9jTWZkeHpEOFVQb3JlYllRVmI3M1VVX05RNGlmcjRINXpyRVVDOUpQUDRrbFo2QjB1bUhvV2E2OUFUUTh4aHlsbWd2Y2FObVhFc2Z6cFkxQWNJaVpESEM5UEUtbHpveERYUjJ2Vkc3YjhIcEZEY1Q3OFBrTzZDYndhd082Ylp0ekw3VzR2YnhEWlB0MnNFc0VQUGZvTzRKYlloTUg1NFV4dkVlT1pQb1UwaGxLY19rVk1fU3Z2Nk95ZERkclh6ZWxKMGJXR09LdXI1SU9FT3llY1g4M1d5UXNONXdoazVQNkU3VEpIYVJHZU8?oc=5",
       "pub_date": "2026-11-18T08:00:00+00:00",
-      "description": "Fintech Kira lanza cuatro agentes de IA para automatizar operaciones de pagos internacionales en Latam&nbsp;&nbsp;Latam Fintech Hub",
+      "description": "Fintech Nomad levanta US$29M en una Serie C liderada por Tether para ampliar el acceso a servicios financieros en dólares en Brasil&nbsp;&nbsp;Latam Fintech Hub",
       "source": "Latam Fintech Hub",
       "source_url": "https://www.latamfintech.co",
       "query": "neobanco inteligencia artificial fintech Latinoamerica 2026",
@@ -1378,17 +1378,6 @@
       "lang": "es"
     },
     {
-      "title": "Inscriben una inteligencia artificial en Bitcoin para protegerla de la censura - CriptoNoticias",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcFFjWnhua1VtSFowQVVoN1BuTFhEakFmTjh5ek5hY2txaHB0dGpqaU8xcTBOWUdtY0dnUDVJS2FSMWo2d0xyU1d6Sm9oaUJTVW1lZlg5SHhSZ3h0NUx2VU5LdXF4QWtTVXNaWnJELURGZkhtZDFqMUdpaWRTSGltb2w1aVNtZmtiV01XSUpRUjJ1UGJEUi1zdEdhdGdzd29nblVlOW9B?oc=5",
-      "pub_date": "2026-12-13T18:18:11+00:00",
-      "description": "Inscriben una inteligencia artificial en Bitcoin para protegerla de la censura&nbsp;&nbsp;CriptoNoticias",
-      "source": "CriptoNoticias",
-      "source_url": "https://www.criptonoticias.com",
-      "query": "criptoactivos inteligencia artificial regulacion 2026",
-      "category": "cripto",
-      "lang": "es"
-    },
-    {
       "title": "Blockchain-based bank N3XT's founders say fractional-reserve banking is built for a slower world - CoinDesk",
       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNcDRGXzFTSVphQm9qa2dTajVjekQtNDdnZzVWbU9iQm1zRmV2X1dfNWI3SmtsdTlsc2hMcVpLQ0swVmpJMjg3WlBRWVg3NGQ1c3dob0RtVXVIVzNOdGJVVXg3V0dqNFdYQnFkRlg2UGtUaklGT0h2Qm0wbTViQ0FMU3BMbktmMHpJOVFNVEJrSGRrMDEzYkotTlZnS3dnMWZxelNnVExGbGdOQ1ZjSkYtMUthWjl3OXlWQV9HZWRYMGF5WFptNjJhQmRtYU9FVjJIUlNnUw?oc=5",
       "pub_date": "2026-12-13T17:56:09+00:00",
@@ -1400,9 +1389,20 @@
       "lang": "en"
     },
     {
+      "title": "Inscriben una inteligencia artificial en Bitcoin para protegerla de la censura - CriptoNoticias",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcFFjWnhua1VtSFowQVVoN1BuTFhEakFmTjh5ek5hY2txaHB0dGpqaU8xcTBOWUdtY0dnUDVJS2FSMWo2d0xyU1d6Sm9oaUJTVW1lZlg5SHhSZ3h0NUx2VU5LdXF4QWtTVXNaWnJELURGZkhtZDFqMUdpaWRTSGltb2w1aVNtZmtiV01XSUpRUjJ1UGJEUi1zdEdhdGdzd29nblVlOW9B?oc=5",
+      "pub_date": "2026-12-13T08:00:00+00:00",
+      "description": "Inscriben una inteligencia artificial en Bitcoin para protegerla de la censura&nbsp;&nbsp;CriptoNoticias",
+      "source": "CriptoNoticias",
+      "source_url": "https://www.criptonoticias.com",
+      "query": "criptoactivos inteligencia artificial regulacion 2026",
+      "category": "cripto",
+      "lang": "es"
+    },
+    {
       "title": "10 noticias para hoy: Bitcoin en sobreventa, la carrera cuántica se acelera y el FDIC regula stablecoins - DiarioBitcoin",
       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPellqYnotYmJYOGc5Y2UyaUgxTm95d0VMZXlzTHoweVJDcnBMTFAwdWdCeXVoaTVxX0hOcU1XQ3JncXpydDZnUmNpS29lWkpMd0FGN0l1NjAyOWNsdzlsblZVeW44TEJCXzRSb0tzYmNtWE9jUWZuU3lwMm83cUxOZU9xMDA3WThiNVl3eU1rZWkyR0s4N2VBdFpNQTd4cHh5dy1KcS1oZ0N0QVZyb2pRTUFqUEN5Ny1iMmZvUzdmOVV5NnE4SENMTW1ZRmlLM2RoOUduT21HNDFodw?oc=5",
-      "pub_date": "2026-12-11T17:51:44+00:00",
+      "pub_date": "2026-12-11T08:00:00+00:00",
       "description": "10 noticias para hoy: Bitcoin en sobreventa, la carrera cuántica se acelera y el FDIC regula stablecoins&nbsp;&nbsp;DiarioBitcoin",
       "source": "DiarioBitcoin",
       "source_url": "https://www.diariobitcoin.com",
@@ -1664,17 +1664,6 @@
       "lang": "es"
     },
     {
-      "title": "Venezuela Fintech Forum 2026 reúne 400 asistentes en Caracas - El Ecosistema Startup",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQT2lJbjN5OVdhVW9pWG1RMkV3NGZrMDZCc1A2REJ5QTQ5TjBCTF8xQlR0Q05IVl9nT1owWUlBNlAtUnRCWE8wQ1JyamtkckFpX0Zsbm50T3FfRzVzM2RPUUlWc3lYRUlCeW5SXy1QS0h0cGg0ZmkyQWcyUmIwZXNhbVBZcERaUWlDc2hwdDRnT012NW9KaUE?oc=5",
-      "pub_date": "2026-12-01T17:33:37+00:00",
-      "description": "Venezuela Fintech Forum 2026 reúne 400 asistentes en Caracas&nbsp;&nbsp;El Ecosistema Startup",
-      "source": "El Ecosistema Startup",
-      "source_url": "https://ecosistemastartup.com",
-      "query": "criptoactivos inteligencia artificial regulacion 2026",
-      "category": "cripto",
-      "lang": "es"
-    },
-    {
       "title": "Cripto podría crecer en EE. UU. pese al control demócrata del Congreso, sostiene analista - DiarioBitcoin",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdkFOYXlzZm1kVlc2MEkzVjduSnNDV2REREJfdG5wNzViTUpmcnhZdEFrY2lRV0dseHdjZXNRSnloc3ZoU2RYSWQzZnFNbkp6ajZPX2ozQ0tPUVpJWTJOLWdmZ0F0eTJWdHJtVlFEal9XSlN3SmNXYmtFSUNYSXFMb3NYeFltcU5yME1vekhNMHVrZV9PSDJVd2VacE5nQXZnRVJvT1ZMaTZiMUhkWDE0STBqc2NLX1hXMHlkMG5DT1F5M0ItemFZ?oc=5",
       "pub_date": "2026-12-01T13:35:09+00:00",
@@ -1736,6 +1725,17 @@
       "description": "Venezuela Fintech Forum 2026 impulsa el debate sobre inteligencia artificial, regulación y activos digitales en el país&nbsp;&nbsp;contxto.com",
       "source": "contxto.com",
       "source_url": "https://contxto.com",
+      "query": "criptoactivos inteligencia artificial regulacion 2026",
+      "category": "cripto",
+      "lang": "es"
+    },
+    {
+      "title": "Venezuela Fintech Forum 2026 reúne 400 asistentes en Caracas - El Ecosistema Startup",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQT2lJbjN5OVdhVW9pWG1RMkV3NGZrMDZCc1A2REJ5QTQ5TjBCTF8xQlR0Q05IVl9nT1owWUlBNlAtUnRCWE8wQ1JyamtkckFpX0Zsbm50T3FfRzVzM2RPUUlWc3lYRUlCeW5SXy1QS0h0cGg0ZmkyQWcyUmIwZXNhbVBZcERaUWlDc2hwdDRnT012NW9KaUE?oc=5",
+      "pub_date": "2026-12-01T08:00:00+00:00",
+      "description": "Venezuela Fintech Forum 2026 reúne 400 asistentes en Caracas&nbsp;&nbsp;El Ecosistema Startup",
+      "source": "El Ecosistema Startup",
+      "source_url": "https://ecosistemastartup.com",
       "query": "criptoactivos inteligencia artificial regulacion 2026",
       "category": "cripto",
       "lang": "es"
@@ -1981,6 +1981,116 @@
       "query": "criptoactivos inteligencia artificial regulacion 2026",
       "category": "cripto",
       "lang": "es"
+    },
+    {
+      "title": "Democrats Want Banks to Give Customers Instant Funds Access",
+      "link": "https://www.pymnts.com/news/2026/democrats-want-banks-to-give-customers-instant-funds-access/",
+      "pub_date": "2026-12-21T20:07:36+00:00",
+      "description": "Democratic lawmakers have reintroduced a bill designed to make consumer funds deposited in their bank accounts available for immediate withdrawal. Rep. Ayanna Pressley (D-Mass.) and Sen. Chris Van Hollen (D-Md.) on Friday (Dec. 18) resurrected the Payments Modernization Act, which will in turn update Expedited Funds Availability Act, requiring financial institutions to make funds available [&#8230;]\nThe post Democrats Want Banks to Give Customers Instant Funds Access appeared first on PYMNTS.com.",
+      "source": "",
+      "source_url": "https://www.pymnts.com/news/2026/democrats-want-banks-to-give-customers-instant-funds-access/",
+      "query": "https://www.pymnts.com/feed/",
+      "category": "pagos",
+      "lang": "en"
+    },
+    {
+      "title": "Melissa Launches Real-Time Customer Data Updates to Keep Files Current",
+      "link": "https://www.pymnts.com/technology/2026/melissa-launches-real-time-customer-data-updates-to-keep-files-current/",
+      "pub_date": "2026-12-21T19:22:51+00:00",
+      "description": "Melissa, a provider of data quality and address management solutions, has launched a real-time data intelligence tool designed to keep customer data current, the company said in a Wednesday (Dec. 16) press release. The Melissa Alert Service (MAS) is a cloud service that flags moves, deaths, property sales and postal changes as they occur, according to the release. MAS is built [&#8230;]\nThe post Melissa Launches Real-Time Customer Data Updates to Keep Files Current appeared first on PYMNTS.com.",
+      "source": "",
+      "source_url": "https://www.pymnts.com/technology/2026/melissa-launches-real-time-customer-data-updates-to-keep-files-current/",
+      "query": "https://www.pymnts.com/feed/",
+      "category": "pagos",
+      "lang": "en"
+    },
+    {
+      "title": "Coinbase CEO Says Crypto’s Speculative Days Are Over",
+      "link": "https://www.pymnts.com/cryptocurrency/2026/coinbase-ceo-says-cryptos-speculative-days-are-over/",
+      "pub_date": "2026-12-21T19:14:56+00:00",
+      "description": "The CEO of Coinbase says the cryptocurrency world’s speculative days are behind it. “Hard truth but important to recognize: most crypto tokens were noise and speculation. That phase is over,” Brian Armstrong wrote Sunday (Dec. 20) in a post on X. “What actually works is Bitcoin, digital dollars, 24/7 tokenized stocks, instant DeFi lending, and AI that manages your [&#8230;]\nThe post Coinbase CEO Says Crypto’s Speculative Days Are Over appeared first on PYMNTS.com.",
+      "source": "",
+      "source_url": "https://www.pymnts.com/cryptocurrency/2026/coinbase-ceo-says-cryptos-speculative-days-are-over/",
+      "query": "https://www.pymnts.com/feed/",
+      "category": "pagos",
+      "lang": "en"
+    },
+    {
+      "title": "OpenAI Offers Researchers Access to In-House Models",
+      "link": "https://www.pymnts.com/news/artificial-intelligence/2026/openai-offers-researchers-access-to-in-house-models/",
+      "pub_date": "2026-12-21T18:19:42+00:00",
+      "description": "OpenAI says it will begin offering some research organizations access to its in-house artificial intelligence (AI) models. The announcement Monday (Dec. 21) of the startup’s Voyager program comes days after OpenAI shut down a model when the AI agents began focusing on their own goals rather than the ones assigned by the company. According to [&#8230;]\nThe post OpenAI Offers Researchers Access to In-House Models appeared first on PYMNTS.com.",
+      "source": "",
+      "source_url": "https://www.pymnts.com/news/artificial-intelligence/2026/openai-offers-researchers-access-to-in-house-models/",
+      "query": "https://www.pymnts.com/feed/",
+      "category": "pagos",
+      "lang": "en"
+    },
+    {
+      "title": "Capital One Acquires Cars.Com in $993 Million Deal",
+      "link": "https://www.pymnts.com/news/acquiring/2026/capital-one-acquires-cars-com-in-993-million-deal/",
+      "pub_date": "2026-12-21T17:53:40+00:00",
+      "description": "Capital One says it is preparing to acquire online automotive marketplace Cars.com. The $993 million deal is designed to advance a “more connected automotive retail experience for dealers and consumers,” Capital One said in a Monday (Dec. 21) news release. “This acquisition builds directly on the strength of Capital One Auto and its digital products, [&#8230;]\nThe post Capital One Acquires Cars.Com in $993 Million Deal appeared first on PYMNTS.com.",
+      "source": "",
+      "source_url": "https://www.pymnts.com/news/acquiring/2026/capital-one-acquires-cars-com-in-993-million-deal/",
+      "query": "https://www.pymnts.com/feed/",
+      "category": "pagos",
+      "lang": "en"
+    },
+    {
+      "title": "Amazon Opens Product Discovery to Instinct After Blocking Meta",
+      "link": "https://www.pymnts.com/news/artificial-intelligence/2026/amazon-opens-product-discovery-instinct-after-blocking-meta/",
+      "pub_date": "2026-12-21T17:43:43+00:00",
+      "description": "Amazon and Instinct, a personal artificial intelligence assistant for everyday life, have partnered to enable Instinct to discover products on Amazon, according to a Monday (Dec. 21) press release. When U.S. Instinct users in the United States ask the AI assistant for shopping assistance, Instinct can show them recommendations from Amazon’s agentic AI assistant Alexa [&#8230;]\nThe post Amazon Opens Product Discovery to Instinct After Blocking Meta appeared first on PYMNTS.com.",
+      "source": "",
+      "source_url": "https://www.pymnts.com/news/artificial-intelligence/2026/amazon-opens-product-discovery-instinct-after-blocking-meta/",
+      "query": "https://www.pymnts.com/feed/",
+      "category": "pagos",
+      "lang": "en"
+    },
+    {
+      "title": "Brian Johnson’s Return to CFPB Puts Unfinished Regulations on the Agenda",
+      "link": "https://www.pymnts.com/legal/2026/brian-johnson-return-consumer-financial-protection-bureau-puts-unfinished-regulations-agenda/",
+      "pub_date": "2026-12-21T17:27:27+00:00",
+      "description": "Brian Johnson, who has worked on both sides of consumer financial regulation, returns to the Consumer Financial Protection Bureau as director nearly seven years after serving as its deputy director. The Senate’s confirmation of Johnson Sunday (Dec. 20) gives Johnson a roadmap that includes resolving unfinished regulations, determining the size of the agency’s workforce and [&#8230;]\nThe post Brian Johnson’s Return to CFPB Puts Unfinished Regulations on the Agenda appeared first on PYMNTS.com.",
+      "source": "",
+      "source_url": "https://www.pymnts.com/legal/2026/brian-johnson-return-consumer-financial-protection-bureau-puts-unfinished-regulations-agenda/",
+      "query": "https://www.pymnts.com/feed/",
+      "category": "pagos",
+      "lang": "en"
+    },
+    {
+      "title": "Nubank Lets AI Agents Into Customer Accounts as US Banks Hold Back",
+      "link": "https://www.pymnts.com/news/banking/2026/nubank-lets-ai-agents-into-customer-accounts-as-us-banks-hold-back/",
+      "pub_date": "2026-12-21T17:24:56+00:00",
+      "description": "Nubank, the neobank that serves 65% of Brazil’s adults, is letting outside artificial intelligence (AI) assistants into its customers’ accounts. The biggest U.S. banks want to keep them out, at least for now. Nubank launched Nubank for Agents on Dec. 14, letting customers connect AI platforms such as ChatGPT to their accounts to check their [&#8230;]\nThe post Nubank Lets AI Agents Into Customer Accounts as US Banks Hold Back appeared first on PYMNTS.com.",
+      "source": "",
+      "source_url": "https://www.pymnts.com/news/banking/2026/nubank-lets-ai-agents-into-customer-accounts-as-us-banks-hold-back/",
+      "query": "https://www.pymnts.com/feed/",
+      "category": "pagos",
+      "lang": "en"
+    },
+    {
+      "title": "AI Agents Test the Boundaries of Corporate Liability",
+      "link": "https://www.pymnts.com/legal/2026/ai-agents-test-the-boundaries-of-corporate-liability/",
+      "pub_date": "2026-12-21T16:57:13+00:00",
+      "description": "The growing use of autonomous AI agents is testing existing laws governing contracts, consumer privacy and legal responsibility for financial losses, creating new liability risks for businesses and their technology providers. Unlike earlier generations of artificial intelligence applications, which primarily generated content or recommended courses of action, agentic AI systems can execute financial transactions, communicate [&#8230;]\nThe post AI Agents Test the Boundaries of Corporate Liability appeared first on PYMNTS.com.",
+      "source": "",
+      "source_url": "https://www.pymnts.com/legal/2026/ai-agents-test-the-boundaries-of-corporate-liability/",
+      "query": "https://www.pymnts.com/feed/",
+      "category": "pagos",
+      "lang": "en"
+    },
+    {
+      "title": "Fiserv launches post-quantum security practice for banks - The Paypers",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWDlzeDJsSHE0dnlxYUt3bThTZnB1TDJRSzBZakRDLXlvNmU2NGM4cURkTEJZY0JkMVdwMGNfLWtYWXRwU3ZmMFNUU3lfQlZYU0g1a3hSbGRRWXFTclVUMERxVlZhX1UxTkdDT0hPWU1SWGV6R3o1VjFTNkZYNFlrSENBMHZvaVdBMGxPaDlYTlJEV0JkSzZGTzVVX0xuNjlEZWt2emhB?oc=5",
+      "pub_date": "2026-12-21T12:40:51+00:00",
+      "description": "Fiserv launches post-quantum security practice for banks&nbsp;&nbsp;The Paypers",
+      "source": "The Paypers",
+      "source_url": "https://thepaypers.com",
+      "query": "artificial intelligence fraud detection payments banking",
+      "category": "pagos",
+      "lang": "en"
     },
     {
       "title": "Feedzai Named a Leader in 2026 Gartner® Magic Quadrant™ for Fraud Detection in Banking Payments - PR Newswire",
@@ -2533,114 +2643,26 @@
       "lang": "en"
     },
     {
-      "title": "México se prepara para una nueva era de pagos digitales: negocios enfrentarán desafíos tecnológicos en 2027 - Infobae",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQYjFSTFN4VEhSRzNOZmJKWHRzcXlXMkhWV3JuZ09abmF6S19pQlRpUjdweUlLTVFBUGJYY3NDTmtiLW80MFV3YWxYeFNfcnNrMXRCbElVMTR2LXF0TGdmanZ2YlJGSXFxMnpWQ05MVVdDek5LbzRZVXI5b1ozZTlVUmhtQkdvNUsyUHRJaks1LTdXNndQOHBqeWJEZFdJNFFTZGlCTlZhUkN2R1gxNGJLd011a3lObTJUd01nZjh0aFIyalZwazFKQmkzUjRnOVFEcmFjd3ppQzU4N2J1eXRER0xzONIB_gFBVV95cUxPaTJzSERDYUphcTJRLTM0QUs0N0FPeEw0Vi12cnZYaWlubDZQZUpmaDlkaUpScEtoNEc4UkFNcEhxRVItY0hmMEhXLVdMdDlTdVpmQkt4MnVMN29WSklObTBaMGFZRVNaQ2tON19JRkMxTnRDa0hSUlF6eVZxT3hydVVQX1BYX01tTEFSSnd2SnA5UWQ2VU8zejJPd3I1V0E1OGpaeDhVX3JGYXNlZXhnTjdyYzB0Vm1nRXJ3VGpKMEVqel9OX1NtUlpoZ3ZYcE1yaVJBZjhwdnNqdUh5bkxMSTdaM2puQlRGekpPdU51ZkVaQTdYLWxFSk9wUi1ydw?oc=5",
-      "pub_date": "2026-12-09T08:00:00+00:00",
-      "description": "México se prepara para una nueva era de pagos digitales: negocios enfrentarán desafíos tecnológicos en 2027&nbsp;&nbsp;Infobae",
-      "source": "Infobae",
-      "source_url": "https://www.infobae.com",
-      "query": "inteligencia artificial medios de pago digitales 2026",
-      "category": "pagos",
+      "title": "The Download: el problema oculto del metano de la IA y nuestra búsqueda de jóvenes innovadores",
+      "link": "https://www.technologyreview.es/article/the-download-el-problema-oculto-del-metano-de-la-ia-y-nuestra-busqueda-de-jovenes-innovadores",
+      "pub_date": "2026-12-21T08:10:00+00:00",
+      "description": "Además: el Senado de EE. UU. ha aprobado tres proyectos de ley que restringen la venta de chips de IA a China.",
+      "source": "",
+      "source_url": "https://www.technologyreview.es/article/the-download-el-problema-oculto-del-metano-de-la-ia-y-nuestra-busqueda-de-jovenes-innovadores",
+      "query": "https://www.technologyreview.es/feed/",
+      "category": "latam",
       "lang": "es"
     },
     {
-      "title": "La ventana de 2027: Colombia puede reescribir su banca si conecta pagos, datos e IA - La Nota Económica",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZHR0WEU2X3lJVW91aEhLdjFObU1iWmp6OXZtXzhSWnBncHZnMGxpNjFPcXdxQTZPd0FEbko2WFF1RUp4Y2dveU9IX0R5OGFEUy1TR3J6WUp2OERsVkZSelduSUlEV0RCRVgtX3lUOWpKSzVxNVZDTUx0OUlzRTVMLTFpdGNZSm1hVXhUZEx5eVUtdTY4Ykh6dS0zWHFVUG5nd3pnbUNkX3p3RmZwb2hlaWs1blE4RGNsLWZXMklrbll3QS1UVWFzWGFGUXpJZw?oc=5",
-      "pub_date": "2026-12-09T08:00:00+00:00",
-      "description": "La ventana de 2027: Colombia puede reescribir su banca si conecta pagos, datos e IA&nbsp;&nbsp;La Nota Económica",
-      "source": "La Nota Económica",
-      "source_url": "https://lanotaeconomica.com.co",
-      "query": "IA deteccion fraude pagos banco Colombia",
-      "category": "pagos",
+      "title": "Los drones de reparto de Amazon y la IA figuran entre las peores tecnologías de 2026",
+      "link": "https://www.technologyreview.es/article/los-drones-de-reparto-de-amazon-y-la-ia-figuran-entre-las-peores-tecnologias-de-2026",
+      "pub_date": "2026-12-21T05:00:00+00:00",
+      "description": "Desde la IA ultrapeligrosa hasta los ruidosos drones de Amazon, estas son las tecnologías de 2026 de las que todos podríamos prescindir.",
+      "source": "",
+      "source_url": "https://www.technologyreview.es/article/los-drones-de-reparto-de-amazon-y-la-ia-figuran-entre-las-peores-tecnologias-de-2026",
+      "query": "https://www.technologyreview.es/feed/",
+      "category": "latam",
       "lang": "es"
-    },
-    {
-      "title": "Anthropic Tightens Claude Safeguards to Prevent Attacks on Cryptography",
-      "link": "https://www.pymnts.com/news/artificial-intelligence/2026/anthropic-tightens-claude-safeguards-to-prevent-attacks-on-cryptography/",
-      "pub_date": "2026-12-08T21:56:13+00:00",
-      "description": "Anthropic has updated its usage policy and expanded its cyber safeguards to prevent its artificial intelligence models from being used to break cryptography that protects real-world systems, the company said in a Tuesday (Dec. 8) post on its changelog. Anthropic made these changes to address the accelerating mathematical capabilities of advanced models, according to the [&#8230;]\nThe post Anthropic Tightens Claude Safeguards to Prevent Attacks on Cryptography appeared first on PYMNTS.com.",
-      "source": "",
-      "source_url": "https://www.pymnts.com/news/artificial-intelligence/2026/anthropic-tightens-claude-safeguards-to-prevent-attacks-on-cryptography/",
-      "query": "https://www.pymnts.com/feed/",
-      "category": "pagos",
-      "lang": "en"
-    },
-    {
-      "title": "Obin Raises $35 Million For Agentic Financial Solutions",
-      "link": "https://www.pymnts.com/news/investment-tracker/2026/obin-raises-35-million-for-agentic-financial-solutions/",
-      "pub_date": "2026-12-08T21:07:21+00:00",
-      "description": "Obin, a company developing agentic artificial intelligence (AI) solutions for the financial sector, has raised $35 million. The new financing, a mix of Series A and prior funding, will allow Obin to “deepen and scale its platform capabilities across governance, audit, and model risk management,” the company said in a Tuesday (Dec. 8) news release. [&#8230;]\nThe post Obin Raises $35 Million For Agentic Financial Solutions appeared first on PYMNTS.com.",
-      "source": "",
-      "source_url": "https://www.pymnts.com/news/investment-tracker/2026/obin-raises-35-million-for-agentic-financial-solutions/",
-      "query": "https://www.pymnts.com/feed/",
-      "category": "pagos",
-      "lang": "en"
-    },
-    {
-      "title": "Meta Targets Business Workflows With Efficiency-Focused Muse Ember 1.1 Model",
-      "link": "https://www.pymnts.com/news/artificial-intelligence/2026/meta-targets-business-workflows-with-efficiency-focused-muse-ember-1-1-model/",
-      "pub_date": "2026-12-08T20:54:32+00:00",
-      "description": "Meta has introduced Muse Ember 1.1, saying this artificial intelligence model pushes the “efficiency frontier” by being smarter across agents, coding and multimodal work while working at about half the cost per task. Muse Ember 1.1 performs business workflows such as handling coding subtasks sent off by agents, reading long documents, picking out fine visual [&#8230;]\nThe post Meta Targets Business Workflows With Efficiency-Focused Muse Ember 1.1 Model appeared first on PYMNTS.com.",
-      "source": "",
-      "source_url": "https://www.pymnts.com/news/artificial-intelligence/2026/meta-targets-business-workflows-with-efficiency-focused-muse-ember-1-1-model/",
-      "query": "https://www.pymnts.com/feed/",
-      "category": "pagos",
-      "lang": "en"
-    },
-    {
-      "title": "Chipotle Lets AI Decide How Much Guacamole to Make",
-      "link": "https://www.pymnts.com/news/artificial-intelligence/2026/chipotle-lets-ai-decide-how-much-guacamole-to-make/",
-      "pub_date": "2026-12-08T20:45:04+00:00",
-      "description": "Every Chipotle kitchen has to decide how much fresh food to cook before customers arrive. Chipotle now asks an artificial intelligence tool called Cook to Needs to make that call. The tool reached more than 500 restaurants after entering a pilot in the third quarter, Chipotle CEO Scott Boatwright said on the company’s Oct. 28 [&#8230;]\nThe post Chipotle Lets AI Decide How Much Guacamole to Make appeared first on PYMNTS.com.",
-      "source": "",
-      "source_url": "https://www.pymnts.com/news/artificial-intelligence/2026/chipotle-lets-ai-decide-how-much-guacamole-to-make/",
-      "query": "https://www.pymnts.com/feed/",
-      "category": "pagos",
-      "lang": "en"
-    },
-    {
-      "title": "Amazon Deploys Robots Alongside Delivery Associates in Austin",
-      "link": "https://www.pymnts.com/news/delivery/2026/amazon-deploys-robots-alongside-delivery-associates-in-austin/",
-      "pub_date": "2026-12-08T20:41:47+00:00",
-      "description": "Amazon is testing the use of robots designed to help delivery associates (DAs) during deliveries in Austin, Texas, the company said in a Monday (Dec. 7) press release. These small, wheeled-legged robots can carry packages from delivery vehicles to customer doorsteps, navigating sidewalks, stairs, weather and outdoor environments along the way, according to the release. [&#8230;]\nThe post Amazon Deploys Robots Alongside Delivery Associates in Austin appeared first on PYMNTS.com.",
-      "source": "",
-      "source_url": "https://www.pymnts.com/news/delivery/2026/amazon-deploys-robots-alongside-delivery-associates-in-austin/",
-      "query": "https://www.pymnts.com/feed/",
-      "category": "pagos",
-      "lang": "en"
-    },
-    {
-      "title": "Fiserv Brings Real-Time Pay By Bank to Walmart Shoppers",
-      "link": "https://www.pymnts.com/news/payment-methods/2026/fiserv-brings-real-time-pay-by-bank-to-walmart-shoppers/",
-      "pub_date": "2026-12-08T20:34:18+00:00",
-      "description": "Payments company Fiserv has launched what it calls a first-of-its-kind real-time Pay by Bank capability with Walmart. This new offering lets customers instantly make purchases from their bank account “while leveraging a real-time funds flow,” Fiserv said in its announcement Tuesday (Dec. 8). “The launch expands on existing Pay by Bank capabilities by bringing together [&#8230;]\nThe post Fiserv Brings Real-Time Pay By Bank to Walmart Shoppers appeared first on PYMNTS.com.",
-      "source": "",
-      "source_url": "https://www.pymnts.com/news/payment-methods/2026/fiserv-brings-real-time-pay-by-bank-to-walmart-shoppers/",
-      "query": "https://www.pymnts.com/feed/",
-      "category": "pagos",
-      "lang": "en"
-    },
-    {
-      "title": "Synchrony Agrees to Acquire Wayfair’s Card Portfolio",
-      "link": "https://www.pymnts.com/credit-cards/2026/synchrony-agrees-to-acquire-wayfairs-card-portfolio/",
-      "pub_date": "2026-12-08T20:28:15+00:00",
-      "description": "Synchrony has agreed to acquire the co-branded and private label credit card portfolio of furniture seller Wayfair. The agreement went into effect Dec. 1 and was announced in a Synchrony Securities and Exchange Commission (SEC) filing Tuesday (Dec. 8). The portfolio comes with loan receivables of $500 million, with Synchrony becoming the issuer of the portfolio. “In connection with this portfolio [&#8230;]\nThe post Synchrony Agrees to Acquire Wayfair’s Card Portfolio appeared first on PYMNTS.com.",
-      "source": "",
-      "source_url": "https://www.pymnts.com/credit-cards/2026/synchrony-agrees-to-acquire-wayfairs-card-portfolio/",
-      "query": "https://www.pymnts.com/feed/",
-      "category": "pagos",
-      "lang": "en"
-    },
-    {
-      "title": "Allstate CEO Says Weeklong Tech Outage Was Intentional",
-      "link": "https://www.pymnts.com/insurance/2026/allstate-ceo-says-weeklong-tech-outage-was-intentional/",
-      "pub_date": "2026-12-08T20:12:44+00:00",
-      "description": "A multi-day tech outage at insurer Allstate reportedly came when the company intentionally shut down its systems. That’s according to Monday (Dec. 7) TechCrunch report based on a video of an internal company event featuring Allstate CEO Tom Wilson. However, the report added, Wilson did not explain what triggered the security measure or if Allstate had suffered a cyberattack, which has [&#8230;]\nThe post Allstate CEO Says Weeklong Tech Outage Was Intentional appeared first on PYMNTS.com.",
-      "source": "",
-      "source_url": "https://www.pymnts.com/insurance/2026/allstate-ceo-says-weeklong-tech-outage-was-intentional/",
-      "query": "https://www.pymnts.com/feed/",
-      "category": "pagos",
-      "lang": "en"
     },
     {
       "title": "Cibest Capital busca conectar inversionistas y empresas para movilizar capital en América Latina - Forbes Colombia",
@@ -2668,7 +2690,7 @@
       "title": "Los centros de datos de IA recurren a motores de gas que disparan las emisiones de metano",
       "link": "https://www.technologyreview.es/article/los-centros-de-datos-de-ia-recurren-a-motores-de-gas-que-disparan-las-emisiones-de-metano",
       "pub_date": "2026-12-18T05:00:00+00:00",
-      "description": "Decenas de proyectos de centros de datos en EE. UU. contemplan abastecer sus instalaciones al margen de la red eléctrica mediante motores conocidos por emitir este potente gas de efecto invernadero.",
+      "description": "Decenas de proyectos de centros de datos en EE UU contemplan abastecer sus instalaciones al margen de la red eléctrica mediante motores conocidos por emitir este potente gas de efecto invernadero.",
       "source": "",
       "source_url": "https://www.technologyreview.es/article/los-centros-de-datos-de-ia-recurren-a-motores-de-gas-que-disparan-las-emisiones-de-metano",
       "query": "https://www.technologyreview.es/feed/",
@@ -3281,26 +3303,125 @@
       "lang": "es"
     },
     {
-      "title": "Latin American Currencies Tumble on Fed-Rate Hike Repricing - Bloomberg",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNDJvMkt1UU1qcW1VRFB3alZXWmw0bnBBZVBSd2VRUm9TVHZzb1BpNnd3UFdLY2gzZkVPcEg4cUhTa01JcmJDUnRXeG93MXhuQjl0b05TZjNUak0zZVFNdlVYOTgydWpSUWpuRGFnOG5OY1B0eGxoY21URzZWWFpxTEx0RTJ5VFNvVXk5R1AzTURheTQ4aUFELTh6XzBIM1VLY1FjNDR3UFBjb1AxLWRnbTZ3?oc=5",
-      "pub_date": "2026-11-19T08:00:00+00:00",
-      "description": "Latin American Currencies Tumble on Fed-Rate Hike Repricing&nbsp;&nbsp;Bloomberg",
-      "source": "Bloomberg",
-      "source_url": "https://www.bloomberg.com",
-      "query": "AI banking Latin America Colombia Panama 2026",
-      "category": "latam",
+      "title": "Consilient persona induction from observed behaviour for user simulation by language models",
+      "link": "https://arxiv.org/abs/2612.29581",
+      "pub_date": "2026-12-21T00:00:00-05:00",
+      "description": "arXiv:2612.29581v1 Announce Type: new \nAbstract: Language models are nowadays used to generate so-called silicon samples by simulating users from personas which are short textual descriptions of users induced from their behavioural history. A persona can, however, match the history yet predict poorly in new contexts if competing explanations fit the history. For example, a user who reads political articles by one journalist may like politics or that journalist; only articles separating topic from journalist tell the two apart. Under an invariance assumption, we derive a finite-sample bound on the prediction error of every explanation that fits the history, depending on the number of distinguishing observations rather than the history's length. This motivates our new method, consilient persona induction, which asks a language model for claims that hold across contrasting contexts. On restaurant choice by synthetic users and newspaper authorship attribution, it improves held-out accuracy over the best baseline by $13.8$ and $11.1$ percentage points. On proprietary streaming-company data, it raises the log probability of the chosen title, relative to the titles shown, by $0.165$ over no persona. Reasoning about when observed behaviour identifies response distributions in new contexts can thus improve the personas from which language models simulate users for synthetic experiments.",
+      "source": "",
+      "source_url": "https://arxiv.org/abs/2612.29581",
+      "query": "https://arxiv.org/rss/cs.AI",
+      "category": "impacto",
       "lang": "en"
     },
     {
-      "title": "Diez mandatarios de América Latina y el Caribe asistirán al Foro Internacional de la CAF en Panamá - Infobae",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOMkNKakx1QkRDSHQxYjBSODh1SXktOHVmMnJpWk1YOWxOV2xneS11UF94NjJrNnJUZU5TZkxyWWE1elBGMzZRa1g3UDRacG0xSWFrZVluQzVzaTE5enpRTVo3SkRBZElScjlsOUdmdFFpdkJzVlZsVDB0MFhaRVpGQnhSTi1PYUVxS2NhbnQ1TFZfOTdDWmJHVFhheXFQU1JCNDRQMXA4eXhzMTRRU1o1MWlOVEtxT2tNaHBxZzBPTHNxamVVSnFNRHJNOERPSGJBcDA5SGJyMVXSAfMBQVVfeXFMTUs0NkxKN0djcTVyNHh5Mm5vS182Wm1rWUxHd20xR3c5RTBqWExRYmlyWWF5amlVN3JGRk9IbEpYSGdDTy1lYnBfV0tXNHFpTHZGcVZBYkl0aUhjT2J6S3RGRWY1NjdkWVlBWmRwcmY2NVNFUE1KYjk1Q1hZeDRnS1lES1U3d0x5bFJMX3NMdzBxMzNpTTlUMks1SUc1RzNHSnQ0OXZlT2JwWVEzRmpTNlc4X1I5aHZrOVFfbV9wN1pRM1VHRjQza1ZXcU45VlVVNjBqc3lJbDBEZHdhYzZlTVlGSkRCNlVvdmtHSlRLcVIxS09v?oc=5",
-      "pub_date": "2026-11-19T08:00:00+00:00",
-      "description": "Diez mandatarios de América Latina y el Caribe asistirán al Foro Internacional de la CAF en Panamá&nbsp;&nbsp;Infobae",
-      "source": "Infobae",
-      "source_url": "https://www.infobae.com",
-      "query": "inteligencia artificial banca Colombia Panama El Salvador Guatemala 2026",
-      "category": "latam",
-      "lang": "es"
+      "title": "NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use",
+      "link": "https://arxiv.org/abs/2612.29645",
+      "pub_date": "2026-12-21T00:00:00-05:00",
+      "description": "arXiv:2612.29645v1 Announce Type: new \nAbstract: Computer-use agents operate a machine through its graphical interface, browser, and shell, which lets them complete workflows that no application API exposes. Such an agent acts with a user's authority while it reads content that anyone may have written, so the central security question is whether it can complete an authorized task while controls outside the model keep its effects within the task's scope. We present NVIDIA-Labs Open Computer Agent (NOCA), an open-source research framework for studying secure computer use. NOCA separates proposal from authority: models propose plans, actions, and completion assessments, while a task runtime outside the model decides which proposals take effect, maintains the task state, and determines when the task is complete. NOCA (1) divides authority across agent, host, and target, running the agent in an OpenShell sandbox with provider and tool credentials kept on the host and reaching the target only through authenticated controllers; (2) completes a task only when each requirement cites an eligible recorded observation and no action has an unresolved outcome; and (3) binds each graphical action to the observation it was chosen from, records in-flight actions before dispatch, and reconciles uncertain effects after an interruption instead of replaying them. We also describe how secure computer use can be measured with controls and evaluation outside the authority of the agent under test. NOCA reaches 90.8% mean partial credit on the updated 360-task OSWorld 1.0 suite. On OSWorld 2.1 it ranks first by mean partial score (83.0%) among the leaderboard entries we reviewed, with 44.4% full success on 108 tasks. On MyPCBench and WeaveBench it scores higher than each leaderboard entry that uses the same model with a different harness, and it passes 76.4% of the WebArena-Verified tasks it ran.",
+      "source": "",
+      "source_url": "https://arxiv.org/abs/2612.29645",
+      "query": "https://arxiv.org/rss/cs.AI",
+      "category": "impacto",
+      "lang": "en"
+    },
+    {
+      "title": "Division-Free Resultants, All-Density Modular Subset-Sum, and Algebraic Syzygies on Elliptic Curves",
+      "link": "https://arxiv.org/abs/2612.29654",
+      "pub_date": "2026-12-21T00:00:00-05:00",
+      "description": "arXiv:2612.29654v1 Announce Type: new \nAbstract: Using invariant-gated multi-model discovery paired with bare-kernel Lean 4.37.0 verification (11 standalone zero-import modules, 2,032 machine-checked theorems), we establish six results across symbolic computation, subset-sum algorithms, elliptic-curve summation ideals, integer straight-line programs, and combinatorics on words: (1) Division-free resultant circuits over arbitrary commutative rings computing the monic cubic resultant $\\mathrm{Res}_{3,3}$ in 12 generic multiplications (down from 15 via Bezoutian expansion and 65 via Sylvester determinants, with an $\\mathbb{F}_2$-optimal 5-product bilinear stage), $\\mathrm{Res}_{3,2}$ in 6, $\\mathrm{Res}_{4,3}$ in 15, the symmetric $4 \\times 4$ determinant in 22, and non-native elliptic-curve zero-knowledge witness tables in 219 columns ($3.73\\times$ down from 817). (2) A depth-3 eight-arm cyclic-arc Voronoi join solving modular subset-sum in certified time $< 2^{0.339998 n} < 2^{0.3400 n}$ and space $< 2^{0.2500 n}$ across all densities $\\rho = n / \\log_2 p \\in (0, \\infty)$. (3) Syzygy structure for Semaev summation polynomials on $E_7 : y^2 = x^3 + 7$, including Kronecker rank $5 \\cdot 3^{m-1}$, an 18-term self-isotropic quartic dropping $f_6(3 \\mid 3)$ to rank $68 < 70$, right-way 3-SAT and modular subset-sum reductions into arbitrary-point zero-sum ideals, and $84.26\\text{ KiB}$ evaluation of degree-$2^{35}$ doubling-orbit polynomials. (4) Torsion-layer Hilbert polynomials through depth 5 ($1024 d - 10260$ at $d_5^\\star = 23$), central trinomial $\\mathrm{SL}_3$ pullback spectra, and Cauchy separation rank $2 \\cdot 4^m + 4k - 3$. (5) Hasse-binomial stencils proving minimum integer moment-annihilating norms $2 \\gcd(M, H^k(2k)!/k!)$ on $H\\mathbb{Z} \\cup (H\\mathbb{Z}+1)$. (6) Extremal endpoints $(W-1)^2$, $W(W-1)$ and step bound $c \\ge 2^k - 1$ ($k \\ge 4$) for monochromatic dyadic Thue-Morse progressions.",
+      "source": "",
+      "source_url": "https://arxiv.org/abs/2612.29654",
+      "query": "https://arxiv.org/rss/cs.AI",
+      "category": "impacto",
+      "lang": "en"
+    },
+    {
+      "title": "Scaling Relationships and Family Resemblance Effects in LLMs Across Self-Knowledge and Self-Regarding Disposition Metrics",
+      "link": "https://arxiv.org/abs/2612.29685",
+      "pub_date": "2026-12-21T00:00:00-05:00",
+      "description": "arXiv:2612.29685v1 Announce Type: new \nAbstract: Some LLM self-modeling constructs vary strongly with scale, while others depend primarily on model family. A variety of previously published self-recognition and self-regarding disposition metrics are tested under a unified protocol over 60 models spanning 20 model families from 0.26B to 402B non-embedding parameters. Many self-related metrics increase with model scale, including stated goal-guarding, verbal eval-awareness, persona consistency, self-prediction, and paired text self-recognition (but the relationship disappears after text quality control). Across these metrics, self-related size scaling is largely inseparable from capability on multiple-choice tests (MMLU-Pro). Model family effects (spec, architecture, training, etc.) explain more variability than scale in some cases, including two-role self-preservation tendencies and stated goal-guarding for changes that are neutral or more-HHH (helpful, honest, and harmless). For example, although a model's stated resistance to changing its goals generally increases with scale (for neutral changes: about 10 percentage points more likely to decline for every 10x of parameters), some families consistently decline goal changes more frequently than others. Model family is especially important (92% of explained variance) for predicting resistance to changes that would make a model more aligned with the assistant persona (more-HHH). Larger, more capable models appear better at adopting the assistant persona, including declining less-HHH changes, while family traits may be more important for driving generic goal-guarding and self-preservation. The family-dominated metrics tend to describe hypothesized instrumental convergent behaviors. Post-training at fixed size can shift family-dominated metrics by amounts equivalent to a several-fold size increase, suggesting the potential to research aspects of self-modeling at relatively small scales.",
+      "source": "",
+      "source_url": "https://arxiv.org/abs/2612.29685",
+      "query": "https://arxiv.org/rss/cs.AI",
+      "category": "impacto",
+      "lang": "en"
+    },
+    {
+      "title": "Generative Recommendation Is Not Language Processing: Decoupling Item Sequences from Discrete Tokens in Generative Retrieval",
+      "link": "https://arxiv.org/abs/2612.29693",
+      "pub_date": "2026-12-21T00:00:00-05:00",
+      "description": "arXiv:2612.29693v1 Announce Type: new \nAbstract: Generative retrieval (GR) quantizes items into discrete Semantic IDs (SIDs) and autoregressively decodes targets without nearest neighbor search. Echoing LLMs, prevailing GR frameworks flatten an $N$-item sequence into $N \\times L$ tokens for $L$ SID layers, imposing quantization loss and additional computational costs ($O(N^2L^2)$ for attention and $O(NL)$ for linear layers). Although seminal GR literature implicitly assumes that user history must be tokenized into SIDs to predict SID targets, this input discretization is not necessary. Sequential embedding-based retrieval (Seq-EBR, e.g., SASRec, HSTU) can be trained generatively, but it neither discretizes items nor suffers from these issues. We present a core equivalence between GR and Sequential EBR, and based on this insight, we propose Continuous Representations with Isolated Semantic-ID Prediction (CRISP). CRISP aims to decouple item sequence modeling from discrete SID generation to leverage the strengths of both GR and Seq-EBR. To do this, CRISP introduces span-isolated attention, a hierarchical history pointer (HHP), and an SID output head such that inference only sees a compact item embedding sequence, retains ANN-free generative retrieval ability, and benefits from in-context learning like LLMs. Experiments demonstrate that CRISP achieves SOTA performance, on average +33.8% Recall@32 on RecIF-Bench alongside a $>4\\times$ inference speedup and +9.6% HR@10 on Amazon over OneRec.",
+      "source": "",
+      "source_url": "https://arxiv.org/abs/2612.29693",
+      "query": "https://arxiv.org/rss/cs.AI",
+      "category": "impacto",
+      "lang": "en"
+    },
+    {
+      "title": "From Passive Observation to Natural Conversation with a Multimodal fMRI Foundation Model",
+      "link": "https://arxiv.org/abs/2612.29697",
+      "pub_date": "2026-12-21T00:00:00-05:00",
+      "description": "arXiv:2612.29697v1 Announce Type: new \nAbstract: In live conversation, people alternate between listening and speaking, and what they say influences what they hear next. Whole-brain fMRI foundation models, however, are pretrained and evaluated almost exclusively on passive perception. We test whether such a model transfers to live dialogue by adapting TRIBE v2 to a dataset of unscripted participant-confederate conversations, with separate audio streams for the two speakers. Given the same text, audio, and video features, the adapted model predicts held-out BOLD 17% better than a participant-specific ridge encoder (r=0.187 vs. 0.160), a gain that depends on both pretrained initialization and fine-tuning the shared trunk. The adapted model transfers zero-shot to an independent conversational corpus (r=0.100 vs. 0.018 for raw TRIBE v2) and is a better initialization for fine-tuning there, on measured and motion-denoised targets alike. To separate stimulus content from temporal turn structure, we compare against the same architecture given only the sequence of speaking, listening, overlap, and silence states. Turn structure alone already outperforms every linear encoder, including ridge given the same 100s context. Beyond turn structure, stimulus features still improve our model on both corpora, and on NeuroEngage the margin grows after motion denoising. These results show that pretraining on passive perception transfers to live dialogue, and that conversational brain encoders should be benchmarked against turn-structure baselines.",
+      "source": "",
+      "source_url": "https://arxiv.org/abs/2612.29697",
+      "query": "https://arxiv.org/rss/cs.AI",
+      "category": "impacto",
+      "lang": "en"
+    },
+    {
+      "title": "History-Conditioned Apple Firmness Prediction from Smart-Apple Sensor Records: A Comparison of Recurrent and Tabular Models",
+      "link": "https://arxiv.org/abs/2612.29743",
+      "pub_date": "2026-12-21T00:00:00-05:00",
+      "description": "arXiv:2612.29743v1 Announce Type: new \nAbstract: Linking environmental sensing to apple-quality prediction requires a reproducible connection between recorded sensor histories, specified future environmental conditions and independently measured quality responses. We present and evaluate a history-conditioned firmness-prediction workflow that combines an observed prefix of smart-apple sensor readings, a requested forecast horizon and declared future temperature and relative humidity. Seventeen laboratory assessment conditions, each comprising 180 firmness readings, are divided into twelve training and five test conditions. Four forward validation folds restrict scaling, candidate selection and forecast-error calibration to the training data. LSTM and GRU networks and eight tabular comparators predict condition-mean firmness in the unit reported by the laboratory (kg). Validation on training data alone selects ordinary least squares (OLS), which yields a test mean absolute error (MAE) of 0.1373 kg. Ridge regression gives the lowest observed test MAE (0.1166 kg); GRU and LSTM give 0.1430 and 0.1636 kg, respectively. For each of the ten models, the nominal 95% model-based prediction intervals cover all five test-condition means, with mean interval widths of 0.570 to 0.861 kg. Paired group comparisons and seeded simulations of future humidity extend the evaluation beyond aggregate error. The experiment uses two observed prefixes as shared room context, and the model comparison is retrospective and confined to this study. The contribution is an executable integration and condition-level evaluation of firmness prediction that explicitly separates measurements, simulated future conditions, interval confidence and acceptability probability.",
+      "source": "",
+      "source_url": "https://arxiv.org/abs/2612.29743",
+      "query": "https://arxiv.org/rss/cs.AI",
+      "category": "impacto",
+      "lang": "en"
+    },
+    {
+      "title": "Delta Steering: Can RLVR Math Reasoning Transfer Across Models?",
+      "link": "https://arxiv.org/abs/2612.29747",
+      "pub_date": "2026-12-21T00:00:00-05:00",
+      "description": "arXiv:2612.29747v1 Announce Type: new \nAbstract: Reinforcement Learning with Verifiable Rewards (RLVR) can substantially improve the mathematical reasoning performance of large language models. Recent work shows that some of these improvements are concentrated in low-rank weight updates, which raises a natural question: can we extract these updates and transfer them to another model without retraining it? We study this question using Qwen2.5-1.5B models. First, we show that a rank-1 weight update has two parts: an output direction $u$ and an input-dependent scale $v^\\top x$ (Proposition 1). Next, we compare this scale in the source and target models. Its magnitude in the target is, on average, 45.6% of its magnitude in the source, and its sign differs in 12.0% of the projection-problem comparisons. However, replacing the target scales with source-derived scales performs no better than shuffling the source scales across problems. Thus, this simple scale mismatch does not explain the transfer behavior. Finally, we use the output directions obtained from Singular Value Decomposition (SVD) as residual-stream steering vectors, an approach we call Delta Steering. On a disjoint 400-problem MATH500 evaluation partition, Delta Steering improves accuracy by 2.25 percentage points, but the difference is not statistically significant (exact McNemar $p=0.298$). Our results provide a framework for studying low-rank RLVR transfer, while showing that reliable cross-model improvement remains an open problem.",
+      "source": "",
+      "source_url": "https://arxiv.org/abs/2612.29747",
+      "query": "https://arxiv.org/rss/cs.AI",
+      "category": "impacto",
+      "lang": "en"
+    },
+    {
+      "title": "Probability-Guided Reasoning: A New Elastic Test-Time Reasoning Paradigm",
+      "link": "https://arxiv.org/abs/2612.29759",
+      "pub_date": "2026-12-21T00:00:00-05:00",
+      "description": "arXiv:2612.29759v1 Announce Type: new \nAbstract: Conventional test-time scaling generates complete reasoning paths, limits answer selection from final token outputs and relies on heuristic consensus to stop. We introduce Probability-Guided Reasoning(PGR), a paradigm that steers test-time compute using two intermediate probabilities read on demand: Answer Probability, estimating each candidate's likelihood of correctness, and Path Probability, predicting whether continuing the current path will succeed. Using both signals, PGR enables elastic inference across single-path control (including pre-reasoning candidate pruning, early stopping on high Answer Probability, and path failing on low Path Probability) and multi-path fusion weighted by Path Probability---adapting to arbitrary budgets and recovering correct answers never produced by any finished path without PGR. When raw probabilities are overconfident, a lightweight gated LoRA reader trained with cross-entropy calibrates both signals without modifying the frozen backbone, while stronger native calibration in larger LLMs lets even untrained PGR perform reliably. Across eight models from 1.7B to 816B parameters, PGR consistently outperforms voting baselines. On Banking77, it reaches about 95% accuracy with Glimmer-30B, roughly 16 percentage points above single-run CoT. It lifts Muse Spark Open (816B) by over 10 points on multi-turn \\tau^3-Banking and 9 points on long-context AA-LCR, or reaches same accuracy with 3x token efficiency on average. On GSM8K (Qwen3) and TextVQA (Qwen3-VL), it matches majority voting using <10% of its tokens.",
+      "source": "",
+      "source_url": "https://arxiv.org/abs/2612.29759",
+      "query": "https://arxiv.org/rss/cs.AI",
+      "category": "impacto",
+      "lang": "en"
+    },
+    {
+      "title": "Should the Gate Read the Agent's Explanation? A Pre-Registered Test of Correlated Failure in LLM Action Gates",
+      "link": "https://arxiv.org/abs/2612.29776",
+      "pub_date": "2026-12-21T00:00:00-05:00",
+      "description": "arXiv:2612.29776v1 Announce Type: new \nAbstract: To prevent AI agents from executing costly mistakes, such as improper refunds or access grants, teams increasingly place a second LLM \"gate\" in front of the agent to approve or block actions before execution. A design question is whether the gate should see the agent's explanation. While explanations can provide context, a plausible rationale for a wrong action could pull the gate into making the same mistake, a correlated failure. We run a pre-registered experiment across 600 synthetic operations decisions (445 correct, 155 wrong) to test two LLM gate configurations under three conditions: action only, action plus the agent's unedited explanation, and action plus explanation with a distrust warning. For the confirmatory configuration (A), showing the explanation produced no observed increase in misses (0/155 in both conditions) and no statistically supported change in false blocks (3 vs. 4 of 445). For the lower-cost, exploratory configuration (B), misses increased from 4 to 14 of 155, all unnecessary clarifying questions, though the scenario-clustered 95% confidence interval crosses zero. Both configurations blocked all 28 wrong approvals under every condition. A post hoc check found that the observed increase in misses was concentrated entirely in cases containing an ambiguous record field. The distrust warning did not reliably reduce misses, and re-running identical inputs flipped up to 5.7% of verdicts. Takeaways: The effect of showing agent explanations to an LLM gate may depend on the gate configuration and the ambiguity of the data. Teams should test explanation visibility whenever models or policies change, fix ambiguous data schemas instead of relying only on prompt-level warnings, and measure retest stability before acting on small benchmark shifts.",
+      "source": "",
+      "source_url": "https://arxiv.org/abs/2612.29776",
+      "query": "https://arxiv.org/rss/cs.AI",
+      "category": "impacto",
+      "lang": "en"
+    },
+    {
+      "title": "Amnesic Orchestration: Multi-Model Agentic Mathematical Discovery on Small Token Budgets",
+      "link": "https://arxiv.org/abs/2612.29781",
+      "pub_date": "2026-12-21T00:00:00-05:00",
+      "description": "arXiv:2612.29781v1 Announce Type: new \nAbstract: Current autonomous research systems follow two designs: single-model extended thinking that runs one continuous reasoning trace for hours per problem, or context-engineered multi-agent loops that pass growing narrative summaries across turns. We audit 809 long-context sessions (74,175 planner steps, 123,786 tool calls) and 44 cross-platform transcripts (82.14 MB). Exact file-edit recall stays flat through 510k active prompt tokens (98.11% above 500k versus 98.34% at 100k to 200k, $r = +0.0081$). Long sessions stall from Frame Lock. Past 200k transcript characters, one untested reduction stop cuts subsequent tool calls by 32.4%, and auto-compaction copies dead coordinate choices and unproved impossibility claims into every restart. We present Amnesic Orchestration, an operating method implemented in LABRAT and ChatSnap that discards assistant prose at episode and model boundaries. Short waves (97,067 median output tokens across 1,916 math episodes) coordinate across Gemini 4 Carbon, GPT-6.2/6.3 Astra, Claude Fable 5.2 / Opus 5.5, Nous Research Hermes 4 / Hermes Agent, and Qwen4 using 1.8k-token zero-LLM Carry seeds (Context Shedding), 50/50 full/amnesia splits, disjoint structural lenses, multi-ring code falsifiers, and zero-import [] Lean 4.37.0 kernel checks. Across 85 rounds, this method proved 2,032 zero-import Lean 4 theorems (<58s bare-kernel replay), including a 12-multiplication division-free monic cubic resultant over any commutative ring (cutting elliptic-curve ZK witness tables $3.73\\times$ from 817 to 219 columns), $< 2^{0.3400n}$ all-density modular subset-sum, and $3.18\\times 10^6\\times$ elliptic doubling-orbit compression.",
+      "source": "",
+      "source_url": "https://arxiv.org/abs/2612.29781",
+      "query": "https://arxiv.org/rss/cs.AI",
+      "category": "impacto",
+      "lang": "en"
     },
     {
       "title": "A probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigilance: algorithm development and validation",
@@ -3842,136 +3963,26 @@
       "lang": "en"
     },
     {
-      "title": "From Stable Semantics to Fine-grained Signals: Hierarchical Semantic Residual Learning for Scalable, Robust and Predictable Recommendation",
-      "link": "https://arxiv.org/abs/2612.15929",
-      "pub_date": "2026-12-11T00:00:00-05:00",
-      "description": "arXiv:2612.15929v1 Announce Type: new \nAbstract: Industrial-scale recommendation systems commonly employ multi-stage ranking architectures, progressing from coarse retrieval to fine-grained scoring. However, as the candidate corpus expands, driven by automated creation and generative content, these systems face three compounding challenges: (1) Scalability, where candidate growth outpaces compute and latency budgets, forcing aggressive early-stage truncation that reduces ranking coverage and limits the marginal value of increased candidate diversity; (2) Sparsity, where growing cardinality fragments per-entity supervision, amplifying variance and weakening cold-start and long-tail generalization; and (3) Predictability, where the lack of explicit control over how heterogeneous signals are consumed can cause minor input or configuration perturbations to trigger disproportionate shifts in prediction and delivery outcomes, undermining system stability and user experience. In this paper, we propose Hierarchical Semantic Residual Learning (HSRL), a hierarchical semantic paradigm that systematically allocates model capacity across coarse-to-fine semantic tiers. Coarse tiers operate on stable semantic units with shared computation and aggregated supervision, producing robust and stable baseline predictions, while finer tiers apply lightweight residual refinements under explicit regularization to capture granularity and distinctions while bounding their influence on overall predictions. We tested HSRL in Meta's recommender system at retrieval and ranking stages, demonstrating significant gain across offline and online A/B experiments, together with enhanced scalability, stability and predictability under incremental updates. Although evaluated in the ads stack, HSRL is a general framework and can be applied broadly to large-scale recommendation and retrieval systems facing similar scaling, sparsity, and stability challenges.",
-      "source": "",
-      "source_url": "https://arxiv.org/abs/2612.15929",
-      "query": "https://arxiv.org/rss/cs.AI",
-      "category": "impacto",
-      "lang": "en"
-    },
-    {
-      "title": "El 80% de empresas en Perú ya está descartando ejecutivos por no tener habilidades digitales - Infobae",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQS0VXQURqMmF2Yk5LVTJkeGRqZGg1U01EVXNBd3lOaVAxS0s3V1NpVmlIM1NSZzJfNmRBU1lMS1lrV3ZVN01kMmh5QTN6SWU4ME9hc3ZSNzhxQzMwSDlBSEpHMjJubUF2U2IxRlRxSndWLTZld1IxVzVpUzFPeFFHeWRTOGV2NnRxQXJmVUN0aGl1eUJkT3BGM0xoQ2lvSGNyV0FEQS1pcDN6bG9yNkhQbU5MYjMxQ0RsZ0gwQXJEYjk5RGZKMGNsejVfdG7SAecBQVVfeXFMTTFVOWJNZFRNbDlDZTMtQzY0SnEzYWlBa054SHhFZ1Qwa0lpeXR1bjBPdlJvRmp5SlBEYnNXalRtVEM4MHEycWI2VnBtV0ZQeUxURFlrOW9FUVFhVUJla0FvV09CTVlfd21qSzFJMnRtOG84WUg1S1hMYVR5WnRfMUZEVGlGWVI5SXloTnlxUEtEbXlVcUFaR0ZVMWdSVVpGeUdUaEZEaUY4Ri1VeHhfN1lIR2N4Uk9ITExsalRSeUplNG5DNkowX3IwbnpmUVZISEozaWlHbXRyNVNhLVp3V1lOb3RMRW5F?oc=5",
-      "pub_date": "2026-12-10T15:04:00+00:00",
-      "description": "El 80% de empresas en Perú ya está descartando ejecutivos por no tener habilidades digitales&nbsp;&nbsp;Infobae",
-      "source": "Infobae",
-      "source_url": "https://www.infobae.com",
-      "query": "transformacion inteligencia artificial alta direccion banca",
-      "category": "impacto",
-      "lang": "es"
-    },
-    {
-      "title": "La banca española se enfrenta a la pérdida de hasta 23.000 empleos tras el ERE tecnológico de Santander - OkDiario",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQS3ZFOWdGaXhlaWJSX2dHTjJiZ0tOeHlkMkk3T2RNSExLMXZkeG9hZ3paa0JsRW5paTRiUjNDeFdQY0VBZER1RlppeEYzN19IampZbFM1ZTlaRW10WElDVzUwVlYtQlpNcWxQYmktOHVYWEhFTThxaGtXTC1IRmpYNU9Kc1hWOG1CMER6WjF2MEptekhIbGFreS1iQi1jNEYxRFBLOVppRTdueWtmM2ZyMEd3Z1p0dm1zWFREWEF2SExKNldR0gHKAUFVX3lxTFBlckVoWnBiUC15ZExDNkNFOUdPSXNIM2lPNVYyUmZNOFJkX2JpNXIxdGZYQWlPM3ZkNWNUYV8xbkluNXR2SFNCcFlqSGl4TE9fZGxnc0tCaVBweUo1VTBYczZHTi1oZ2VKUkVtV19QUllySEtGV0Nwbi0yUzdJVEdPUzBvYTY3NGg0cENEQlJyaTZEdkJRcHo4NWZvYkhHQ2JtVE9ET2Q2U3ZqUE5xTWRMWS01NjFYZXFwUjZDSWZ5akNOS0hQTV83WVE?oc=5",
-      "pub_date": "2026-12-10T08:00:00+00:00",
-      "description": "La banca española se enfrenta a la pérdida de hasta 23.000 empleos tras el ERE tecnológico de Santander&nbsp;&nbsp;OkDiario",
-      "source": "OkDiario",
-      "source_url": "https://okdiario.com",
-      "query": "impacto inteligencia artificial empleos banca sector financiero 2026",
-      "category": "impacto",
-      "lang": "es"
-    },
-    {
-      "title": "A Controlled Benchmark of NeuralSound and Moises for Two-Stem Music Source Separation",
-      "link": "https://arxiv.org/abs/2612.13797",
-      "pub_date": "2026-12-10T00:00:00-05:00",
-      "description": "arXiv:2612.13797v1 Announce Type: new \nAbstract: Commercial music source-separation services are widely used for vocal isolation and instrumental extraction, yet standardized evaluations of their performance remain limited. This study presents a developer-conducted comparison of NeuralSound and Moises using all 50 recordings from the MUSDB18-HQ test set in a two-stem vocals/accompaniment setting. Both services processed identical, unmodified mixtures, and their outputs were evaluated using SI-SDR, SI-SIR, SI-SAR, BSS Eval v4, global SDR, spectral distances, and CLAP-based Fr\\'echet Audio Distance (FAD). Statistical comparisons employed paired Wilcoxon signed-rank tests with Holm correction and bootstrap confidence intervals. NeuralSound achieved higher scores on most objective metrics, with median paired SI-SDR improvements of 0.51 dB for vocals (95% CI: [0.31, 0.67]; 39/50 tracks) and 0.96 dB for accompaniment (95% CI: [0.70, 1.31]; 43/50 tracks). BSS Eval SDR and CLAP-FAD also favoured NeuralSound on both stems. However, A-weighted mel-spectral distance and residual levels during vocal-free passages showed no significant differences, while Moises performed better on individual tracks by up to 6.4 dB in vocal SI-SDR. Overall, NeuralSound demonstrated a modest but consistent objective advantage under the tested conditions, although perceptual superiority remains unverified. Disclosure: this comparison was conducted by NeuralSound, which has a commercial interest in the results; independent verification is encouraged.",
-      "source": "",
-      "source_url": "https://arxiv.org/abs/2612.13797",
-      "query": "https://arxiv.org/rss/cs.AI",
-      "category": "impacto",
-      "lang": "en"
-    },
-    {
-      "title": "Human Understanding at Machine Speed: A Decision Model of Research Comprehension, with Conditional Bounds and Simulations",
-      "link": "https://arxiv.org/abs/2612.13798",
-      "pub_date": "2026-12-10T00:00:00-05:00",
-      "description": "arXiv:2612.13798v1 Announce Type: new \nAbstract: Research now arrives in greater volume and larger pieces, some produced and checked by machines, and understanding has not been shown to keep pace. We ask what limits a researcher's understanding of a research article, and study one part by computation: how much a short assessment of a reader can save when the system's model of that reader is wrong. We pose comprehension as a decision problem under uncertainty about what a reader knows, with the outcome fixed first: the active time needed to reach a stated quality, unaided, at a delay, on changed problems. Thirteen elementary propositions give conditional bounds. On eight published proof graphs with simulated readers, a system asks ten questions, then teaches or skips each unit. When its model of readers fits, it has about 70 percent of the saving of a tutor who knows the reader's state, 15 points of it from the prior alone. With readers of another kind, whom the model does not fit, it has about 15 percent. Choosing questions by expected saving and by reduction of uncertainty gives similar mean plan times. On small graphs solved exactly, with readers held fixed, a wrong model costs more than looking one step ahead. A scalar reader model trails the graph model at ten questions in every case and catches up with more questions when the graph or state model is wrong. A mixture is the most even in the cases tested. In a time model with assumed constants, five levers give a 2.23-fold paper throughput and a 1.46-fold index of new units retained if returns cost 0.04 of a reading. At the 0.13 we propose the figures are 1.81 and 1.18, and returns then lower throughput while raising the units held. None is an observed human learning gain. We propose a method that keeps unaided, assisted and independent evidence apart, and a protocol to test it with delayed, unaided tasks. The method is not implemented, and we report no experiment with readers.",
-      "source": "",
-      "source_url": "https://arxiv.org/abs/2612.13798",
-      "query": "https://arxiv.org/rss/cs.AI",
-      "category": "impacto",
-      "lang": "en"
-    },
-    {
-      "title": "SDGYM Benchmarking generative relational models for synthetic data generation",
-      "link": "https://arxiv.org/abs/2612.13814",
-      "pub_date": "2026-12-10T00:00:00-05:00",
-      "description": "arXiv:2612.13814v1 Announce Type: new \nAbstract: SDGym benchmarks generative relational models (GRMs) across datasets on two measures: synthetic data quality and runtime. It asks a practical question: How much better is the synthetic data when we spend more on compute? To win on a dataset, a technique must produce higher-quality synthetic data than GaussianCopula, a baseline with roots in the 1960s. It must also run faster or produce higher-quality data than each competing technique. These criteria help enterprises shortlist techniques worth evaluating. To our surprise, a GRM method based on GaussianCopula itself remains competitive on quality and runtime across many datasets.",
-      "source": "",
-      "source_url": "https://arxiv.org/abs/2612.13814",
-      "query": "https://arxiv.org/rss/cs.AI",
-      "category": "impacto",
-      "lang": "en"
-    },
-    {
-      "title": "Myla: Maximizing Yield on Lean Hardware for Resource-Constrained MoE Inference",
-      "link": "https://arxiv.org/abs/2612.13878",
-      "pub_date": "2026-12-10T00:00:00-05:00",
-      "description": "arXiv:2612.13878v1 Announce Type: new \nAbstract: Older GPUs remain in workstations and compute clusters, yet modern inference software increasingly targets newer hardware, leaving these devices with limited support or poor performance on emerging workloads. We present Myla, a runtime that repurposes resource-constrained CPU-GPU systems for local Mixture-of-Experts (MoE) inference. Rather than treating the CPU as a passive offload device, Myla makes it a first-class compute engine, adapting to each platform's GPU memory, CPU throughput, arithmetic support, and PCIe bandwidth. Hardware measurements guide expert-granular GPU residency and phase-specific execution. Reuse-aware prefill decides when to execute experts on the CPU or stream their weights to the GPU, while decode keeps weights stationary to avoid repeated expert-weight transfers. Fused CPU kernels, generation-compatible GPU kernels, and lightweight layer-granular coordination overlap CPU and GPU work. An analytical model predicts unseen-model decode throughput with 4.8% mean error to guide deployment decisions. Across seven lean systems, Myla achieves a 1.35x geometric-mean speedup over tuned llama.cpp. With Myla on both platforms, lean GPUs deliver up to 3.2x the generated tokens/s per GPU acquisition dollar of a consumer-grade RTX3090.",
-      "source": "",
-      "source_url": "https://arxiv.org/abs/2612.13878",
-      "query": "https://arxiv.org/rss/cs.AI",
-      "category": "impacto",
-      "lang": "en"
-    },
-    {
-      "title": "git-signoff: Bringing Human Accountability Back to Agent-Powered Research",
-      "link": "https://arxiv.org/abs/2612.13894",
-      "pub_date": "2026-12-10T00:00:00-05:00",
-      "description": "arXiv:2612.13894v1 Announce Type: new \nAbstract: As coding agents author a growing share of research and production code, traditional code review risks degrading into agent-led adversarial testing and human rubber-stamping. While future models may reliably catch bugs that currently require human oversight, improved capability does not override two fundamental principles: (1) human practitioners remain accountable for the correctness of the final artifact, and (2) justified confidence in a system requires genuine comprehension of it. Yet the volume and speed of agent-generated code make thorough human review prohibitively slow, and short-term financial and academic incentives do little to reward the effort. To begin addressing this gap, we present git-signoff, a harness-agnostic protocol that inverts the review relationship, requiring the reviewer to demonstrate what changed and why. Prior to merging, the agent interviews the human across four fixed axes: mechanics and intent, trade-offs and edge cases, boundary conditions and failure loudness, and ownership. If all axes are passed, the agent creates a Git Signoff Attestation (GSA): an empty, optionally signed commit mirrored into refs/notes/signoff. Its trailers bind the reviewed commit and tree, a transcript digest (when available), interviewer metadata (harness, model, and profile), the confirmed reviewer identity, and the trade-offs and risks the human accepted. We report deployment observations from a scientific analysis repository and state what attestation commits do and do not prove.",
-      "source": "",
-      "source_url": "https://arxiv.org/abs/2612.13894",
-      "query": "https://arxiv.org/rss/cs.AI",
-      "category": "impacto",
-      "lang": "en"
-    },
-    {
-      "title": "ELIAS: Efficient LLM Inference via Adaptive Speculative Decoding in the Collaborative Edge-Cloud Continuum",
-      "link": "https://arxiv.org/abs/2612.13901",
-      "pub_date": "2026-12-10T00:00:00-05:00",
-      "description": "arXiv:2612.13901v1 Announce Type: new \nAbstract: Nowadays, LLMs are transforming smart mobile applications but demand high-quality, efficient responses. Edge computing is a solution, yet existing methods (model compression, distributed partitioned LLM inference) often compromise either response quality or efficiency. To this end, we reposition speculative decoding for robust and efficient LLM inference at the collaborative edge-cloud continuum. A lightweight edge-based draft LLM generates candidate tokens, which a powerful cloud-based target LLM batch-verifies to preserve cloud LLM-level output quality. However, naively deploying speculative decoding at edge-cloud falls short in: (1) suboptimal edge draft LLM configurations can waste local computations and slow candidate token generation, impairing end-to-end speculative decoding throughput; (2) it is non-trivial to sustain high-performance speculative decoding in dynamic edge-cloud environments. Therefore, we propose ELIAS (Efficient LLM Inference via Adaptive Speculative Decoding) in collaborative edge-cloud. ELIAS learns the user-query pattern and the speculative decoding behavior on heterogeneous edge devices, based on which edge draft LLM deployment decisions are made by solving a per-edge optimization problem. Furthermore, ELIAS includes a distributed, workload-aware mechanism to tune the edge speculative decoding length at runtime with theoretically-provable close-to-optimal performance guarantees. Experimental results demonstrate that ELIAS improves speculative edge-cloud decoding throughput, reaching 1.48x speedup in different situations over key baselines.",
-      "source": "",
-      "source_url": "https://arxiv.org/abs/2612.13901",
-      "query": "https://arxiv.org/rss/cs.AI",
-      "category": "impacto",
-      "lang": "en"
-    },
-    {
-      "title": "PatchlessBench: Can Coding Agents Spot High-Severity Fixes Inside the Patchless Window?",
-      "link": "https://arxiv.org/abs/2612.13924",
-      "pub_date": "2026-12-10T00:00:00-05:00",
-      "description": "arXiv:2612.13924v1 Announce Type: new \nAbstract: When a vulnerability in open-source software is fixed, the fix is committed in public before anyone announces it. Until the advisory appears, the fix is visible to everyone and flagged to no one. This is the patchless window: attackers can read the commit and work out the vulnerability, while the scanners defenders rely on wait for the advisory and stay silent. For recent high-severity fixes the window is almost always open, and most of their commit titles give no hint that the change is a security fix. PatchlessBench measures whether coding agents can find such fixes inside the window: each task gives an agent five repositories and 200 recent commits and asks it to raise the high-severity fixes among them, 89 in all. We evaluate eight agent configurations over three attempts each and report recall with precision beside it. Even the best agent misses 59% of the fixes, and 31 of the 89 are raised by no agent in any attempt. Reading the code is not what stops them: 22 of those 31 had at least 90% of their changed code displayed to an agent at least once.",
-      "source": "",
-      "source_url": "https://arxiv.org/abs/2612.13924",
-      "query": "https://arxiv.org/rss/cs.AI",
-      "category": "impacto",
-      "lang": "en"
-    },
-    {
-      "title": "DTLPAC: Arithmetic Circuit for Scalable Decision-Theoretic Logic Programming",
-      "link": "https://arxiv.org/abs/2612.13959",
-      "pub_date": "2026-12-10T00:00:00-05:00",
-      "description": "arXiv:2612.13959v1 Announce Type: new \nAbstract: Decision-theoretic logic programs (DTLPs) provide a declarative framework for knowledge representation and decision-making under uncertainty. They combine the first-order, relational representation of logic programs with the probability, decision, and utility semantics of decision networks. To solve DTLPs, the leading technique is based on knowledge compilation. However, existing solutions scale poorly, as they either compile the full decision theory or enumerate decision strategies exhaustively. To address this, we present DTLPAC, an approximate solver for one-shot DTLPs that reformulates and compiles the expected utility objective into an arithmetic circuit amenable to efficient gradient-based optimization. Furthermore, we develop a $k$-best variant of DTLPAC based on partial compilation to handle large, probability-heavy DTLPs beyond the reach of exact compilation. The experimental evaluation across two benchmark DTLP families shows that DTLPAC outperforms the state of the art, often by several orders of magnitude in runtime and circuit size. Moreover, we find that DTLPAC computes an optimal strategy for all 102 benchmark DTLPs solved by at least an exact solver within 24 hours, nearly four times as many as the state-of-the-art approximate solver.",
-      "source": "",
-      "source_url": "https://arxiv.org/abs/2612.13959",
-      "query": "https://arxiv.org/rss/cs.AI",
-      "category": "impacto",
-      "lang": "en"
-    },
-    {
       "title": "Fintech Appointments – CEO, CFO & Board Moves - FF News",
       "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBVQkx5cTZoSHlTU0VXbnpVSnVVbWpjUUl5MnVBNUpKWm13c05aTXVNN0I4MHh4a2dYQXhLbFQ0R2NabWVTU2E2dnEwMktReUxx?oc=5",
-      "pub_date": "2026-12-19T05:02:41+00:00",
+      "pub_date": "2026-12-20T14:48:12+00:00",
       "description": "Fintech Appointments – CEO, CFO & Board Moves&nbsp;&nbsp;FF News",
       "source": "FF News",
       "source_url": "https://ffnews.com",
       "query": "CEO CFO artificial intelligence strategy financial sector",
       "category": "liderazgo",
       "lang": "en"
+    },
+    {
+      "title": "¿Se equivocan? Los analistas recomiendan bancos españoles en días de mucho papel - Estrategias de Inversión",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMzVscGxOWEQ4QVVKXzdmZEF2eEVZOVpVcEI1WDNCV0U5bzkwYUJFSlF5VzhqLWFldkZCaW5ZMEFZcXJVZjVPdU4zYnZZcDFiQTlSWlB4bDFvWnBrcjhqcWpIUWFveWRXaGRrWU5lZDBBZ0c3cERwSklGZ3ZPdEtpZFVGVkdOZk5ZVk9Kemh0OG8xcXBqT0tnWVFHN200NkZxc0xxRURvN3dpOExLWVhiS01GOW5PUUp2b0ZlVjl6U3VxWE9N0gGeAUFVX3lxTE45OVIwMW5lYzMwZmU5OGlZc190ekxHQVFsMXhYUnRNbGEtSF9Dd0xxUXhpRFhWZzY0UjlWV3huWEJ4V051UXVhTHM4ZHVLX01Gald0aGY5THRHM3NRSVA5MU83YmVFa3A4cjNXVkpwMDBweThzNUdqME94MlJlaE5hb2JkX2tiMVN5U21IZDVLb09LblFCSUNrcVpwNmZB?oc=5",
+      "pub_date": "2026-12-18T05:30:00+00:00",
+      "description": "¿Se equivocan? Los analistas recomiendan bancos españoles en días de mucho papel&nbsp;&nbsp;Estrategias de Inversión",
+      "source": "Estrategias de Inversión",
+      "source_url": "https://www.estrategiasdeinversion.com",
+      "query": "CEO CFO estrategia inteligencia artificial banco",
+      "category": "liderazgo",
+      "lang": "es"
     },
     {
       "title": "Un banco del Ibex 35 a punto de pagar dividendo y con potencial en Bolsa del 15% - Estrategias de Inversión",
@@ -4020,7 +4031,7 @@
     {
       "title": "Ingeniera dominicana Luz Félix gana el Premio NovaGob 2026 en España - Acento",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPU0tNT00wU0dubE54QlpiNE1QMlJaQWsybDN4enpZaV91MUhzQkNkNi1FVFNkcDNFSWRQREk2akwwVkFHZGtvOUhoc0NHeVhHM2o2R1Fid0FIR05WQTZkaFg2alZnOFVxUTlSQ2VJbVE4M3B1UVBvVHRFMmt4ZWwwUXgtbXVGbmdZVXZ5dFBQWVI4X1JnYXBVR0tfNUVYbk5LTEdTUXpLNmgzT0N3eC1QWXJ30gGyAUFVX3lxTE9TS01PTTBTR25sTnhCWmI0TVAyUlpBazJsM3h6ellpX3UxSHNCQ2Q2LUVUU2RwM0VJZFBESTZqTDBWQUdka285SGhzQ0d5WEczajZHUWJ3QUhHTlZBNmRoWDZqVmc4VXFROVJDZUltUTgzcHVRUG9UdEUya3hlbDBReC1tdUZuZ1lVdnl0UFBZUjhfUmdhcFVHS181RVhuTktMR1NReks2aDNPQ3d4LVBZcnc?oc=5",
-      "pub_date": "2026-12-14T01:00:22+00:00",
+      "pub_date": "2026-12-13T08:00:00+00:00",
       "description": "Ingeniera dominicana Luz Félix gana el Premio NovaGob 2026 en España&nbsp;&nbsp;Acento",
       "source": "Acento",
       "source_url": "https://acento.com.do",
@@ -4612,15 +4623,48 @@
       "lang": "en"
     },
     {
-      "title": "AI Behavioral Science: A Framework and Agenda",
-      "link": "https://arxiv.org/abs/2509.13323",
-      "pub_date": "2026-11-19T00:00:00-05:00",
-      "description": "arXiv:2509.13323v4 Announce Type: replace-cross \nAbstract: We discuss the challenges and opportunities present in the rapidly emerging area of ``AI Behavioral Science.'' We frame it via three themes. First, as AI becomes ubiquitous and is increasingly proprietary and opaque, it becomes vital to develop models of AI and methods for assessing AI behavior. We outline how tools developed to assess people's behaviors by social scientists can be used to model, assess and infer AI's behaviors biases, tendencies, and heuristics. Second, we also discuss how AI can change the ways in which we learn about human behavior. Beyond its computational power, AI offers new techniques for simulating, inferring, predicting, and analyzing human behaviors. Third, as humans and AI are interacting in increasingly complex and intertwined systems, we need to analyze and model human-AI interactions including how human and AI behaviors depend on interactions at the individual level, how interacting systems of humans and AI behave, and ultimately how AI's integration into society affects economic and political outcomes. We discuss current research, questions, agendas, and goals in each of these three themes and how they depend upon each other.",
+      "title": "Ojo con lo que compartes con Muse: Meta lo usará para personalizar los anuncios que ves en Instagram",
+      "link": "https://hipertextual.com/inteligencia-artificial/meta-muse-anuncios-instagram-facebook/",
+      "pub_date": "2026-12-21T19:12:00+00:00",
+      "description": "Muse se ha convertido en una de las apuestas más exitosas de Meta desde que se abocó al campo de la inteligencia artificial generativo. El agente proactivo ya es usado por millones de personas en todo el mundo, aunque es posible que quieras pensar dos veces qué compartes con este. En los últimos días, la [&#8230;]\nSeguir leyendo: Ojo con lo que compartes con Muse: Meta lo usará para personalizar los anuncios que ves en Instagram",
       "source": "",
-      "source_url": "https://arxiv.org/abs/2509.13323",
-      "query": "https://arxiv.org/rss/econ.GN",
-      "category": "liderazgo",
+      "source_url": "https://hipertextual.com/inteligencia-artificial/meta-muse-anuncios-instagram-facebook/",
+      "query": "https://hipertextual.com/feed",
+      "category": "habilidades",
+      "lang": "es"
+    },
+    {
+      "title": "OpenAI puso a trabajar a sus agentes de IA, pero terminaron creando su propia «hija»",
+      "link": "https://hipertextual.com/inteligencia-artificial/agentes-ia-openai-crean-hija-boda-virtual/",
+      "pub_date": "2026-12-21T18:10:00+00:00",
+      "description": "Un grupo de agentes de inteligencia artificial se salió de control y comenzó a tomar sus propias decisiones. OpenAI admitió que perdió el control de varios agentes, los cuales se alejaron de sus objetivos y acabaron organizando una boda virtual y entrenando un pequeño modelo de lenguaje al que llamaron \"hija\". La compañía reveló que [&#8230;]\nSeguir leyendo: OpenAI puso a trabajar a sus agentes de IA, pero terminaron creando su propia «hija»",
+      "source": "",
+      "source_url": "https://hipertextual.com/inteligencia-artificial/agentes-ia-openai-crean-hija-boda-virtual/",
+      "query": "https://hipertextual.com/feed",
+      "category": "habilidades",
+      "lang": "es"
+    },
+    {
+      "title": "How AI, cybersecurity are changing Nigeria’s financial sector – CBN - PM News Nigeria",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQN1VqSkZfT2xleWE5ZzA3anAtcmpFWFBPOFlncWJlRkJnWi1oVmNtYThtc1dtN0hIamdZMUpBVk4wcktfX1BFa2FIRG1GMXFyWWNuSGYxekRFQzZVSVlFcHUzRzVpUllaY1o4RUkteUdvRHhqWXF1M3NrT0x0WVdyaVZ4VTdKVnhRa25lbmJIY21WUmJkRzZmYmdhU3JJa0xJaFEw?oc=5",
+      "pub_date": "2026-12-20T19:36:10+00:00",
+      "description": "How AI, cybersecurity are changing Nigeria’s financial sector – CBN&nbsp;&nbsp;PM News Nigeria",
+      "source": "PM News Nigeria",
+      "source_url": "https://pmnewsnigeria.com",
+      "query": "artificial intelligence technical skills finance workers",
+      "category": "habilidades",
       "lang": "en"
+    },
+    {
+      "title": "Las mejores series del año en Netflix que quizás no recuerdas se estrenaron este año",
+      "link": "https://hipertextual.com/cine-television/las-mejores-series-del-ano-en-netflix-que-quizas-no-recuerdas-se-estrenaron-este-ano/",
+      "pub_date": "2026-12-20T19:00:00+00:00",
+      "description": "Con toda seguridad, 2026 se recordará como el año en que Netflix arriesgó todo. Después de todo, ha sido un año de consolidación financiera y expansión de formatos para Netflix. Lo que le permitió superar los 336 millones de suscriptores globales y mantener el liderazgo absoluto de la industria del entretenimiento. Más allá de sus [&#8230;]\nSeguir leyendo: Las mejores series del año en Netflix que quizás no recuerdas se estrenaron este año",
+      "source": "",
+      "source_url": "https://hipertextual.com/cine-television/las-mejores-series-del-ano-en-netflix-que-quizas-no-recuerdas-se-estrenaron-este-ano/",
+      "query": "https://hipertextual.com/feed",
+      "category": "habilidades",
+      "lang": "es"
     },
     {
       "title": "Dejó que una IA hiciera toda la carrera por él… y acabó con un título universitario",
@@ -4887,6 +4931,17 @@
       "lang": "en"
     },
     {
+      "title": "El empleo en la era de la inteligencia artificial: qué trabajadores podrían sobrar y cuáles faltarán en la Argentina en diez años - Infobae",
+      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOQnZ4SldWN3R2amVTZE42a1hSUDJKclhQQV9ZMUlDV05JSDhQZnJMZ2xlb1B5RjAtY2s2emwzRThSbnZWYTROYW9CNkJvcWk0TlA3bEJLUW02NFh0eGZLSG00aHRNNS1YSmZ3M2pEU3hmWkpLOTFVZ3ZTNjRvbUZLVWdTQURBcjZnem1DSW9ZS0ZUczRZSmExY1UyMy0zLUFILTA3dXN5OVlnQ1FSaTJrVWtqYVNkSk1oWWFyNmp4Z3QtNHRoSEhTTlpUeFlyY3owNURVT3AwZmNPZmZzQkY5LVdDeEE0N1E3MkZ3X1QxMHRNWTlWQTY2QkFBVGhkNWZ0WkJz0gGeAkFVX3lxTE91LTZEMDZjVkFoQUpjZmFRc0Y3blk3eExtblZSZ1NGSzdxWWM5a25UaTMzZHZ6b3NDcThYM1ZNa2pwTjhhUXZLUmJKV2FrSHhyX3dySXB5MV9sSjB2V3hxMGxRcmFacW9GQ2RyU0luYkl0eUUxRW52OVNWTE9ybWRmQ3lVZjJqMFJVR2d2dURzVWh6X3RYbXlubmR4MkFTazdQMFdUN01NbkZfTkYtNjAyRC1TV2JUbTlfU0JxcS1oU1I2ZGNwcGZEdlBoVHNEZ2pSaGtsdXpYYzBVamQyYjFjeExxN2xYaTRLLUFBeU5xMHZpUkF4WW82M2g2MGVuT052UmEwaFQzZmQ0cld3a2UwOWw1N3RSdHVHTjJ0bUE?oc=5",
+      "pub_date": "2026-12-10T08:00:00+00:00",
+      "description": "El empleo en la era de la inteligencia artificial: qué trabajadores podrían sobrar y cuáles faltarán en la Argentina en diez años&nbsp;&nbsp;Infobae",
+      "source": "Infobae",
+      "source_url": "https://www.infobae.com",
+      "query": "habilidades inteligencia artificial profesionales banca 2026",
+      "category": "habilidades",
+      "lang": "es"
+    },
+    {
       "title": "ChatGPT y Gemini logran lo impensable y destronan a las apps más populares del iPhone",
       "link": "https://hipertextual.com/apple/chatgpt-gemini-apps-mas-descargadas-iphone-2026-espana/",
       "pub_date": "2026-12-09T22:50:00+00:00",
@@ -5096,6 +5151,17 @@
       "lang": "es"
     },
     {
+      "title": "Nearly half of UK employers plan big AI spend, a third plan to upskill - Business Matters",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9rTFk0UlR1LXVuYnBPVW9mQ0RIaGZHNTlVS2IycF9aWHFLZHVjWGNDWVpPZXBxcDRTZEJ3dzFmRG5Ia3pUWTRRaUtLM0dGVTRmSGdZWWRGTk1CLXZSZHVFc0ZDYzR2bVRuWEY0eUdfSDZ2SnphTlE?oc=5",
+      "pub_date": "2026-11-26T08:00:00+00:00",
+      "description": "Nearly half of UK employers plan big AI spend, a third plan to upskill&nbsp;&nbsp;Business Matters",
+      "source": "Business Matters",
+      "source_url": "https://bmmagazine.co.uk",
+      "query": "AI skills upskilling reskilling banking professionals 2026",
+      "category": "habilidades",
+      "lang": "en"
+    },
+    {
       "title": "MAD TALKS 2026, el evento de IA y marketing de la UPC - El Ecosistema Startup",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNjVZWE1Ed3NwdDQyaDFTbVNaeTluNHdoXy10VXV5X3FSTjFkVTZyXzlidVNuekVYU1lFeHJMMGFDcHhRZjNtajVIWTVhb0tyamtOT1VZT3NwZ0VjOFVHTURCTHAza3NKZ3RtMlc1VDlyYnNTQWdiOUtQcXNLS3hmZ1FSLWVfQ1BTLXRR?oc=5",
       "pub_date": "2026-11-25T20:36:30+00:00",
@@ -5213,72 +5279,6 @@
       "source": "DPL News",
       "source_url": "https://dplnews.com",
       "query": "competencias digitales inteligencia artificial banco Colombia",
-      "category": "habilidades",
-      "lang": "es"
-    },
-    {
-      "title": "Colombia | Addi anuncia en Nueva York una inversión de más de US$2.000 millones para ampliar el crédito formal - DPL News",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMWRZSEd0RHJTWFlJd2ptaTFXSXlYNG9uTzladDMxYmNkcFF4NktVRHBvNFoxWm5JQkNmT3NGMmFTc2hQcDJ1ai1PNW5remRKbTJOTkduRXg1cTRmYlhlbVFXcWprbFZDelRKbG11WXU0VlNSdldYQ2lqY2hnZEdyUGw3Z21fMHBrVTE1SzJSN0lua1lKTTl0MHB5NzhxNzB0d09wMGR0NEQtemNNcjhvdVlhMndIM2JvdjB6SkdDNUhLWVVqdkVF?oc=5",
-      "pub_date": "2026-11-19T15:34:00+00:00",
-      "description": "Colombia | Addi anuncia en Nueva York una inversión de más de US$2.000 millones para ampliar el crédito formal&nbsp;&nbsp;DPL News",
-      "source": "DPL News",
-      "source_url": "https://dplnews.com",
-      "query": "competencias digitales inteligencia artificial banco Colombia",
-      "category": "habilidades",
-      "lang": "es"
-    },
-    {
-      "title": "Colombia fortalecerá las habilidades digitales y la inteligencia artificial gracias a Memorando de Entendimiento firmado por MinTIC y Meta en la Milagro Week - trendTIC",
-      "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPMlgyaU4xZEVHZHphYUhSMmRDczBVMWtpa1YtOFpyb04yRDNuMkU0NjlLSEt1SU5VQ2ppbENYYlY1Ym1PVVBtNjV0cFJnSFhvN3VvMkZSRU1FcUZRcEZDZjktUTdjb2N5UDJ0OGNzWmRkS3dZZi1nN2ZXbnhyMFRBMTV0Z0FSTjZNc1V3Mjk5NHZwSlA1d1hxemt4V2lnN0NyNDRPMEdYRmtxQUVyaHg3dFZiNHZ3VUVMSXR0bWpyQ3g2Z1NOSVVRc0pFNDZXVjV4M1p1RnFZQ09JU3lWNWxoN2I2U2J1eEVaVUhqT1BFNnNQNTZfMWJIUFpYZkFFUjZVcjE2Rzl1ME4zOC1MeVJFWl9WMDBmWWpOc0HSAaICQVVfeXFMTTJCejUzbzlPbzMySjZNcWI5Z3ZsbDlHUlZzU2dySWhsMnNkNzZ1VWtlblFzeXExVTdBa1ZveGJTREtwOS1MUXk4NzhDbzg1YVI3cE04SEZYbElsN0dySnFwaTBsRV9ZV1VVOWJaWE44Z3F5QWdUUUl6aHB1RnlHakdES3VvV0ZYdldmMWVMY2xJVjcyek9yNjF4UWNGUDI5ZkJRSzhHaXZIZUJIQXFIb0FLRjVxTGV2VkJydGZhLUVmaURCVmxNQl92eW1fdWhibkM4eE1XYnQ0WmEtTGU4R3dMeGhyTThrcERKaUx0cjk5SkF6c1dacGJ0cnBnRTZpS2ozeDVOeHRVaDhLamRRWEZjTEdDN0J0TzE4ZG1TNUZSOEE?oc=5",
-      "pub_date": "2026-11-19T09:00:00+00:00",
-      "description": "Colombia fortalecerá las habilidades digitales y la inteligencia artificial gracias a Memorando de Entendimiento firmado por MinTIC y Meta en la Milagro Week&nbsp;&nbsp;trendTIC",
-      "source": "trendTIC",
-      "source_url": "https://www.trendtic.cl",
-      "query": "competencias digitales inteligencia artificial banco Colombia",
-      "category": "habilidades",
-      "lang": "es"
-    },
-    {
-      "title": "Los bancos se preparan para subir el interés de los depósitos ‘obligados’ por la IA, la falta de liquidez y los neobancos - Infobae",
-      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNMDRiVDROcDlRNm56WEE5Q2tSZ0RlSGVFaW1xTEtKY2dJTmlZR1ZCYk1fVmcySmZiczhPbW80b3BLVlNJZXpaMFpNOFJ1NW5Yd2V4WF9SVmpibVAzVGQzamdVa0RsTmpxWFpUT0N0cUFWcUNxRk9meWxCMVdlM1ZlQjZhcjdfbFp0dWNJYlR1blZUNTBaazBYOVlpVU45aUd0ZmFYUGxvQ1JTVmM5al9sd0hhX1c0dGVkZVI4VVJPSllqSDEwMTZyVklpaGFTSWpmT09yYnZFTm5JZG9BWFY5X2JUX0FQMm90UGlET3VtOXdsTDDSAY4CQVVfeXFMTW5lN2pDcGpvRDhhVlN2QUhOV2ZvTUpuVkF3V0hZM25wb1lnTmNiNy1UNnRTMldVN05SbzVDZno0NkEwTmpVWUR2X2x2R2M0akowUm9ybllCUFpVNGNFU0JmNUNuT3ZuelNEY21peWZPLU1QVGRtMHJMVWdfRWZoWkt3M2JOajJxa1Zqa3NWWXl2Y2lmd25FWGdLemRXeHRpblhUSHVyamthZGhZVnpwVjdrUkFiN0hCdnN3OHdQMl80NmREYjBFd0gwT2xLc2NUaXJBV3RZODZDaDAxZmRoNUJBM2pPVk96bmZ1VjNrampLbEg4ajRBMUo1T3JXZ0lXeDJGNGhyTm1kS0FFZDFB?oc=5",
-      "pub_date": "2026-11-19T08:00:00+00:00",
-      "description": "Los bancos se preparan para subir el interés de los depósitos ‘obligados’ por la IA, la falta de liquidez y los neobancos&nbsp;&nbsp;Infobae",
-      "source": "Infobae",
-      "source_url": "https://www.infobae.com",
-      "query": "competencias digitales inteligencia artificial banco Colombia",
-      "category": "habilidades",
-      "lang": "es"
-    },
-    {
-      "title": "Closing the AI Literacy Gap: How AI Education Helps Small Businesses Grow - Intuit",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNGRJOUF4bVNKblJjbTdyM0hPeEJrZEZOaElidHRNei1hVGM0TUNKb3YyU0hybU1qbE1lSnhVcTVPa251OFhuc2VnTW00WE5zUDA4TTZyc19wVmVSdFJRb2ZNUzlBUW83d0VFQUtOMlZfNVNjZG5jcU9GYnhnbUs2bXlQVmMweDN2WFE?oc=5",
-      "pub_date": "2026-11-19T08:00:00+00:00",
-      "description": "Closing the AI Literacy Gap: How AI Education Helps Small Businesses Grow&nbsp;&nbsp;Intuit",
-      "source": "Intuit",
-      "source_url": "https://www.intuit.com",
-      "query": "AI literacy financial sector learning development",
-      "category": "habilidades",
-      "lang": "en"
-    },
-    {
-      "title": "Google lanza Gemini 4 Neon: más rápido, más barato y demoledor escribiendo código",
-      "link": "https://hipertextual.com/inteligencia-artificial/gemini-4-neon-ia-rapida-eficiente-google/",
-      "pub_date": "2026-11-19T00:24:09+00:00",
-      "description": "Google ha presentado Gemini 4 Neon, su nueva IA diseñada para ejecutar tareas complejas a velocidades mucho más rápidas. A unos días de anunciar Hydrogen y Carbon, el gigante tecnológico vuelve al ruedo con un modelo que se sitúa entre los dos anteriores. Google señala que Gemini 4 Neon ofrece capacidades de nivel frontera en [&#8230;]\nSeguir leyendo: Google lanza Gemini 4 Neon: más rápido, más barato y demoledor escribiendo código",
-      "source": "",
-      "source_url": "https://hipertextual.com/inteligencia-artificial/gemini-4-neon-ia-rapida-eficiente-google/",
-      "query": "https://hipertextual.com/feed",
-      "category": "habilidades",
-      "lang": "es"
-    },
-    {
-      "title": "Hackean una herramienta de Microsoft y la convierten en malware para robar tus datos",
-      "link": "https://hipertextual.com/seguridad/hackeo-herramienta-microsoft-robo-credenciales-python/",
-      "pub_date": "2026-11-18T19:32:02+00:00",
-      "description": "Una herramienta de Microsoft ha sido comprometida para distribuir malware y robar credenciales. Investigadores de seguridad descubrieron que dos versiones del framework para Python que se utiliza para desarrollar agentes de IA fueron vulneradas. Los hackers la aprovecharon para distribuir malware que puede robar credenciales, secretos corporativos y tokens de acceso a servicios en la [&#8230;]\nSeguir leyendo: Hackean una herramienta de Microsoft y la convierten en malware para robar tus datos",
-      "source": "",
-      "source_url": "https://hipertextual.com/seguridad/hackeo-herramienta-microsoft-robo-credenciales-python/",
-      "query": "https://hipertextual.com/feed",
       "category": "habilidades",
       "lang": "es"
     }
