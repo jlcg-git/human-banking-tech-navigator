@@ -1,7 +1,18 @@
 {
-  "updated_at": "2026-12-28T21:28:48.338765+00:00",
+  "updated_at": "2026-12-29T18:48:24.258848+00:00",
   "total": 480,
   "items": [
+    {
+      "title": "Adam Smith, Karl Marx, los bancos, el crédito y la burbuja de la inteligencia artificial - CADTM",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUmF2YnE3QlNVblJaSEpXMC1Nd0pJd2dwY211UXRSMmljQk9EeGh5aGg3dkt6RU5sTFFEMHc5X3ZYdmp4WHVySjY3Z0VmNnVudHl1YW5xUGdCQVY4RjRScmhXMzZMQkRDcU1ob2F1Z1pzU3RrV3NYMU1HSzBfZUVhRVVSbHFRWnB4R0hnNXJ1RzgyZHRyX3RHUkxPVno?oc=5",
+      "pub_date": "2026-12-29T08:03:38+00:00",
+      "description": "Adam Smith, Karl Marx, los bancos, el crédito y la burbuja de la inteligencia artificial&nbsp;&nbsp;CADTM",
+      "source": "CADTM",
+      "source_url": "https://www.cadtm.org",
+      "query": "inteligencia artificial credito riesgo operaciones bancarias",
+      "category": "banca_trad",
+      "lang": "es"
+    },
     {
       "title": "Bank Hapoalim Accelerates Efficiency Plan with AI-Driven Voluntary Retirement Strategy - FF News",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOVhIVmQ2RFJfVlBLU0h4RG9QbDNrcGFnX2ZNQi01eUZLX3pyS0JlNEp5UnVJdElqR1NVOS1HY09LT3VVRU1oaXZIV090THdEM1NXa0VPajA4VmJkM1RyVlkwcEdPZzhMZlVNZTRtS2d6V0M0NHhZU1dTOXNfX0QxNWlneVRWV0pkaVdCQlA3N2ZEcjc3N1N1Vy0wc3Y5cFlLVC1BY2JEbC1hUkh6VldoSWswTQ?oc=5",
@@ -647,17 +658,6 @@
       "description": "ANZ completes major cloud data transformation, strengthening data foundations to improve customer experiences&nbsp;&nbsp;ANZ",
       "source": "ANZ",
       "source_url": "https://www.anz.com.au",
-      "query": "AI traditional banking transformation 2026",
-      "category": "banca_trad",
-      "lang": "en"
-    },
-    {
-      "title": "Neobanks – News on Digital & Challenger Banks - FF News",
-      "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE82OUtOcXVQLUxBUFVBQWZuaENlSFVhWUhieDJEbk9Jb1pUTXV4YzBTX0Z3Wk56QXZ2RU8zZXZPQ08?oc=5",
-      "pub_date": "2026-11-16T10:38:11+00:00",
-      "description": "Neobanks – News on Digital & Challenger Banks&nbsp;&nbsp;FF News",
-      "source": "FF News",
-      "source_url": "https://ffnews.com",
       "query": "AI traditional banking transformation 2026",
       "category": "banca_trad",
       "lang": "en"
@@ -1389,6 +1389,17 @@
       "lang": "en"
     },
     {
+      "title": "Bitcoin cayó casi 50% en 2026: qué puede pasar en 2027 según expertos - iProfesional",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRTNkcE5zZjBPVVJzWGo0b2VwcE01bTREU09QTnUyd0doYmptbE83Sk1TcGFwLVN0OVlXRGFhNlp2Vk1qOURzWGRCa3EtbHAwSDRBX213VEx0LV9sZG9qVFFwTFJuYlJZSUktTkNZR1RENVFVMnJQRmFwU1poR0tWc3J6eWdFbVQ0cmoyZ0NPUlFRcVpCUlFtRzZYTkp1MnRrNDFyY2FhVE1TNUtHc0pwcm1R0gG3AUFVX3lxTE03ZVc3a0NaU3FKajBNZVZOT2EzTmhpRHRuMVRFQUxTSExsdjdiUk5CR2kxUjZhTFBvOElnLTR1ZmdLNHd5ZTdSOFo4a3Y1OEhqTHJwYmtjQy1ZMDBmTGN5UHdzOExUellPbVE4dzA1X1hobDkzWVMxZzlLSlhFYzEtMzZlcFI4dFRfN2tjN3VIVkEweGNCRnExYldMVXZVZ3V0TnN5aHFiNkhKd0xhY1RKTlZsVkFtUQ?oc=5",
+      "pub_date": "2026-12-19T08:00:00+00:00",
+      "description": "Bitcoin cayó casi 50% en 2026: qué puede pasar en 2027 según expertos&nbsp;&nbsp;iProfesional",
+      "source": "iProfesional",
+      "source_url": "https://www.iprofesional.com",
+      "query": "criptomonedas inteligencia artificial America Latina",
+      "category": "cripto",
+      "lang": "es"
+    },
+    {
       "title": "Bitcoin cayó casi 50% en 2026: qué puede pasar en 2027 según expertos - iProUP",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQXFJcFdQSENvbU5tM1JVT3lyeGdJdWtvd29fREtEYXlubW85cHJiNm56TnpXQk9EdFR2eUdnM3E0YTZNUkhCX3NmSWxvc1lQZ3JwTDU3dERLbEM4RHlFOUQ4cnFuS0FoZlJDQ2t3dWtjeGhhb3VOZ0JsOVdoc2hOMU0wNDJqZzZkWUd6dzlfT09Bb3BZNTlHckZVa21xNDZzQU1rVTdMME96LTBocno4QTM3NNIBuAFBVV95cUxQcFBsVXdCR25jN2l3VklHNXdHcHk0V0FuOU1tR1hOcXF4Y3BXZ0NqUTFOSFV5WjBRSGJHRjBteVJxMXl3LXMycjNaMEpCa1JQeGUwOGpyNmxGVnJzWlhNLUdYYkdnSTlJNlVESE5TS19QUHdNWEY2OXRqN05TZ0F5SHZiNzE5TnFTb0lSQnRsWTdvQ1VGa3ZsRG5BN1Q2SlE3R2N4b0pPWlhaSUYtcF9JZzFnNmFSdksx?oc=5",
       "pub_date": "2026-12-19T08:00:00+00:00",
@@ -1462,6 +1473,17 @@
       "source": "CoinDesk",
       "source_url": "https://www.coindesk.com",
       "query": "crypto AI blockchain banking 2026",
+      "category": "cripto",
+      "lang": "en"
+    },
+    {
+      "title": "Ripple's Schwartz Asks Whether Bank Bitcoin Adoption Cuts Both Ways for BTC - BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1MZWpYTUNDTm9yN051eldHWk0xLWFKN2EwOVdHb3lqSU1rN21ZWE5lSWh3SGRRQ3RwRUxkWmY4cVUxM2tFUm5sSGJtOFlsZzM4RzFwZ19mNmVWdm95MUxhOXB0YUNBdUU1Wkw1b1ZCU2JndGg1aWc?oc=5",
+      "pub_date": "2026-12-13T08:00:00+00:00",
+      "description": "Ripple's Schwartz Asks Whether Bank Bitcoin Adoption Cuts Both Ways for BTC&nbsp;&nbsp;BigGo Finance",
+      "source": "BigGo Finance",
+      "source_url": "https://finance.biggo.com",
+      "query": "artificial intelligence cryptocurrency institutional adoption",
       "category": "cripto",
       "lang": "en"
     },
@@ -1565,17 +1587,6 @@
       "lang": "en"
     },
     {
-      "title": "El bitcóin acumula una caída de casi un 40 % en 2026 - Noticias SIN",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSnBRdjNjZ0QyeG9NNmlyYVVsZ0FsTnNpMFBkaE9ueHA1M0tpcmF1NUphUkJQaG5wZmFrYkFoU3U2SFhJZ2NjYVpnSEU3RWpra0RoZHVmWjFueDVrRWZhV2NRQmNETk1hSGZDMV9oUzRtbUZQcDZodlh4b0lPMVlYTzEzSlBjUU5qRGp0LU9jbTRKQzFkRG5RR1FMOVBmZ0wxc2Rmc08yZVR5c2hWNWhYRGctWdIBuwFBVV95cUxOeTJNdzRmdDF4YVhsS3ZVWWNCQ2VsdUpoRFFGa1RDLThGTlMwSkF3R2ZCV280UXdWVnNrVi1aV1ZUdHRxMGlQX0hHUHFUdjEwb0NON3F2LXdVSE9CQmh0a0QzekJZRHlua0VtaHJLR0pqT1Y2NWJ6N3VXNGRMRFhpMHV6cDFtcEhTczlZVHVIa3BrMzJpNG41UGxXTGVwMWlaNjUwSkltMnUtZy1CSlYwNGRKZVNSOV95eW1j?oc=5",
-      "pub_date": "2026-12-05T08:00:00+00:00",
-      "description": "El bitcóin acumula una caída de casi un 40 % en 2026&nbsp;&nbsp;Noticias SIN",
-      "source": "Noticias SIN",
-      "source_url": "https://noticiassin.com",
-      "query": "criptoactivos inteligencia artificial regulacion 2026",
-      "category": "cripto",
-      "lang": "es"
-    },
-    {
       "title": "Bitcoin hasn't been hacked, so why is it crashing? - ABC News & Headlines – Australian Broadcasting Corporation",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMDBTUmZ6Qi1oY0EwcnR3UEpUVEtNekJ6dHJwRFRmblVwdHZRYk1OR0JSSFN5N2xYZHZkdHd4LWE0VkM0emhfS19lV2FSVWRYdEUySldzX1FiajN2U3dYcjljSWNXZlVPYkZ4OVlLaUFndmZ2SlB3WDA5bGZNenBrcGxuTGZWQVdZT3VJWVRZd0hiRVpYQTZ6bFlubW50OWk3SzJDOEZSVQ?oc=5",
       "pub_date": "2026-12-05T08:00:00+00:00",
@@ -1585,6 +1596,17 @@
       "query": "crypto AI blockchain banking 2026",
       "category": "cripto",
       "lang": "en"
+    },
+    {
+      "title": "El bitcóin acumula una caída de casi un 40 % en 2026 - Noticias SIN",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSnBRdjNjZ0QyeG9NNmlyYVVsZ0FsTnNpMFBkaE9ueHA1M0tpcmF1NUphUkJQaG5wZmFrYkFoU3U2SFhJZ2NjYVpnSEU3RWpra0RoZHVmWjFueDVrRWZhV2NRQmNETk1hSGZDMV9oUzRtbUZQcDZodlh4b0lPMVlYTzEzSlBjUU5qRGp0LU9jbTRKQzFkRG5RR1FMOVBmZ0wxc2Rmc08yZVR5c2hWNWhYRGctWdIBuwFBVV95cUxOeTJNdzRmdDF4YVhsS3ZVWWNCQ2VsdUpoRFFGa1RDLThGTlMwSkF3R2ZCV280UXdWVnNrVi1aV1ZUdHRxMGlQX0hHUHFUdjEwb0NON3F2LXdVSE9CQmh0a0QzekJZRHlua0VtaHJLR0pqT1Y2NWJ6N3VXNGRMRFhpMHV6cDFtcEhTczlZVHVIa3BrMzJpNG41UGxXTGVwMWlaNjUwSkltMnUtZy1CSlYwNGRKZVNSOV95eW1j?oc=5",
+      "pub_date": "2026-12-05T08:00:00+00:00",
+      "description": "El bitcóin acumula una caída de casi un 40 % en 2026&nbsp;&nbsp;Noticias SIN",
+      "source": "Noticias SIN",
+      "source_url": "https://noticiassin.com",
+      "query": "criptoactivos inteligencia artificial regulacion 2026",
+      "category": "cripto",
+      "lang": "es"
     },
     {
       "title": "Standard Chartered halves bitcoin price targets through 2030 on AI and quantum risks - The Block",
@@ -1611,7 +1633,7 @@
     {
       "title": "Standard Chartered Halves Long-Term Bitcoin Forecasts Over AI, Quantum Risks - Decrypt",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNT3dYcERMQjh3S3BxLXhBWmxnY0lvTnd6Wk9WdndScVJFSFhxeVZnM3FXVk9VTTMxT0J3RF9kWC12MG1YeWVQWXBpNGp6S0dBU05BazdWdlBTWEFXOFZHTHJyNDV5QjdiOTBVQkN4OFF1R3JNSl9qeVFEOHl6UUNXMm9ESWMwcWNra3cwN3d1RVZZcXhPdnc3a3c5SVVheGljOU9j?oc=5",
-      "pub_date": "2026-12-04T15:45:42+00:00",
+      "pub_date": "2026-12-04T08:00:00+00:00",
       "description": "Standard Chartered Halves Long-Term Bitcoin Forecasts Over AI, Quantum Risks&nbsp;&nbsp;Decrypt",
       "source": "Decrypt",
       "source_url": "https://decrypt.co",
@@ -1862,17 +1884,6 @@
       "lang": "en"
     },
     {
-      "title": "Cathie Wood Says Bitcoin Could Resist AI Hacks Better Than Banks - Bitcoin News",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSEVzTnlvSEZQdnNTOUVpOUlobDdXSmhSNXRlTmFwQVdZdTFFaWhLUXVOaVpJSjdZaDZnVXJHSGFVTDVjdl8ycWdFaHNFYmhnbVYzMTh2MmtCRUNPNnRvdlp6UXdJaDhoRW5WeEtGUktRUVBoZ3JCbkZlUzA2Uzl4bGY1REhuVV9YZllzM2FtQlgxY0VETmJESnF5aGJvWmxi?oc=5",
-      "pub_date": "2026-11-30T08:00:00+00:00",
-      "description": "Cathie Wood Says Bitcoin Could Resist AI Hacks Better Than Banks&nbsp;&nbsp;Bitcoin News",
-      "source": "Bitcoin News",
-      "source_url": "https://news.bitcoin.com",
-      "query": "crypto AI blockchain banking 2026",
-      "category": "cripto",
-      "lang": "en"
-    },
-    {
       "title": "La industria cripto y los reguladores reclaman estrechar el cerco sobre las plataformas sin licencia - Cinco Días",
       "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOSmJhVHN1TzVsVlR4NkNUM2VVYWo2WGM3b3F5d3ktNDZVckZtRWdDdWp4UG1XZFVZdFZNazRsbk5tNTM4d0ZNc0pUbDl1d1JJU3NmNzd1WFhzd2VMMGw3SnpXTGdmLWdPc2hJd1JHSlRrV3ZRR1pQcTh5UG5JQ1JUWU9FcDRlNUttLVZVTWhocTBQeDdFT0cwUXYtaEVJNVl1WGQ4RjFXOHJnWGFRYWtRc2tDZFZVWjZNb0Vod3hCc1hOaGYxVXZfb1FEOUVRRkFyLW9SMU1pTTRHNF8zblhNcWhLRXZDOThYSk5hWmNPc0fSAYQCQVVfeXFMT2x2a3FaU0NPc1RQRVJuc1R6aWp4M3V4c29kTnl6UDhteG5ZaHV0N2lrVjhqbnJuT3lOLTc2bWVUbTVmQ0t3REozUkRTT3Z1T1hLRVFIcS1Ud3J4RDMzT2ZyUF9SZHF0WWl1a1I5Z2NpeXdsWkh4eW1yNmlfSng0T1NtQi1ZUmJIcjBCZENqX1N2U2RrTS1rWmIxQXB3X3UxYV9Na2lCcTNIVHg2ZjEwVjYya2NYZFVkZmFyZDBKc1NHV0pXY090clZ0dVI2NU9nM0Iyai0zY19lOF9XcmNFQ242eUxIQS0teEs5eGhQczhhQ2x0YncwNlk4c1BlR3lhUWRmeXY?oc=5",
       "pub_date": "2026-11-30T08:00:00+00:00",
@@ -1893,6 +1904,17 @@
       "query": "criptomonedas inteligencia artificial America Latina",
       "category": "cripto",
       "lang": "es"
+    },
+    {
+      "title": "Cathie Wood Says Bitcoin Could Resist AI Hacks Better Than Banks - Bitcoin News",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSEVzTnlvSEZQdnNTOUVpOUlobDdXSmhSNXRlTmFwQVdZdTFFaWhLUXVOaVpJSjdZaDZnVXJHSGFVTDVjdl8ycWdFaHNFYmhnbVYzMTh2MmtCRUNPNnRvdlp6UXdJaDhoRW5WeEtGUktRUVBoZ3JCbkZlUzA2Uzl4bGY1REhuVV9YZllzM2FtQlgxY0VETmJESnF5aGJvWmxi?oc=5",
+      "pub_date": "2026-11-30T08:00:00+00:00",
+      "description": "Cathie Wood Says Bitcoin Could Resist AI Hacks Better Than Banks&nbsp;&nbsp;Bitcoin News",
+      "source": "Bitcoin News",
+      "source_url": "https://news.bitcoin.com",
+      "query": "crypto AI blockchain banking 2026",
+      "category": "cripto",
+      "lang": "en"
     },
     {
       "title": "La caída de Bitcoin reabre el debate sobre el futuro de las criptomonedas y las oportunidades para América Latina - Radio Gabal",
@@ -1957,28 +1979,6 @@
       "source": "Coinpaper",
       "source_url": "https://coinpaper.com",
       "query": "crypto AI blockchain banking 2026",
-      "category": "cripto",
-      "lang": "en"
-    },
-    {
-      "title": "Volumen cripto de América Latina creció 76% en 2025: Brasil lidera con USD $319.000 millones - DiarioBitcoin",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcXRWeXpObERGWjJ0eXBGWktmMlVXczhxak9LMDhKcTlCdXVjdHcxYTcyWWlBYUNLNTVLSjNORm15U09KbHQwak4wOVFLNjRVcDJKUElNQTBoZWlRUGx1ZkpYSUk1S09WcENIZ2tjckllNTcwWWFRMS1OQldDd1g1a0xqLWlmRGczclhHSnY0WG1rTllDWDlubC1DMng?oc=5",
-      "pub_date": "2026-11-27T18:09:29+00:00",
-      "description": "Volumen cripto de América Latina creció 76% en 2025: Brasil lidera con USD $319.000 millones&nbsp;&nbsp;DiarioBitcoin",
-      "source": "DiarioBitcoin",
-      "source_url": "https://www.diariobitcoin.com",
-      "query": "criptomonedas inteligencia artificial America Latina",
-      "category": "cripto",
-      "lang": "es"
-    },
-    {
-      "title": "China, Japan, South Korea, ASEAN form crypto regulation working group - Crypto Briefing",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZnlhRV93ZkNuV0lJS2xyWkNWRFNVU092OW5CYVQwbUw2OXk1ZXZPZnVPZF9KaWdnem1lVUZWTjgwcG1aZGM1ZW93eExiS01keDQ3V1hXdWFZb1RtSVYtWGk2MUJmeW8tYjVqakF2YTlrZkZZSnh3MTN1aHUtcmdQN0pWNm45VG9lMy1MQkZXbEFBc1hpUDlCV1ZB?oc=5",
-      "pub_date": "2026-11-27T18:08:59+00:00",
-      "description": "China, Japan, South Korea, ASEAN form crypto regulation working group&nbsp;&nbsp;Crypto Briefing",
-      "source": "Crypto Briefing",
-      "source_url": "https://cryptobriefing.com",
-      "query": "blockchain AI financial services regulation",
       "category": "cripto",
       "lang": "en"
     },
@@ -2709,17 +2709,6 @@
       "lang": "es"
     },
     {
-      "title": "Panamá solicita e impulsa un Sistema de la Integración Centroamérica moderno y con mayor capacidad de coordinación - Infobae",
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOUHotTTJaX29Ic1FHX3VyaEhsOTFOb3NYTXJqLWpESkZSOThzN29aalpOSk5EdF9GWDFjTGhoQWdkZHVKQ2p6Q2V1MDg4UHRUampOTmZNZHEwdklXMl9YSUJqLWFmM3lqQW93MVlucVNfREIwWXBEUXFlc21wc2FYQ2lKNHpBdTlEN0JqVmFUX2ZHZGhWMnFIQS1SM1ZrZFAwSXJhMnpqVFJqSGJaMGxTcm94WWZsUm9nVTJfdm1Uc1ZnbHhKMmVwVkNhUU45dXZ2c3didlNhbVpUYTdrZS0tQ0RVM1hLSHVhcVByUnJn0gGIAkFVX3lxTE9lMkE4QzlsNTg1ZFExTnhabTA4VzFpOVZYRUk5UGI5Rzg5N2FhWlhnX2F3STVVX2k2aDBycGk4R3FsZWlaY1c2aTJRMUw0WERZSjdvalFiaFRUWjJnWlc4TGlxOHRNNFBpSHJLdjlsNU54SDR1UXBxblYyX1ZRNWVjak1nQ2JFU0FNY1Qtc2VlRzduaVZtX0RheHZ2RjduTHJGZ1Q1UE82SzY5TWJMWDBkenFyVldvOWJpQkhYTWROakNxVDVHX2U0cFpCWm1Sc0NlMFVaWW5SWF92OXlnZUVpOGVabXhwM0V0TkZRRGY4RjhhN2xzbFBfODFUZjJPSHhVaUtyTXlDbw?oc=5",
-      "pub_date": "2026-12-21T22:20:00+00:00",
-      "description": "Panamá solicita e impulsa un Sistema de la Integración Centroamérica moderno y con mayor capacidad de coordinación&nbsp;&nbsp;Infobae",
-      "source": "Infobae",
-      "source_url": "https://www.infobae.com",
-      "query": "inteligencia artificial banca Colombia Panama El Salvador Guatemala 2026",
-      "category": "latam",
-      "lang": "es"
-    },
-    {
       "title": "The Download: el problema oculto del metano de la IA y nuestra búsqueda de jóvenes innovadores",
       "link": "https://www.technologyreview.es/article/the-download-el-problema-oculto-del-metano-de-la-ia-y-nuestra-busqueda-de-jovenes-innovadores",
       "pub_date": "2026-12-21T08:10:00+00:00",
@@ -2727,6 +2716,17 @@
       "source": "",
       "source_url": "https://www.technologyreview.es/article/the-download-el-problema-oculto-del-metano-de-la-ia-y-nuestra-busqueda-de-jovenes-innovadores",
       "query": "https://www.technologyreview.es/feed/",
+      "category": "latam",
+      "lang": "es"
+    },
+    {
+      "title": "Panamá solicita e impulsa un Sistema de la Integración Centroamérica moderno y con mayor capacidad de coordinación - Infobae",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOUHotTTJaX29Ic1FHX3VyaEhsOTFOb3NYTXJqLWpESkZSOThzN29aalpOSk5EdF9GWDFjTGhoQWdkZHVKQ2p6Q2V1MDg4UHRUampOTmZNZHEwdklXMl9YSUJqLWFmM3lqQW93MVlucVNfREIwWXBEUXFlc21wc2FYQ2lKNHpBdTlEN0JqVmFUX2ZHZGhWMnFIQS1SM1ZrZFAwSXJhMnpqVFJqSGJaMGxTcm94WWZsUm9nVTJfdm1Uc1ZnbHhKMmVwVkNhUU45dXZ2c3didlNhbVpUYTdrZS0tQ0RVM1hLSHVhcVByUnJn0gGIAkFVX3lxTE9lMkE4QzlsNTg1ZFExTnhabTA4VzFpOVZYRUk5UGI5Rzg5N2FhWlhnX2F3STVVX2k2aDBycGk4R3FsZWlaY1c2aTJRMUw0WERZSjdvalFiaFRUWjJnWlc4TGlxOHRNNFBpSHJLdjlsNU54SDR1UXBxblYyX1ZRNWVjak1nQ2JFU0FNY1Qtc2VlRzduaVZtX0RheHZ2RjduTHJGZ1Q1UE82SzY5TWJMWDBkenFyVldvOWJpQkhYTWROakNxVDVHX2U0cFpCWm1Sc0NlMFVaWW5SWF92OXlnZUVpOGVabXhwM0V0TkZRRGY4RjhhN2xzbFBfODFUZjJPSHhVaUtyTXlDbw?oc=5",
+      "pub_date": "2026-12-21T08:00:00+00:00",
+      "description": "Panamá solicita e impulsa un Sistema de la Integración Centroamérica moderno y con mayor capacidad de coordinación&nbsp;&nbsp;Infobae",
+      "source": "Infobae",
+      "source_url": "https://www.infobae.com",
+      "query": "inteligencia artificial banca Colombia Panama El Salvador Guatemala 2026",
       "category": "latam",
       "lang": "es"
     },
@@ -3300,6 +3300,17 @@
       "source_url": "https://www.technologyreview.es/article/the-download-el-problema-de-criterio-de-la-ia-y-la-amenaza-de-la-eliminacion-de-carbono-para-los-cultivos",
       "query": "https://www.technologyreview.es/feed/",
       "category": "latam",
+      "lang": "es"
+    },
+    {
+      "title": "Juan Pablo Fernández: “Aprendí que muchas veces el mayor riesgo es no cambiar” - Montevideo Portal",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOU2pJQlYyNUtVUUpCT3RNY2NmaU9CQlNqOHB1ektfZFZXVFV1Y1NnUnEyZnpYeHoyTVd6T0VaR1paUmtiZ0J2aHpfMWtRWW1TdmJwV2VkajVfdmVCQU1aLTJqWHlBclJNTHJBcFdnSk9lSjlOWXRVbmtRc2ZPc2dyelRoMWhSc0xJQ05jTjJGeXU0NW9kdDVEeE9abzlmdVE3b1VzMmRaMEd4YTBNbU5zSUVDS2hIeGhKbktQZzkxOHI1ZTgxbGxEdlJ4MF81VnRKa1dYeNIB-AFBVV95cUxQdTZnVFFTYkotRXQ5ZWFSY2IzTzRMeW9qM0dfOWpGN3lwdVVCSGh2M1llLUsyVjJwcnRoeDMzMUNXM3llMFNULXloZTBzeWxFZ1pQd3JHQklubU9kdVlyTFdwcUtmdHpzOU9zNWhscnFjd0hZVHlJaXlQa1FrbTNVUzZfeGtnMXZiX2tJblphbG4zLTNDSXlCOHFROEhDRGF5ZzFHQ0FoZHloM3ZPZnV6NURnUjdpOERxcFpsYzdSZGwwOFNhNG8zZng0YXlzaWZJQ0VISGNQVW91WmdKR3pzT0ZhbFIyYTkzWVEwd2gxOHZYLTd1QTMtag?oc=5",
+      "pub_date": "2026-12-29T12:23:00+00:00",
+      "description": "Juan Pablo Fernández: “Aprendí que muchas veces el mayor riesgo es no cambiar”&nbsp;&nbsp;Montevideo Portal",
+      "source": "Montevideo Portal",
+      "source_url": "https://www.montevideo.com.uy",
+      "query": "transformacion inteligencia artificial alta direccion banca",
+      "category": "impacto",
       "lang": "es"
     },
     {
@@ -3952,14 +3963,25 @@
       "lang": "en"
     },
     {
-      "title": "Inicia una nueva era para Bancolombia: El banco más grande del país alista importante cambio que transformará su futuro - RED+ Noticias",
-      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQQjJUdXZTTWRNOEE3dzl2X2oyQ3JPWk40bnM3bEZ1TkRKZEVROWc2Y0NPTGh1SDZUMmJKOHh1NG9oYzhWXzlMRDhUTDU3MjZEMjRyZmdoVmM4QjEyQTZuRElFSDFVZkpXLXo2OEpZYXJVdFYyV3NFbnlubVJ6T295TWNPdVRyeURIYTBlR1hxQjEzQjQ4OHRoTmk2M056NklEV1lGMVFCU1ZYMEMxbzFzcTZvYWdseS1raDVsU29Kd2F6SHJlcGZnWHZFem9UU0xNTmszajJRTWRaMTVJZEtYZTQzclBfdExCTlIyZDBMb2xhc0VDWExMblRSUQ?oc=5",
-      "pub_date": "2026-12-17T00:13:23+00:00",
-      "description": "Inicia una nueva era para Bancolombia: El banco más grande del país alista importante cambio que transformará su futuro&nbsp;&nbsp;RED+ Noticias",
-      "source": "RED+ Noticias",
-      "source_url": "https://redmas.com.co",
-      "query": "transformacion inteligencia artificial alta direccion banca",
-      "category": "impacto",
+      "title": "10 Bank Leaders Who Shaped AI in Banking in 2026 - AIM Media House",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUnBUWVp6RlJtUEpKNjZEczZFNl92cjJwd1FCQ1I5UlFjZHlTamJrekJ6eWNZbjFMN0l5WDYzajE4Um41dUo2LS1HVUlTM1NELUEyYy1QYnM0b3VEcXZjak9zaDhNVlM5bGJMNGFPQ0x2WUR1MVB2ZmlXSXBOQVIxV0lZRlhjRXFMMWc?oc=5",
+      "pub_date": "2026-12-29T15:30:00+00:00",
+      "description": "10 Bank Leaders Who Shaped AI in Banking in 2026&nbsp;&nbsp;AIM Media House",
+      "source": "AIM Media House",
+      "source_url": "https://aimmediahouse.com",
+      "query": "AI leadership banking executives strategy 2026",
+      "category": "liderazgo",
+      "lang": "en"
+    },
+    {
+      "title": "El dilema de la IA en México: 67% de los empleados la usa, pero solo 28% ve liderazgo estratégico - Portada",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQR3E5VXo1T1FRX0ZIYTZNUmhIMGZBUXFtVHU4RVp3NjRBNXYzNFhqcUQ5cmNsT0dMVnV5eFBhT2xlM05NZ2QwRjRWbGpxMEVpOUFjbXV0dVl3UFJPa2ZkTm5NOGMzSDhPcEVvMDN5U1ZQZ0haLXBnYmtJdnA3ZlpqaVBVVkxvU1dJbHdjNS10M0xSRjhFZWxsT3ZORmd0MjB1djlZRFRwRTh5bmpDYWwxVUloSjZxNHBPQ2VFN1dINFNuU3NHZmlSYUtrcWFTWUl4UkhtenJOQ2VCUkU?oc=5",
+      "pub_date": "2026-12-28T15:52:44+00:00",
+      "description": "El dilema de la IA en México: 67% de los empleados la usa, pero solo 28% ve liderazgo estratégico&nbsp;&nbsp;Portada",
+      "source": "Portada",
+      "source_url": "https://mercadotecnia.portada-online.com",
+      "query": "liderazgo humano IA sector financiero habilidades directivos",
+      "category": "liderazgo",
       "lang": "es"
     },
     {
@@ -4601,28 +4623,6 @@
       "lang": "es"
     },
     {
-      "title": "El Banco Unión fortalece su estrategia de prevención del fraude y promueve la seguridad financiera - Los Tiempos",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNYXRkQndaX1hFdEhwcGZHYU9QTWtZaVdGQ0hvbjNuRW8yUVpjRGdLNTJkSXJwX1FhNnE0Z3hFYnAxazRXMnl1TGhvajdaMG9iQ1JMdEZxcUpodUp4Nl9KVU9HRlZvTE5Pbm5DTzhXZVFQYjdwV3VkSGtPMUtHSEpUUlpoV0VVU0NCSXRsUWR3Q1k1Q3Fvd2Q3anBWWkJwTnZvbHBKVmxIekpOWldsYkFlUnBvWHY2TXd0T0E2ZkEwSQ?oc=5",
-      "pub_date": "2026-11-21T08:00:00+00:00",
-      "description": "El Banco Unión fortalece su estrategia de prevención del fraude y promueve la seguridad financiera&nbsp;&nbsp;Los Tiempos",
-      "source": "Los Tiempos",
-      "source_url": "https://www.lostiempos.com",
-      "query": "liderazgo inteligencia artificial banca directivos alta gerencia 2026",
-      "category": "liderazgo",
-      "lang": "es"
-    },
-    {
-      "title": "The American Medical Directory Panel: Comparing AI-Assisted and LLM Transcription with Manual Data Entry at Scale",
-      "link": "https://arxiv.org/abs/2611.25218",
-      "pub_date": "2026-11-20T00:00:00-05:00",
-      "description": "arXiv:2611.25218v1 Announce Type: cross \nAbstract: How closely does machine transcription agree with manual double-entry data? We digitize the 1912 and 1921 editions of the American Medical Directory, a national register of US physicians with roughly 140,000 and 150,000 entries in the two volumes, and compare five machine-extraction workflows with a full-count double-entered manual transcription. Like many historical directories, the AMD is semi-structured rather than tabular, so errors arise from misreading the layout as well as the text. A script that parses commercial OCR text using rules written by coding agents recovers about 97 percent of manually transcribed records with similar precision, more than a multimodal language model workflow (gemini-2.0.flash) that reads the page images and the OCR text. When the two methods fail, they fail on partly overlapping sets of records, so reconciling their outputs raises both recall and precision to about 98 percent. An open-weight LLM pipeline run on a local GPU server falls between the parser and the multimodal workflow in recall, and replacing the commercial OCR model with an open-source alternative lowers its recall by only about 2 percentage points. As the manual transcription's own error rate is unknown, these rates measure agreement rather than accuracy. Direct processing charges for the commercial OCR and multimodal workflow were about 0.03 euro per page, compared with 14.70 euro per page for manual transcription.",
-      "source": "",
-      "source_url": "https://arxiv.org/abs/2611.25218",
-      "query": "https://arxiv.org/rss/econ.GN",
-      "category": "liderazgo",
-      "lang": "en"
-    },
-    {
       "title": "Anthropic reconoce que no puede controlar del todo a su IA y los expertos advierten de los riesgos",
       "link": "https://hipertextual.com/inteligencia-artificial/anthropic-fallos-seguridad-agentes-ia-informe-metr/",
       "pub_date": "2026-12-23T18:59:00+00:00",
@@ -4964,17 +4964,6 @@
       "lang": "es"
     },
     {
-      "title": "Profesionales tecnológicos ganan terreno en las entidades financieras - Red Uno",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQms2X3o3eUJfNE1yYWJHMlpMcHZCZGRvZEt3eHpJWS1qZ0tnR3JCby1Qckl4dG0xTTdfazFXc2Z0MWJTRGhMaDEweWZrYl8zYjBYaXR4cEYyQW9fWXRjRzRwa3NRQ2RoOGZPV3RYYUpHZUJmMW1mN3kySHh4UjdOU0ZUSHZjQnlSeEx3WFBSSU1FelpGR0NSeTdNcTlBZksteXFuQUZTWXNhNGRHVGkxdVpva291TGFoZXE0MmpzaFlGb0xxWEtlaHE0RHFnQQ?oc=5",
-      "pub_date": "2026-12-11T08:00:00+00:00",
-      "description": "Profesionales tecnológicos ganan terreno en las entidades financieras&nbsp;&nbsp;Red Uno",
-      "source": "Red Uno",
-      "source_url": "https://www.reduno.com.bo",
-      "query": "habilidades inteligencia artificial profesionales banca 2026",
-      "category": "habilidades",
-      "lang": "es"
-    },
-    {
       "title": "Your employees are ready for AI. Your processes might not be - World Economic Forum",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONlN6TTE1bnZsdlpSNm9LdHV0NDFOSmhyall4Nlo3SmstQjdQbnhzeEpmMHN2Mk1SalJiMm5acFlkbjFjWW5IZmM3cFZmdlU4aE80OVhoS3l2emFsTG5kakJKRDBXNjdkQ0I3Y3JaWmNqMUt5UjdoaHVKMXRXYzVFUUF6eXROUU1BNEJReTdaWUVMb0VjZ3FJSlIyWGxYMU5YSl9ZM1J0VzQ4aFBwX2MtaA?oc=5",
       "pub_date": "2026-12-11T08:00:00+00:00",
@@ -4984,6 +4973,17 @@
       "query": "AI skills upskilling reskilling banking professionals 2026",
       "category": "habilidades",
       "lang": "en"
+    },
+    {
+      "title": "Profesionales tecnológicos ganan terreno en las entidades financieras - Red Uno",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQms2X3o3eUJfNE1yYWJHMlpMcHZCZGRvZEt3eHpJWS1qZ0tnR3JCby1Qckl4dG0xTTdfazFXc2Z0MWJTRGhMaDEweWZrYl8zYjBYaXR4cEYyQW9fWXRjRzRwa3NRQ2RoOGZPV3RYYUpHZUJmMW1mN3kySHh4UjdOU0ZUSHZjQnlSeEx3WFBSSU1FelpGR0NSeTdNcTlBZksteXFuQUZTWXNhNGRHVGkxdVpva291TGFoZXE0MmpzaFlGb0xxWEtlaHE0RHFnQQ?oc=5",
+      "pub_date": "2026-12-11T08:00:00+00:00",
+      "description": "Profesionales tecnológicos ganan terreno en las entidades financieras&nbsp;&nbsp;Red Uno",
+      "source": "Red Uno",
+      "source_url": "https://www.reduno.com.bo",
+      "query": "habilidades inteligencia artificial profesionales banca 2026",
+      "category": "habilidades",
+      "lang": "es"
     },
     {
       "title": "Si siempre olvidas dónde dejas las cosas, lo último de Gemini te interesa",
